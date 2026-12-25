@@ -1,6 +1,7 @@
 """The command line: a brief, a checklist or a list of changes for one company, and the measurement."""
 
 import argparse
+import sys
 
 from . import brief, checklist, page
 from .data import companies, years
@@ -59,6 +60,8 @@ def main() -> None:
     c = commands.add_parser("checkers", help="scores of several checkers on the sentences for tuning")
     c.add_argument("names", nargs="*", metavar="checker", help="guard, spans, nli, judge (default: all)")
     commands.add_parser("score", help="check and score the stored drafts (no language model)")
+    commands.add_parser("report", help="write the tables of the README from evals/results")
+    commands.add_parser("check", help="fail if the tables of the README do not match evals/results")
     args = parser.parse_args()
     if args.command == "changes":
         show_changes(args.company)
@@ -74,6 +77,10 @@ def main() -> None:
         from .checkers import run
 
         run(args.names)
+    elif args.command in ("report", "check"):
+        from . import report  # rag-evalkit is only installed for development
+
+        sys.exit(report.write() if args.command == "report" else report.check())
     else:
         from .scored import score
 
