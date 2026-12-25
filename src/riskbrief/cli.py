@@ -56,6 +56,9 @@ def main() -> None:
             c.add_argument("--stored", action="store_true", help="check the stored draft, no language model")
     c = commands.add_parser("draft", help="the briefs of the measurement, unchecked (needs a language model)")
     c.add_argument("companies", nargs="*", metavar="company")
+    c = commands.add_parser("checkers", help="scores of several checkers on the sentences for tuning")
+    c.add_argument("names", nargs="*", metavar="checker", help="guard, spans, nli, judge (default: all)")
+    commands.add_parser("score", help="check and score the stored drafts (no language model)")
     args = parser.parse_args()
     if args.command == "changes":
         show_changes(args.company)
@@ -63,7 +66,15 @@ def main() -> None:
         write(args.company, args.stored)
     elif args.command == "checklist":
         fill(args.company)
-    else:
+    elif args.command == "draft":
         from .measure import draft
 
         draft(args.companies)
+    elif args.command == "checkers":
+        from .checkers import run
+
+        run(args.names)
+    else:
+        from .scored import score
+
+        score()

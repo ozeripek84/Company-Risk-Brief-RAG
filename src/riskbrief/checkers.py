@@ -60,3 +60,41 @@ def run(names: list[str]) -> None:
         print(name, out[name], flush=True)
     SCORES.parent.mkdir(parents=True, exist_ok=True)
     SCORES.write_text(json.dumps(out, indent=1) + "\n")
+
+
+def limit(scores: list[float], truth: list[bool]) -> float:
+    """The threshold with the best balance: share of true sentences kept plus share of false ones rejected."""
+    ordered = sorted(set(scores))
+    between = [0.0, *((a + b) / 2 for a, b in zip(ordered, ordered[1:], strict=False)), 1.01]
+    return max(between, key=lambda t: balance(scores, truth, t))
+
+
+def balance(scores: list[float], truth: list[bool], least: float) -> float:
+    kept = [s >= least for s, t in zip(scores, truth, strict=True) if t]
+    rejected = [s < least for s, t in zip(scores, truth, strict=True) if not t]
+    return sum(kept) / len(kept) + sum(rejected) / len(rejected)
+
+
+def ranking(scores: list[float], truth: list[bool]) -> float:
+    """How often does a true sentence get a higher score than a false one? 0.5 is chance (this is the AUC)."""
+    yes = [s for s, t in zip(scores, truth, strict=True) if t]
+    no = [s for s, t in zip(scores, truth, strict=True) if not t]
+    return sum((a > b) + (a == b) / 2 for a in yes for b in no) / (len(yes) * len(no))
+
+
+def score() -> dict:
+    """Every checker at its best threshold, together with the check of the numbers in code."""
+    rows = [json.loads(line) for line in SAMPLE.read_text(encoding="utf-8").splitlines()]
+    truth = [r["supported"] for r in rows]
+    found = json.loads(SCORES.read_text())
+    out = {}
+    for name, scores in found.items():
+        joined = [s * n for s, n in zip(scores, found["numbers"], strict=True)]
+        least = limit(joined, truth) if name in MODELS else 0.5
+        out[name] = {
+            "least": round(least, 3),
+            "auc": round(ranking(scores, truth), 3),
+            "false let through": sum(s >= least and not t for s, t in zip(joined, truth, strict=True)),
+            "true rejected": sum(s < least and t for s, t in zip(joined, truth, strict=True)),
+        }
+    return {"sentences": len(rows), "supported": sum(truth), "checkers": out}
