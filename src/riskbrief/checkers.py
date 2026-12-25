@@ -2,19 +2,23 @@
 
 `draw` takes sentences from the drafts: those of the setup `search` with the passages that they cite, those of
 the setup `whole` with the passages that a search finds for them. A label says if the passages support the
-sentence. `run` scores them with every checker, `score` compares the scores with the labels.
+sentence. The second sample has every point of the checklist that the model claimed for these companies.
+`run` scores both samples with every checker, `score` compares the scores with the labels.
 """
 
 import json
 import random
 
-from . import measure
+from . import checklist, measure
 from .check import MODELS, Checker, Judge, named, unknown_numbers
 from .data import ROOT, companies, years
 from .search import Encoder, Index, indexed, only
 
 SIZE = 60
-SAMPLE = ROOT / "evals" / "labels" / "tune.jsonl"
+SAMPLES = {
+    "sentences": ROOT / "evals" / "labels" / "tune.jsonl",
+    "points": ROOT / "evals" / "labels" / "tune-points.jsonl",
+}
 SCORES = measure.RESULTS / "checkers.json"
 
 
@@ -46,14 +50,29 @@ def sources(row: dict) -> list:
     return [known[i] for i in row["sources"]]
 
 
+def rows(name: str) -> list[dict]:
+    return [json.loads(line) for line in SAMPLES[name].read_text(encoding="utf-8").splitlines()]
+
+
+def questions(name: str) -> list[tuple[str, str]]:
+    """Source and sentence of a sample. For the checklist the sentence is the point itself."""
+    states = {item.id: item.states for item in checklist.ITEMS}
+    return [
+        ("\n".join(map(named, sources(r))), r.get("text") or states[r["item"]].format(c=r["company"]))
+        for r in rows(name)
+    ]
+
+
 def run(names: list[str]) -> None:
-    """Scores of the sample."""
+    """Scores of both samples."""
     out = json.loads(SCORES.read_text()) if SCORES.exists() else {}
-    rows = [json.loads(line) for line in SAMPLE.read_text(encoding="utf-8").splitlines()]
-    out["numbers"] = [float(not unknown_numbers(r["text"], sources(r))) for r in rows]
+    out["numbers"] = {
+        "sentences": [float(not unknown_numbers(r["text"], sources(r))) for r in rows("sentences")]
+    }
+    asked = {name: questions(name) for name in SAMPLES}
     for name in names or [*MODELS, "judge"]:
         checker = Judge() if name == "judge" else Checker(name)
-        out[name] = [round(checker.score("\n".join(map(named, sources(r))), r["text"]), 4) for r in rows]
+        out[name] = {k: [round(checker.score(*q), 4) for q in qs] for k, qs in asked.items()}
         print(name, out[name], flush=True)
     SCORES.parent.mkdir(parents=True, exist_ok=True)
     SCORES.write_text(json.dumps(out, indent=1) + "\n")
@@ -80,18 +99,21 @@ def ranking(scores: list[float], truth: list[bool]) -> float:
 
 
 def score() -> dict:
-    """Every checker at its best threshold, together with the check of the numbers in code."""
-    rows = [json.loads(line) for line in SAMPLE.read_text(encoding="utf-8").splitlines()]
-    truth = [r["supported"] for r in rows]
+    """Every checker at its best threshold. A sentence must also pass the check of the numbers in code."""
     found = json.loads(SCORES.read_text())
     out = {}
-    for name, scores in found.items():
-        joined = [s * n for s, n in zip(scores, found["numbers"], strict=True)]
-        least = limit(joined, truth) if name in MODELS else 0.5
-        out[name] = {
-            "least": round(least, 3),
-            "auc": round(ranking(scores, truth), 3),
-            "false let through": sum(s >= least and not t for s, t in zip(joined, truth, strict=True)),
-            "true rejected": sum(s < least and t for s, t in zip(joined, truth, strict=True)),
-        }
-    return {"sentences": len(rows), "supported": sum(truth), "checkers": out}
+    for sample in SAMPLES:
+        truth = [r["supported"] for r in rows(sample)]
+        out[sample] = {"size": len(truth), "supported": sum(truth), "checkers": {}}
+        for name in (n for n in found if sample in found[n]):
+            scores = found[name][sample]
+            passed = found["numbers"][sample] if sample == "sentences" else [1.0] * len(truth)
+            joined = [s * n for s, n in zip(scores, passed, strict=True)]
+            least = limit(joined, truth) if name in MODELS else 0.5
+            out[sample]["checkers"][name] = {
+                "least": round(least, 3),
+                "auc": round(ranking(scores, truth), 3),
+                "false let through": sum(s >= least and not t for s, t in zip(joined, truth, strict=True)),
+                "true rejected": sum(s < least and t for s, t in zip(joined, truth, strict=True)),
+            }
+    return out
