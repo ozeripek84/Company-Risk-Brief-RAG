@@ -1,0 +1,120 @@
+{"company": "NXP", "item": "customer", "stated": true, "evidence": "2025/1/50"}
+{"company": "NXP", "item": "supplier", "stated": true, "evidence": "2025/1A/32"}
+{"company": "NXP", "item": "lawsuit", "stated": true, "evidence": "2025/8/326"}
+{"company": "NXP", "item": "debt", "stated": true, "evidence": "2025/7/58"}
+{"company": "NXP", "item": "covenant", "stated": false, "evidence": ""}
+{"company": "NXP", "item": "concern", "stated": false, "evidence": ""}
+{"company": "NXP", "item": "auditor", "stated": false, "evidence": ""}
+{"company": "NXP", "item": "weakness", "stated": false, "evidence": ""}
+{"company": "NXP", "item": "impairment", "stated": false, "evidence": ""}
+{"company": "NXP", "item": "breach", "stated": true, "evidence": "2025/1A/59"}
+{"company": "NXP", "item": "restructuring", "stated": true, "evidence": "2025/7/15"}
+{"company": "NXP", "item": "deal", "stated": false, "evidence": ""}
+{"company": "LyondellBasell", "item": "customer", "stated": false, "evidence": ""}
+{"company": "LyondellBasell", "item": "supplier", "stated": true, "evidence": "2025/1A/8"}
+{"company": "LyondellBasell", "item": "lawsuit", "stated": true, "evidence": "2025/8/465"}
+{"company": "LyondellBasell", "item": "debt", "stated": true, "evidence": "2025/8/226"}
+{"company": "LyondellBasell", "item": "covenant", "stated": false, "evidence": ""}
+{"company": "LyondellBasell", "item": "concern", "stated": false, "evidence": ""}
+{"company": "LyondellBasell", "item": "auditor", "stated": false, "evidence": ""}
+{"company": "LyondellBasell", "item": "weakness", "stated": false, "evidence": ""}
+{"company": "LyondellBasell", "item": "impairment", "stated": false, "evidence": ""}
+{"company": "LyondellBasell", "item": "breach", "stated": true, "evidence": "2025/1A/65"}
+{"company": "LyondellBasell", "item": "restructuring", "stated": true, "evidence": "2025/1A/32"}
+{"company": "LyondellBasell", "item": "deal", "stated": true, "evidence": "2025/1/50"}
+{"company": "Linde", "item": "customer", "stated": false, "evidence": ""}
+{"company": "Linde", "item": "supplier", "stated": false, "evidence": ""}
+{"company": "Linde", "item": "lawsuit", "stated": true, "evidence": "2025/8/367"}
+{"company": "Linde", "item": "debt", "stated": true, "evidence": "2025/7/112"}
+{"company": "Linde", "item": "covenant", "stated": false, "evidence": ""}
+{"company": "Linde", "item": "concern", "stated": false, "evidence": ""}
+{"company": "Linde", "item": "auditor", "stated": false, "evidence": ""}
+{"company": "Linde", "item": "weakness", "stated": false, "evidence": ""}
+{"company": "Linde", "item": "impairment", "stated": false, "evidence": ""}
+{"company": "Linde", "item": "breach", "stated": true, "evidence": "2025/1A/17"}
+{"company": "Linde", "item": "restructuring", "stated": true, "evidence": "2025/7/26"}
+{"company": "Linde", "item": "deal", "stated": true, "evidence": "2025/7/109"}
+{"company": "nVent", "item": "customer", "stated": false, "evidence": ""}
+{"company": "nVent", "item": "supplier", "stated": false, "evidence": ""}
+{"company": "nVent", "item": "lawsuit", "stated": true, "evidence": "2025/3/5"}
+{"company": "nVent", "item": "debt", "stated": true, "evidence": "2025/8/186"}
+{"company": "nVent", "item": "covenant", "stated": false, "evidence": ""}
+{"company": "nVent", "item": "concern", "stated": false, "evidence": ""}
+{"company": "nVent", "item": "auditor", "stated": false, "evidence": ""}
+{"company": "nVent", "item": "weakness", "stated": false, "evidence": ""}
+{"company": "nVent", "item": "impairment", "stated": false, "evidence": ""}
+{"company": "nVent", "item": "breach", "stated": true, "evidence": "2025/1A/40"}
+{"company": "nVent", "item": "restructuring", "stated": true, "evidence": "2025/1A/10"}
+{"company": "nVent", "item": "deal", "stated": true, "evidence": "2025/7/11"}
+{"company": "Medtronic", "item": "customer", "stated": false, "evidence": ""}
+{"company": "Medtronic", "item": "supplier", "stated": true, "evidence": "2025/1A/8"}
+{"company": "Medtronic", "item": "lawsuit", "stated": true, "evidence": "2025/8/429"}
+{"company": "Medtronic", "item": "debt", "stated": true, "evidence": "2025/8/196"}
+{"company": "Medtronic", "item": "covenant", "stated": false, "evidence": ""}
+{"company": "Medtronic", "item": "concern", "stated": false, "evidence": ""}
+{"company": "Medtronic", "item": "auditor", "stated": false, "evidence": ""}
+{"company": "Medtronic", "item": "weakness", "stated": false, "evidence": ""}
+{"company": "Medtronic", "item": "impairment", "stated": false, "evidence": ""}
+{"company": "Medtronic", "item": "breach", "stated": true, "evidence": "2025/1A/45"}
+{"company": "Medtronic", "item": "restructuring", "stated": true, "evidence": "2025/7/66"}
+{"company": "Medtronic", "item": "deal", "stated": null, "evidence": ""}
+{"company": "Luxfer", "item": "customer", "stated": false, "evidence": ""}
+{"company": "Luxfer", "item": "supplier", "stated": null, "evidence": ""}
+{"company": "Luxfer", "item": "lawsuit", "stated": true, "evidence": "2025/3/1"}
+{"company": "Luxfer", "item": "debt", "stated": true, "evidence": "2025/8/168"}
+{"company": "Luxfer", "item": "covenant", "stated": false, "evidence": ""}
+{"company": "Luxfer", "item": "concern", "stated": false, "evidence": ""}
+{"company": "Luxfer", "item": "auditor", "stated": false, "evidence": ""}
+{"company": "Luxfer", "item": "weakness", "stated": true, "evidence": "2025/9A/2"}
+{"company": "Luxfer", "item": "impairment", "stated": false, "evidence": ""}
+{"company": "Luxfer", "item": "breach", "stated": true, "evidence": "2025/1A/47"}
+{"company": "Luxfer", "item": "restructuring", "stated": true, "evidence": "2025/7/20"}
+{"company": "Luxfer", "item": "deal", "stated": true, "evidence": "2025/7/22"}
+{"company": "Progress Software", "item": "customer", "stated": false, "evidence": ""}
+{"company": "Progress Software", "item": "supplier", "stated": false, "evidence": ""}
+{"company": "Progress Software", "item": "lawsuit", "stated": true, "evidence": "2025/8/309"}
+{"company": "Progress Software", "item": "debt", "stated": true, "evidence": "2025/8/171"}
+{"company": "Progress Software", "item": "covenant", "stated": false, "evidence": ""}
+{"company": "Progress Software", "item": "concern", "stated": false, "evidence": ""}
+{"company": "Progress Software", "item": "auditor", "stated": false, "evidence": ""}
+{"company": "Progress Software", "item": "weakness", "stated": false, "evidence": ""}
+{"company": "Progress Software", "item": "impairment", "stated": false, "evidence": ""}
+{"company": "Progress Software", "item": "breach", "stated": true, "evidence": "2025/1A/20"}
+{"company": "Progress Software", "item": "restructuring", "stated": true, "evidence": "2025/7/48"}
+{"company": "Progress Software", "item": "deal", "stated": false, "evidence": ""}
+{"company": "U.S. Steel", "item": "customer", "stated": true, "evidence": "2025/1/17"}
+{"company": "U.S. Steel", "item": "supplier", "stated": false, "evidence": ""}
+{"company": "U.S. Steel", "item": "lawsuit", "stated": true, "evidence": "2025/3/5"}
+{"company": "U.S. Steel", "item": "debt", "stated": true, "evidence": "2025/8/316"}
+{"company": "U.S. Steel", "item": "covenant", "stated": false, "evidence": ""}
+{"company": "U.S. Steel", "item": "concern", "stated": false, "evidence": ""}
+{"company": "U.S. Steel", "item": "auditor", "stated": false, "evidence": ""}
+{"company": "U.S. Steel", "item": "weakness", "stated": false, "evidence": ""}
+{"company": "U.S. Steel", "item": "impairment", "stated": false, "evidence": ""}
+{"company": "U.S. Steel", "item": "breach", "stated": true, "evidence": "2025/1A/49"}
+{"company": "U.S. Steel", "item": "restructuring", "stated": true, "evidence": "2025/7/64"}
+{"company": "U.S. Steel", "item": "deal", "stated": true, "evidence": "2025/7/2"}
+{"company": "Lifeway Foods", "item": "customer", "stated": true, "evidence": "2025/8/177"}
+{"company": "Lifeway Foods", "item": "supplier", "stated": true, "evidence": "2025/1A/11"}
+{"company": "Lifeway Foods", "item": "lawsuit", "stated": true, "evidence": "2025/1A/38"}
+{"company": "Lifeway Foods", "item": "debt", "stated": false, "evidence": ""}
+{"company": "Lifeway Foods", "item": "covenant", "stated": false, "evidence": ""}
+{"company": "Lifeway Foods", "item": "concern", "stated": false, "evidence": ""}
+{"company": "Lifeway Foods", "item": "auditor", "stated": false, "evidence": ""}
+{"company": "Lifeway Foods", "item": "weakness", "stated": false, "evidence": ""}
+{"company": "Lifeway Foods", "item": "impairment", "stated": false, "evidence": ""}
+{"company": "Lifeway Foods", "item": "breach", "stated": null, "evidence": ""}
+{"company": "Lifeway Foods", "item": "restructuring", "stated": false, "evidence": ""}
+{"company": "Lifeway Foods", "item": "deal", "stated": false, "evidence": ""}
+{"company": "Costco", "item": "customer", "stated": false, "evidence": ""}
+{"company": "Costco", "item": "supplier", "stated": false, "evidence": ""}
+{"company": "Costco", "item": "lawsuit", "stated": true, "evidence": "2025/8/203"}
+{"company": "Costco", "item": "debt", "stated": true, "evidence": "2025/8/137"}
+{"company": "Costco", "item": "covenant", "stated": false, "evidence": ""}
+{"company": "Costco", "item": "concern", "stated": false, "evidence": ""}
+{"company": "Costco", "item": "auditor", "stated": false, "evidence": ""}
+{"company": "Costco", "item": "weakness", "stated": false, "evidence": ""}
+{"company": "Costco", "item": "impairment", "stated": false, "evidence": ""}
+{"company": "Costco", "item": "breach", "stated": null, "evidence": ""}
+{"company": "Costco", "item": "restructuring", "stated": false, "evidence": ""}
+{"company": "Costco", "item": "deal", "stated": false, "evidence": ""}

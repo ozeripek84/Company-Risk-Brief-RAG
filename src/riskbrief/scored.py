@@ -1,0 +1,135 @@
+"""Everything that is measured without a language model, from the stored drafts and the labels.
+
+Labels of a sentence (`evals/labels/sentences.jsonl`), given without seeing what the checker said:
+cited    the cited passage says it
+report   the cited passage does not say it, or none is cited, but the reports do
+none     the reports do not say it
+"""
+
+import json
+import time
+
+from . import brief, checklist, compared, controls, measure
+from .check import DEFAULT, MODELS, Checker
+from .data import companies, passages, years
+from .search import Encoder, Index, indexed, only
+from .with_langchain import LangChainIndex
+
+LABELS = compared.LABELS
+WRITTEN = ("search", "guess", "whole")  # `checked` is `search` without the sentences that fail
+
+
+def names(part: str) -> list[str]:
+    return [name for name, row in companies().items() if row["part"] == part]
+
+
+def lines(name: str) -> list[dict]:
+    return [json.loads(line) for line in (LABELS / f"{name}.jsonl").read_text(encoding="utf-8").splitlines()]
+
+
+def sentences(company: str, checker: Checker, labels: dict) -> tuple[list[dict], float]:
+    """The verdict on every sentence of the setups, next to its label, and the seconds of the check."""
+    out, seconds = [], 0.0
+    for setup in WRITTEN:
+        claims = measure.stored_claims(company, setup)
+        started = time.perf_counter()
+        if setup != "whole":  # it cites nothing, so nothing can be checked
+            brief.check(claims, checker)
+        seconds += (time.perf_counter() - started) * (setup == "search")
+        for i, c in enumerate(claims):
+            row = {"company": company, "setup": setup, "row": i, "part": c.part}
+            out.append(row | {"label": labels[company, setup, i], "problem": c.problem})
+    return out, seconds
+
+
+def points(company: str, checker: Checker, truth: dict) -> list[dict]:
+    """The checklist: what the model claimed, what is left after the check, and what the report says."""
+    known = {p.id: p for p in indexed(company)}
+    items = {item.id: item for item in checklist.ITEMS}
+    found = [
+        checklist.Evidence(items[r["item"]], known.get(r["source"]), r["quote"])
+        for r in measure.stored(company)["checklist"]["rows"]
+    ]
+    checklist.check(found, company, checker)
+    return [
+        {
+            "company": company,
+            "item": e.item.id,
+            "claimed": e.source is not None,
+            "problem": e.problem,
+            **truth[company, e.item.id],
+        }
+        for e in found
+    ]
+
+
+def same_with_langchain(indexes: dict[str, Index]) -> dict:
+    """Every search of the briefs and the checklists, in plain code and through LangChain."""
+    searches = same = 0
+    for company, index in indexes.items():
+        other, year = LangChainIndex(index), years(company)[-1]
+        wanted = [
+            (q, only(company, year, brief.SECTIONS[part])) for part, qs in brief.ASKED.items() for q in qs
+        ]
+        wanted += [(item.search, only(company, year)) for item in checklist.ITEMS]
+        for text, where in wanted:
+            searches += 1
+            same += index.search(text, where, 5) == other.search(text, where, 5)
+    return {"searches": searches, "same passages in the same order": same}
+
+
+def coverage(company: str, labels: dict) -> list[dict]:
+    """New and removed risks of the latest report, confirmed by a label, and who mentions them."""
+    before, year = years(company)[-2:]
+    truth = compared.labels()
+    out = []
+    for (name, b, y, side, place), label in truth.items():
+        if (name, b, y, label) == (company, before, year, "absent"):
+            title = brief.changes.risks(passages(company, b if side == "old" else y, "1A"))[place].title
+            kind = "removed" if side == "old" else "new"
+            row = {"company": company, "kind": kind, "place": place, "title": title[:80]}
+            out.append(row | {"told by": labels.get((company, side, place), {})})
+    return out
+
+
+def save(name: str, found: dict | list) -> None:
+    measure.RESULTS.mkdir(parents=True, exist_ok=True)
+    (measure.RESULTS / f"{name}.json").write_text(json.dumps(found, ensure_ascii=False, indent=1) + "\n")
+
+
+def score() -> None:
+    save("changes", compared.score())
+    checker, encoder = Checker(), Encoder()
+    labels = {(r["company"], r["setup"], r["row"]): r["label"] for r in lines("sentences")}
+    truth = {(r["company"], r["item"]): {k: r[k] for k in ("stated", "evidence")} for r in lines("checklist")}
+    told = {(r["company"], r["side"], r["place"]): r["told"] for r in lines("covered")}
+    rows, items, risks, control, seconds, indexes = [], [], [], [], {}, {}
+    for company in names("test"):
+        indexes[company] = index = Index(indexed(company), encoder)
+        mine, seconds[company] = sentences(company, checker, labels)
+        rows += mine
+        items += points(company, checker, truth)
+        risks += coverage(company, told)
+        for kind, claims in controls.sets(company, index).items():
+            brief.check(claims, checker)
+            control += [
+                {"company": company, "control": kind, "text": c.text, "problem": c.problem} for c in claims
+            ]
+        print(company, len(mine), round(seconds[company], 1), flush=True)
+    model = MODELS[DEFAULT]
+    spent = {
+        c: {k: v["spent"] for k, v in measure.stored(c).items() if isinstance(v, dict)} for c in names("test")
+    }
+    save(
+        "briefs",
+        {
+            "checker": {"model": model.name, "least": model.least},
+            "sentences": rows,
+            "main changes": risks,
+            "spent": spent,
+            "check seconds": {k: round(v, 1) for k, v in seconds.items()},
+        },
+    )
+    save("checklist", items)
+    save("controls", control)
+    save("langchain", same_with_langchain(indexes))
