@@ -21,6 +21,13 @@ def row(claim: brief.Claim) -> dict:
     return out | {k: v for k in ("kind", "question") if (v := getattr(claim, k))}
 
 
+def other(company: str) -> str:
+    """The company whose reports the model gets in the control: the next one of the same part."""
+    part = companies()[company]["part"]
+    names = [name for name, row in companies().items() if row["part"] == part]
+    return names[(names.index(company) + 1) % len(names)]
+
+
 def drafts(model, index: Index, company: str) -> dict:
     jobs = {
         "search": lambda: [row(c) for c in brief.write(model, index, company)],
@@ -30,6 +37,13 @@ def drafts(model, index: Index, company: str) -> dict:
             for e in checklist.fill(model, index, company)
         ],
         "whole": lambda: [row(c) for c in brief.write_whole(model, company)],
+        # Last, because it replaces the index.
+        "other": lambda: [
+            row(c)
+            for c in brief.write(
+                model, Index(indexed(other(company)), index.encoder), other(company), name=company
+            )
+        ],
     }
     out = {"company": company, "model": model.model}
     for name, job in jobs.items():
@@ -51,7 +65,7 @@ def stored(company: str) -> dict:
 
 
 def stored_claims(company: str, setup: str) -> list[brief.Claim]:
-    known = {p.id: p for p in indexed(company)}
+    known = {p.id: p for p in indexed(other(company) if setup == "other" else company)}
     return [
         brief.Claim(**r | {"sources": [known[i] for i in r["sources"]]})
         for r in stored(company)[setup]["rows"]

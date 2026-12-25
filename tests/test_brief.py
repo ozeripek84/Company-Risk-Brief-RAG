@@ -77,6 +77,13 @@ def test_a_full_brief_has_four_parts(server, acme, index):
     assert all(c.sources for c in out)
 
 
+def test_the_control_asks_about_a_company_that_the_reports_are_not_about(server, acme, index):
+    brief.write(llm.connect(), index, acme, name="Other Corp")
+    assert len(server.seen) == 4
+    for prompt in prompts(server):
+        assert "Other Corp" in prompt and "Acme" not in prompt
+
+
 class Never:
     def supports(self, source, sentence):
         return False

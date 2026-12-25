@@ -114,7 +114,7 @@ def main_changes(company: str, before: int, year: int) -> list[changes.Change]:
     return sorted(found, key=lambda c: c.kind == "changed")
 
 
-def write_changes(model, company: str, before: int, year: int, found: list[changes.Change]) -> list[Claim]:
+def write_changes(model, name: str, before: int, year: int, found: list[changes.Change]) -> list[Claim]:
     shown: list[Passage] = []
     kinds: list[str] = []
     lines = []
@@ -131,7 +131,7 @@ def write_changes(model, company: str, before: int, year: int, found: list[chang
                 lines.append(f"[{len(shown)}] {where}{text[:SHOWN]}")
     if not shown:
         return []
-    task = TASK["changes"].format(company=company, before=before, year=year)
+    task = TASK["changes"].format(company=name, before=before, year=year)
     out = ask(model, "changes", "\n".join(lines), task, shown)
     for claim in out:
         if claim.sources:
@@ -151,15 +151,19 @@ def ask(model, part: str, text: str, task: str, shown: list[Passage]) -> list[Cl
     return claims(part, model.complete(RULES, f"{text}\n\n{task}", form)["sentences"], shown)
 
 
-def write(model, index: Index, company: str) -> list[Claim]:
-    """The setup `search`: every sentence with its sources, nothing checked."""
+def write(model, index: Index, company: str, name: str = "") -> list[Claim]:
+    """The setup `search`: every sentence with its sources, nothing checked.
+
+    With another name the model is asked about a company whose reports it does not get, as a control.
+    """
     *_, before, year = years(company)
-    out = write_changes(model, company, before, year, main_changes(company, before, year))
+    name = name or company
+    out = write_changes(model, name, before, year, main_changes(company, before, year))
     for part, questions in ASKED.items():
         found = index.several(questions, only(company, year, SECTIONS[part]), 2)
         text = "\n".join(f"[{i}] {p.title}\n{p.text[:SHOWN]}" for i, p in enumerate(found, 1))
         if found:
-            out += ask(model, part, text, TASK[part].format(company=company, n=4), found)
+            out += ask(model, part, text, TASK[part].format(company=name, n=4), found)
     return out
 
 
