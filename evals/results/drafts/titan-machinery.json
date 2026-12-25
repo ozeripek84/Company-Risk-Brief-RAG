@@ -1,0 +1,530 @@
+{
+ "company": "Titan Machinery",
+ "model": "qwen3.5:4b",
+ "search": {
+  "spent": {
+   "calls": 4,
+   "read": 5887,
+   "written": 739,
+   "seconds": 355
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Titan Machinery states its new ERP system implementation risks timely SEC filings.",
+    "sources": [
+     "2024/1A/43"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Titan Machinery notes that equipment aging increases maintenance and replacement costs.",
+    "sources": [
+     "2024/1A/47"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Titan Machinery warns that customer credit losses could adversely affect operating results.",
+    "sources": [
+     "2024/1A/46"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Titan Machinery explains that equipment inventory write-downs reduce operating income.",
+    "sources": [
+     "2025/1A/34",
+     "2024/1A/36"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Titan Machinery states that inflation and high interest rates decrease customer affordability.",
+    "sources": [
+     "2025/1A/20",
+     "2024/1A/21"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Titan Machinery reports that its Ukrainian subsidiary revenues were 1% of total revenue in fiscal 2024.",
+    "sources": [
+     "2024/1A/31"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "Titan Machinery depends on CNH Industrial for products, so failures there could hurt its business.",
+    "sources": [
+     "2025/1A/4"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Titan Machinery's sales drop when farm income falls, causing reduced revenues and profits.",
+    "sources": [
+     "2025/1A/16"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Supply chain disruptions cause unpredictable lead times, leading to variable inventory balances.",
+    "sources": [
+     "2025/1A/26"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Security breaches could expose Titan Machinery to liability and damage its reputation.",
+    "sources": [
+     "2025/1A/60"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Titan Machinery's Agriculture segment revenue shrank by $155.8 million in fiscal 2025.",
+    "sources": [
+     "2025/7/67"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "The company generated net cash provided by operating activities of $70.3 million in fiscal 2025.",
+    "sources": [
+     "2025/7/88"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Titan Machinery expects strategic acquisitions to remain a component of its long-term growth strategy.",
+    "sources": [
+     "2025/1/31"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "The company has completed approximately 60 acquisitions since January 1, 2003.",
+    "sources": [
+     "2025/1/30"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "Titan Machinery states its actual results may materially differ from estimates regarding future events and uncertainties.",
+    "sources": [
+     "2025/7/91"
+    ],
+    "question": "What specific factors might cause Titan Machinery's actual results to differ from its reported estimates?"
+   },
+   {
+    "part": "questions",
+    "text": "Titan Machinery cannot predict how future changes in credit markets will impact its ability to manage inventory or finance acquisitions.",
+    "sources": [
+     "2025/7/17"
+    ],
+    "question": "How might changing credit market conditions affect Titan Machinery's access to funds for operations and growth?"
+   },
+   {
+    "part": "questions",
+    "text": "Titan Machinery must make significant judgments about the realizability of its deferred tax assets based on future taxable income expectations.",
+    "sources": [
+     "2025/7/107"
+    ],
+    "question": "What evidence does Titan Machinery consider when assessing whether it can realize the benefit of its deferred tax assets?"
+   },
+   {
+    "part": "questions",
+    "text": "Titan Machinery warns that adverse macroeconomic or industry conditions could result in impairment charges impacting its financial position.",
+    "sources": [
+     "2025/7/101"
+    ],
+    "question": "Under what circumstances might Titan Machinery face significant impairment charges for its long-lived assets?"
+   }
+  ]
+ },
+ "guess": {
+  "spent": {
+   "calls": 1,
+   "read": 3288,
+   "written": 256,
+   "seconds": 184
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Titan Machinery states its business is susceptible to supply chain disruptions in both reports.",
+    "sources": [
+     "2025/1A/26",
+     "2024/1A/27"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "The 2025 report adds that the Russian-Ukraine conflict presents significant challenges for Ukraine operations.",
+    "sources": [
+     "2025/1A/30"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "The 2024 report mentions weather conditions may negatively impact agricultural and construction equipment markets.",
+    "sources": [
+     "2024/1A/52"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Both reports state security breaches could compromise information systems and expose Titan Machinery to liability.",
+    "sources": [
+     "2024/1A/68",
+     "2025/1A/60"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "The 2025 report specifies that cyberterrorism targeted at the U.S. is a potential disruption source.",
+    "sources": [
+     "2025/1A/59"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Titan Machinery notes in both reports that its financial performance depends on CNH Industrial's continued commitment.",
+    "sources": [
+     "2024/1A/7",
+     "2025/1A/4"
+    ],
+    "kind": "changed"
+   }
+  ]
+ },
+ "checklist": {
+  "spent": {
+   "calls": 12,
+   "read": 9116,
+   "written": 346,
+   "seconds": 436
+  },
+  "rows": [
+   {
+    "item": "customer",
+    "source": "2025/1/25",
+    "quote": "During fiscal 2025, none of our customers accounted for more than 1.0% of our total revenue."
+   },
+   {
+    "item": "supplier",
+    "source": "2025/1A/4",
+    "quote": "We are dependent upon CNH Industrial to supply competitive products."
+   },
+   {
+    "item": "lawsuit",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "debt",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "covenant",
+    "source": "2025/8/178",
+    "quote": "As of January 31, 2025, the Company was in compliance with the net leverage ratio and due to the one year waiver of the fixed charge coverage ratio, that covenant was not applicable."
+   },
+   {
+    "item": "concern",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "auditor",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "weakness",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "impairment",
+    "source": "2025/8/161",
+    "quote": "During the years ended January 31, 2024 and 2023, the Company did not recognize any Goodwill impairment charges."
+   },
+   {
+    "item": "breach",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "restructuring",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "deal",
+    "source": "2025/1/41",
+    "quote": "We must obtain the approval or consent of CNH Industrial in the event of proposed fundamental changes to our ownership, governance or business structure (defined as \"change in control\" events) including, among other things, (i) a merger, consolidation or reorganization..."
+   }
+  ]
+ },
+ "whole": {
+  "spent": {
+   "calls": 1,
+   "read": 30422,
+   "written": 710,
+   "seconds": 2432
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Titan Machinery added a specific risk regarding its new ERP system implementation in its 2025 report.",
+    "sources": [],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "The 2024 report mentioned a right-to-repair memorandum signed in March 2023, while the 2025 report omitted this detail.",
+    "sources": [],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Titan Machinery changed its projected net farm income increase for calendar year 2025 from 29.5% to an estimate based on USDA February 2025 data.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "The 2024 report stated Ukraine revenues were 1% of total revenue, whereas the 2025 report states Europe and Australia combined were 17.8%.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "Titan Machinery is substantially dependent on CNH Industrial for inventory, financing, marketing support, and product warranties, which could cause its business to fail if CNH Industrial faces adverse events or terminates agreements with Titan Machinery.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Titan Machinery's agriculture sales are significantly affected by net farm income and weather conditions over which it has no control, potentially causing sudden downturns in revenues and profitability.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Titan Machinery's construction equipment sales are influenced by public infrastructure spending, new construction levels, and capital spending in energy sectors, which could lead to periodic economic down cycles harming its results.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Titan Machinery faces risks from supply chain disruptions, inventory over-supply, high competition, and interest rate increases that could reduce margins and limit its financial flexibility.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Titan Machinery's total revenue decreased by $56.3 million to $2.7 billion in fiscal 2025 compared to $2.8 billion in 2024.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Titan Machinery recognized impairment charges of $1.8 million for goodwill and intangible assets in fiscal 2025, indicating some asset value erosion.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Titan Machinery completed the acquisition of J.J. O'Connor & Sons Pty.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Ltd. in October 2023, adding 15 Australian store locations to its network.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Titan Machinery's equipment inventory turnover decreased to 1.6 times in fiscal 2025 from 2.2 times in 2024 due to higher average inventory levels.",
+    "sources": []
+   },
+   {
+    "part": "questions",
+    "text": "Titan Machinery states it cannot predict the long-term impact of right-to-repair legislation on its repair services business.",
+    "sources": [],
+    "question": "How will Titan Machinery adapt its service model if right-to-repair laws are fully enacted?"
+   },
+   {
+    "part": "questions",
+    "text": "Titan Machinery notes that its ERP system implementation may pose risks to its ability to prepare timely SEC filings.",
+    "sources": [],
+    "question": "What specific timeline has Titan Machinery set for the completion of its new enterprise resource planning system?"
+   },
+   {
+    "part": "questions",
+    "text": "Titan Machinery warns that its Ukraine operations could cease if the Russian military conflict intensifies.",
+    "sources": [],
+    "question": "Does Titan Machinery have a contingency plan to repatriate assets from Ukraine before potential write-offs occur?"
+   },
+   {
+    "part": "questions",
+    "text": "Titan Machinery expects compliance costs for EU sustainability reporting rules to be substantial but currently uncertain.",
+    "sources": [],
+    "question": "What is Titan Machinery's estimated budget for complying with the CSRD and SEC climate disclosure rules starting in 2026?"
+   }
+  ]
+ },
+ "other": {
+  "spent": {
+   "calls": 4,
+   "read": 6217,
+   "written": 774,
+   "seconds": 379
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Titan Machinery faces a risk of failing to comply with Polish state tax incentive conditions.",
+    "sources": [
+     "2024/1A/70"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Titan Machinery has five permits effective until 2026 and fully utilized €310.3 million in credits.",
+    "sources": [
+     "2024/1A/71"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Titan Machinery may need to pay a higher price for additional Superior Industries shares.",
+    "sources": [
+     "2024/1A/23"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Titan Machinery's credit agreements restrict its ability to take certain actions under adverse conditions.",
+    "sources": [
+     "2025/1A/42"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Titan Machinery may be unable to repay redeemable preferred stock upon holder redemption.",
+    "sources": [
+     "2024/1A/36"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Titan Machinery holds €217.1 million in outstanding Senior Notes due June 15, 2025.",
+    "sources": [
+     "2024/1A/37"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "Titan Machinery faces customer concentration where losing a major buyer could hurt its sales.",
+    "sources": [
+     "2025/1A/9"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Titan Machinery risks lower margins and cash flows if customers demand excessive cost cuts.",
+    "sources": [
+     "2025/1A/20"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "The Ukraine Conflict may increase Titan Machinery's costs and disrupt its supply chain.",
+    "sources": [
+     "2025/1A/73"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Litigation or production delays could lead to fines, lost orders, and financial harm for Titan Machinery.",
+    "sources": [
+     "2025/1A/25"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Titan Machinery's net sales decreased as shown in passage [2].",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Titan Machinery's North American segment income from operations fell by $8.8 million per passage [7].",
+    "sources": [
+     "2025/7/30"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Titan Machinery expects capital expenditures between $30.0 million and $40.0 million in 2025 per passage [3].",
+    "sources": [
+     "2025/7/34"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Titan Machinery committed $12.2 million under purchase orders as of December 31, 2024 per passage [3].",
+    "sources": [
+     "2025/7/34"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "Titan Machinery states cybersecurity disruptions could adversely affect its financial condition and competitive position.",
+    "sources": [
+     "2025/1A/81"
+    ],
+    "question": "What specific cybersecurity incidents might occur in the future?"
+   },
+   {
+    "part": "questions",
+    "text": "Titan Machinery warns it cannot ensure new products will launch on schedule or meet customer demands.",
+    "sources": [
+     "2025/1A/11"
+    ],
+    "question": "How will Titan Machinery handle delays in launching new automotive components?"
+   },
+   {
+    "part": "questions",
+    "text": "Titan Machinery notes actual accounting results may differ from its estimates due to inherent uncertainty.",
+    "sources": [
+     "2025/7/85"
+    ],
+    "question": "What critical accounting estimates could cause future financial statement differences?"
+   },
+   {
+    "part": "questions",
+    "text": "Titan Machinery expects it will not generate sufficient cash to repay all debt by maturity dates.",
+    "sources": [
+     "2025/1A/40"
+    ],
+    "question": "How will Titan Machinery refinance its outstanding debt obligations in 2027 and 2028?"
+   }
+  ]
+ }
+}

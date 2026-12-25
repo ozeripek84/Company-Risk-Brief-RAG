@@ -1,0 +1,607 @@
+{
+ "company": "Expro",
+ "model": "qwen3.5:4b",
+ "search": {
+  "spent": {
+   "calls": 4,
+   "read": 5298,
+   "written": 841,
+   "seconds": 147
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Expro states that AI tools may produce inaccurate results or unexpected behaviors.",
+    "sources": [
+     "2025/1A/57",
+     "2025/1A/58"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "Expro notes that competitors might adopt AI more quickly than it does.",
+    "sources": [
+     "2025/1A/57",
+     "2025/1A/58"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "Expro warns that new laws and regulations could impair its ability to compete.",
+    "sources": [
+     "2025/1A/57",
+     "2025/1A/58"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "Expro states that the market price of its common stock may be volatile.",
+    "sources": [
+     "2025/1A/81",
+     "2025/1A/82"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "Expro lists factors such as earnings estimates and executive departures affecting stock price.",
+    "sources": [
+     "2025/1A/81",
+     "2025/1A/82"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "Expro mentions that several U.S. states have adopted mandatory reporting for GHG emissions.",
+    "sources": [
+     "2025/1A/51"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "Expro faces customer consolidation that may reduce demand or force renegotiated contracts.",
+    "sources": [
+     "2025/1A/44",
+     "2025/1A/45"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Adverse weather and natural disasters could damage Expro's facilities and disrupt operations.",
+    "sources": [
+     "2025/1A/47",
+     "2025/1A/48"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Supplier concentration risks mean key disruptions could limit Expro's ability to manufacture products.",
+    "sources": [
+     "2025/1A/46"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Cybersecurity incidents threaten Expro's information systems and may cause operational disruptions.",
+    "sources": [
+     "2025/1A/54",
+     "2025/1A/53"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Expro reported net income of $51.9 million in 2024 compared to a loss of $23.4 million in 2023.",
+    "sources": [
+     "2025/7/39"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Net cash provided by operating activities reached $169.5 million in 2024 versus $138.3 million in 2023.",
+    "sources": [
+     "2025/7/42"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Expro expects demand for its products and services to increase over the next several years.",
+    "sources": [
+     "2025/7/26"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "International upstream investments increased to levels above 2015 figures in 2024.",
+    "sources": [
+     "2025/7/17"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "Expro states its estimates for revenue, assets, and liabilities are based on historical experience but actual results may differ.",
+    "sources": [
+     "2025/7/101"
+    ],
+    "question": "What specific assumptions did Expro use to calculate the carrying values of its assets and liabilities?"
+   },
+   {
+    "part": "questions",
+    "text": "Expro recognizes tax benefits only when it is more likely than not that they will be sustained upon audit by authorities.",
+    "sources": [
+     "2025/7/118"
+    ],
+    "question": "How does Expro determine if a specific tax position will be sustained during an audit?"
+   },
+   {
+    "part": "questions",
+    "text": "Expro uses management estimates for future cash flows and weighted-average cost of capital to value assets in business combinations.",
+    "sources": [
+     "2025/7/107"
+    ],
+    "question": "What valuation techniques did Expro use to determine the fair value of assets acquired in recent business combinations?"
+   },
+   {
+    "part": "questions",
+    "text": "Expro records valuation allowances for deferred tax assets when it is more likely than not they will not be realized.",
+    "sources": [
+     "2025/7/116"
+    ],
+    "question": "What specific factors does Expro consider when deciding whether to record a valuation allowance for its deferred tax assets?"
+   }
+  ]
+ },
+ "guess": {
+  "spent": {
+   "calls": 1,
+   "read": 3433,
+   "written": 219,
+   "seconds": 73
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Expro states in its 2025 report that geopolitical tensions like the Russian war in Ukraine heighten cyberattack risks.",
+    "sources": [
+     "2025/1A/53"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "Expro notes in both reports that customer consolidation may reduce capital spending and demand.",
+    "sources": [
+     "2024/1A/44",
+     "2025/1A/44"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Expro warns in both reports that supplier concentration risks its ability to manufacture products.",
+    "sources": [
+     "2024/1A/46",
+     "2025/1A/46"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Expro mentions in both reports that variable interest rates on its Revolving Credit Facility expose it to risk.",
+    "sources": [
+     "2024/1A/59",
+     "2025/1A/61"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Expro indicates in both reports that severe weather and natural disasters could disrupt operations.",
+    "sources": [
+     "2024/1A/47",
+     "2025/1A/47"
+    ],
+    "kind": "changed"
+   }
+  ]
+ },
+ "checklist": {
+  "spent": {
+   "calls": 12,
+   "read": 10253,
+   "written": 426,
+   "seconds": 183
+  },
+  "rows": [
+   {
+    "item": "customer",
+    "source": "2025/8/170",
+    "quote": "One customer in our ESSA segment accounted for 10.5% and 12.5% of our revenue in the years ended December 31, 2024 and 2023, respectively."
+   },
+   {
+    "item": "supplier",
+    "source": "2025/1A/46",
+    "quote": "Certain of our product lines depend on a limited number of third party suppliers."
+   },
+   {
+    "item": "lawsuit",
+    "source": "2025/8/277",
+    "quote": "On April 26, 2023, the SEC issued a cease-and-desist order against the Company pursuant to section 21C of the Securities Exchange Act of 1934 ("
+   },
+   {
+    "item": "debt",
+    "source": "2025/8/252",
+    "quote": "The maturity date of the Amended and Restated Facility Agreement is October 6, 2026."
+   },
+   {
+    "item": "covenant",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "concern",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "auditor",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "weakness",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "impairment",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "breach",
+    "source": "2025/1A/54",
+    "quote": "We have experienced, and expect to continue to experience, cyber intrusions and attacks on our information systems and our operational technology."
+   },
+   {
+    "item": "restructuring",
+    "source": "2025/7/83",
+    "quote": "Severance and other expense for the year ended December 31, 2024 increased by $2.7 million, to $17.0 million as compared to $14.4 million for the year ended December 31, 2023. The increase was primarily attributable to the recognition of restructuring costs partially offset by a valuation adjustment of contingent consideration."
+   },
+   {
+    "item": "deal",
+    "source": null,
+    "quote": ""
+   }
+  ]
+ },
+ "whole": {
+  "spent": {
+   "calls": 1,
+   "read": 33567,
+   "written": 1241,
+   "seconds": 1409
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Expro's 2025 report mentions an economic slowdown or recession in the U.S. and other countries as a risk factor.",
+    "sources": [],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "The 2024 report did not explicitly list an economic slowdown or recession in the U.S. as a specific risk.",
+    "sources": [],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Both reports mention the Russian war in Ukraine and Middle East tensions, but the 2025 text adds 'an economic slowdown'.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "The 2024 report specifies Oak Hill Advisors' influence threshold at 10% or 20%, while the 2025 text mentions 20% and 10% differently.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "Declining oil and gas prices could force Expro to record asset impairments that materially damage its operating results and financial condition.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "The company faces risks from global economic conditions reducing customer capital spending and payment ability.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Hazardous drilling accidents can cause catastrophic consequences, personal injury, and environmental harm that insurance may not fully cover.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Operating in countries with political instability exposes Expro to expropriation, currency shortages, and local manager liability for government actions.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "These risks could lead to significant losses, suspension of operations, or inability to raise capital.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Expro's business depends on oil and gas prices and customer capital spending levels which fluctuate with global economic conditions.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "If commodity prices decline, customers may cancel programs, renegotiate contracts, or fail to pay vendors including Expro.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "A prolonged reduction in prices could require Expro to record asset impairments that materially adversely affect its operating results and financial condition.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "The company faces risks from geopolitical events like the Russian war in Ukraine and Middle East tensions impacting demand for crude oil and natural gas.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "These factors contribute to price volatility which reduces demand for Expro's services and products.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Expro relies on information systems vulnerable to sophisticated cybersecurity threats like ransomware and unauthorized data access.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Cyber incidents could result in the disclosure of confidential customer information, theft of intellectual property, and significant financial costs for remediation.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "The company faces risks from geopolitical tensions heightening the risk of cyberattacks on its operational technology and information systems.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Although Expro has experienced cyber intrusions, none have resulted in a material cybersecurity intrusion or data breach to date.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Failure to adapt to these evolving threats could damage Expro's reputation and lead to liability under data privacy laws.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Expro operates internationally where political instability, currency exchange controls, and trade sanctions pose significant operational risks.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Local managers in some countries may be personally liable for company acts or subject to prosecution by local governments.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "The company faces risks from complex import/export regulations and economic sanctions administered by the U.S. Department of the Treasury's Office of Foreign Assets Control.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Failure to comply with these laws could result in criminal penalties, debarment from government contracts, and seizure of shipments.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Expro's revenue exposure to countries subject to trade sanctions creates uncertainty about its ability to provide products or services globally.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Expro reported revenue for the year ended December 31, 2024 of $1,712.8 million, an increase of $200.0 million compared to $1,512.8 million in 2023.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Net income for the year ended December 31, 2024 was $51.9 million, a shift from a net loss of $23.4 million in 2023.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Adjusted EBITDA increased by $98.5 million to $347.4 million for the year ended December 31, 2024 compared to $248.9 million in 2023.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Expro's total capital expenditures were $143.6 million for the year ended December 31, 2024, with approximately 90% used for equipment purchases.",
+    "sources": []
+   },
+   {
+    "part": "questions",
+    "text": "It is uncertain whether Expro's Adjusted EBITDA reserves will be sufficient to meet write-offs of uncollectible receivables if customers experience financial difficulty.",
+    "sources": [],
+    "question": "Will Expro's credit loss reserves cover potential bad debts from energy industry customers?"
+   },
+   {
+    "part": "questions",
+    "text": "It is uncertain whether Expro will be able to adapt its business to the effects of the energy transition in a timely and effective manner.",
+    "sources": [],
+    "question": "How will Expro maintain demand for its services if the global energy sector shifts faster than anticipated toward renewable energy?"
+   },
+   {
+    "part": "questions",
+    "text": "It is uncertain whether Expro's indemnification arrangements will protect it from significant financial losses if customers fail to meet their indemnity obligations.",
+    "sources": [],
+    "question": "Can Expro rely on customer indemnities to cover liabilities arising from hazardous drilling accidents or environmental harm?"
+   },
+   {
+    "part": "questions",
+    "text": "It is uncertain whether Expro's Dutch corporate law provisions will discourage takeover attempts beneficial to shareholders.",
+    "sources": [],
+    "question": "Will the specific articles of association and Dutch laws make it difficult for a third party to acquire Expro even if beneficial?"
+   }
+  ]
+ },
+ "other": {
+  "spent": {
+   "calls": 4,
+   "read": 5238,
+   "written": 807,
+   "seconds": 137
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Expro anticipates supply chain pressures and inflationary cost increases due to potential tariffs.",
+    "sources": [
+     "2025/1A/15"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Expro uses derivative financial instruments to manage foreign currency exchange exposures.",
+    "sources": [
+     "2025/1A/34"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Expro began using 80/20 guiding principles in 2024 to focus on key customers and products.",
+    "sources": [
+     "2025/1A/13"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Expro saw higher than anticipated demand in its pool business during 2021.",
+    "sources": [
+     "2024/1A/2"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "The U.K. completed passage of legislation to comply with the Pillar Two framework in 2024.",
+    "sources": [
+     "2024/1A/70"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Expro faces competition from rivals developing superior products and services with emerging technologies.",
+    "sources": [
+     "2025/1A/8"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "Expro faces the risk that losing or delaying purchases from its largest customer, which accounts for 15% of sales, could harm its business.",
+    "sources": [
+     "2025/1A/28"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Expro faces the risk that supply chain interruptions from events like pandemics or tariffs could negatively impact its ability to produce and deliver products.",
+    "sources": [
+     "2025/1A/18"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Expro faces the risk that increased leverage or unavailable financing could harm its financial condition and results of operations.",
+    "sources": [
+     "2025/1A/40"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Expro faces the risk that cybersecurity threats or inaccurate sustainability claims could expose it to regulatory, financial, and reputational risks.",
+    "sources": [
+     "2025/1A/61"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Expro reported a net sales decrease of $21.7 million in 2024 compared to 2023.",
+    "sources": [
+     "2025/7/11"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Operating income for Expro rose by 8.7 percent to $803.8 million in 2024.",
+    "sources": [
+     "2025/7/11"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Expro's backlog of orders decreased from the prior year as it trended toward historical levels.",
+    "sources": [
+     "2025/7/60"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Net cash provided by operating activities was $757.8 million in 2024 versus $653.1 million in 2023.",
+    "sources": [
+     "2025/7/68"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "Expro states it may not achieve expected benefits from its business initiatives.",
+    "sources": [
+     "2025/1A/14"
+    ],
+    "question": "What specific benefits might Expro fail to realize if these initiatives are not executed as planned?"
+   },
+   {
+    "part": "questions",
+    "text": "Expro notes litigation outcomes cannot be predicted with certainty and could result in material charges.",
+    "sources": [
+     "2025/7/102",
+     "2025/1A/70"
+    ],
+    "question": "How might unresolved or unfavorable legal proceedings impact Expro's financial position?"
+   },
+   {
+    "part": "questions",
+    "text": "Expro admits it may not be able to identify, finance, or complete suitable acquisitions and investments.",
+    "sources": [
+     "2025/1A/12"
+    ],
+    "question": "What risks does Expro face if it cannot successfully integrate acquired businesses into its operations?"
+   },
+   {
+    "part": "questions",
+    "text": "Expro indicates insurance coverage is not available for some claims and may be disputed by carriers.",
+    "sources": [
+     "2025/1A/70"
+    ],
+    "question": "In what ways might insufficient or disputed insurance protection expose Expro to unmanageable liabilities?"
+   }
+  ]
+ }
+}

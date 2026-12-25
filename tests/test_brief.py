@@ -66,6 +66,14 @@ def test_every_sentence_is_a_claim_of_its_own():
     ]
 
 
+def test_a_sentence_that_the_limit_cut_is_dropped():
+    long = "Acme sells pipes. Acme " + "really " * 60
+    assert [c.text for c in brief.claims("risks", [{"text": long[: brief.LONG]}], [])] == [
+        "Acme sells pipes."
+    ]
+    assert brief.claims("risks", [{"text": long[18 : 18 + brief.LONG]}], []) == []
+
+
 def test_the_whole_reports_go_in_without_a_search(server, acme):
     server.output = {
         "changes": [{"text": "Tariffs are new.", "kind": "new"}],

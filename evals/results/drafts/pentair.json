@@ -1,0 +1,430 @@
+{
+ "company": "Pentair",
+ "model": "qwen3.5:4b",
+ "search": {
+  "spent": {
+   "calls": 4,
+   "read": 5238,
+   "written": 809,
+   "seconds": 212
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Pentair faces ongoing supply chain pressure and inflationary cost increases due to potential tariffs.",
+    "sources": [
+     "2025/1A/15"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Pentair risks failed foreign currency hedging if it does not effectively monitor exchange exposures.",
+    "sources": [
+     "2025/1A/34"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Pentair may reduce revenues by exiting certain customers and products using 80/20 guiding principles.",
+    "sources": [
+     "2025/1A/13"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Pentair saw higher than anticipated demand in its pool business during 2021 that declined later.",
+    "sources": [
+     "2024/1A/2"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "The U.K. completed passage of legislation to comply with the Pillar Two framework at the start of 2024.",
+    "sources": [
+     "2024/1A/70"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Pentair faces competition from rivals developing superior products and services with emerging technologies.",
+    "sources": [
+     "2025/1A/8"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "Pentair faces the risk that losing or delaying purchases from its largest customer, which accounts for 15% of sales, could harm its business.",
+    "sources": [
+     "2025/1A/28"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Pentair risks supply chain interruptions from events like pandemics or tariffs, which could negatively impact its ability to produce and deliver products.",
+    "sources": [
+     "2025/1A/18"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Pentair is exposed to increased leverage risks that might prevent it from servicing debt or meeting cash requirements if financing becomes unavailable.",
+    "sources": [
+     "2025/1A/40"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Pentair faces regulatory and financial risks related to climate change claims, which could lead to lawsuits or increased compliance costs.",
+    "sources": [
+     "2025/1A/61"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Pentair saw net sales decrease by $21.7 million from 2023 to 2024.",
+    "sources": [
+     "2025/7/11"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Operating income for Pentair rose to $803.8 million in 2024 compared to 2023.",
+    "sources": [
+     "2025/7/11"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Pentair's backlog of orders decreased from the prior year levels in 2024.",
+    "sources": [
+     "2025/7/60"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Net cash provided by operating activities for Pentair was $757.8 million in 2024.",
+    "sources": [
+     "2025/7/68"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "Pentair states litigation outcomes are unpredictable and may cause material financial impact.",
+    "sources": [
+     "2025/7/102",
+     "2025/1A/70"
+    ],
+    "question": "What specific legal risks could unexpectedly change Pentair's financial position?"
+   },
+   {
+    "part": "questions",
+    "text": "Pentair admits insurance coverage is insufficient for some claims and costs may rise.",
+    "sources": [
+     "2025/1A/70"
+    ],
+    "question": "How might a lack of adequate product liability insurance affect Pentair's future expenses?"
+   },
+   {
+    "part": "questions",
+    "text": "Pentair warns that business initiatives like growth and margin expansion may fail to deliver.",
+    "sources": [
+     "2025/1A/14"
+    ],
+    "question": "What happens if Pentair cannot execute its planned operational efficiency initiatives?"
+   },
+   {
+    "part": "questions",
+    "text": "Pentair notes that acquisitions might consume significant resources or result in impairment charges.",
+    "sources": [
+     "2025/1A/12"
+    ],
+    "question": "Could a failed acquisition ultimately harm Pentair's business condition and results of operations?"
+   }
+  ]
+ },
+ "guess": {
+  "spent": {
+   "calls": 1,
+   "read": 3520,
+   "written": 290,
+   "seconds": 123
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Pentair reported its largest customer sales share increased from 15% in 2023 to 15% in 2024.",
+    "sources": [
+     "2024/1A/26",
+     "2025/1A/28"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Pentair's total debt outstanding decreased from $2,006.8 million in 2023 to $1,663.1 million in 2024.",
+    "sources": [
+     "2024/1A/40",
+     "2025/1A/43"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Pentair added specific references to the Corporate Sustainability Reporting Directive and California requirements in 2025.",
+    "sources": [
+     "2025/1A/61"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "Pentair removed explicit mentions of COVID-19 from its supply chain risk description in 2025.",
+    "sources": [
+     "2024/1A/16",
+     "2025/1A/18"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Pentair changed its description of evolution into smart products to include Internet of Things in 2024.",
+    "sources": [
+     "2024/1A/62",
+     "2025/1A/64"
+    ],
+    "kind": "changed"
+   }
+  ]
+ },
+ "checklist": {
+  "spent": {
+   "calls": 12,
+   "read": 9564,
+   "written": 317,
+   "seconds": 271
+  },
+  "rows": [
+   {
+    "item": "customer",
+    "source": "2025/1A/28",
+    "quote": "Our net sales to our largest customer represented approximately 15% of our consolidated net sales in 2024."
+   },
+   {
+    "item": "supplier",
+    "source": "2025/1A/19",
+    "quote": "For certain products, we may rely on one or very few suppliers."
+   },
+   {
+    "item": "lawsuit",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "debt",
+    "source": "2025/8/182",
+    "quote": "The revolving credit facility has a maturity date of December 16, 2026."
+   },
+   {
+    "item": "covenant",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "concern",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "auditor",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "weakness",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "impairment",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "breach",
+    "source": "2025/1A/65",
+    "quote": "We have experienced cybersecurity incidents"
+   },
+   {
+    "item": "restructuring",
+    "source": "2025/8/145",
+    "quote": "Restructuring and Transformation Program initiatives during the years ended December 31, 2024, 2023 and 2022 included a reduction in hourly and salaried headcount of approximately 575 employees, 475 employees and 625 employees, respectively."
+   },
+   {
+    "item": "deal",
+    "source": null,
+    "quote": ""
+   }
+  ]
+ },
+ "whole": {
+  "spent": {
+   "calls": 1,
+   "read": 38004,
+   "written": 2500,
+   "seconds": 3299
+  },
+  "rows": []
+ },
+ "other": {
+  "spent": {
+   "calls": 4,
+   "read": 5976,
+   "written": 798,
+   "seconds": 230
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Pentair risks ERP design flaws interfering with business operations and SEC filings.",
+    "sources": [
+     "2024/1A/43"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Pentair risks equipment malfunction impairing data collection and financial reporting.",
+    "sources": [
+     "2024/1A/44"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Pentair rental fleet aging increases maintenance costs and affects margins.",
+    "sources": [
+     "2024/1A/47"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Pentair sells used equipment at prices potentially lower than its depreciated value.",
+    "sources": [
+     "2024/1A/48"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Pentair extends credit to customers, risking increased losses if many default.",
+    "sources": [
+     "2024/1A/46"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Pentair faces over-supply risks due to equipment order timing and demand variability.",
+    "sources": [
+     "2025/1A/33"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "Pentair depends on CNH Industrial for products, and failures there could materially harm its business.",
+    "sources": [
+     "2025/1A/4"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Agricultural equipment demand downturns can suddenly reduce Pentair's revenues and profit margins.",
+    "sources": [
+     "2025/1A/16"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Supply chain disruptions may cause unpredictable lead times that vary Pentair's inventory balances.",
+    "sources": [
+     "2025/1A/26"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Cybersecurity breaches could compromise Pentair's information systems and expose it to liability.",
+    "sources": [
+     "2025/1A/59"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Pentair's Agriculture segment revenue shrank by $155.8 million in fiscal 2025.",
+    "sources": [
+     "2025/7/67"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Sales decreased by 9.2% due to lower equipment revenue from challenging industry conditions.",
+    "sources": [
+     "2025/7/67"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Operating income fell to 0.1% of total revenue compared to 6.2% in the prior year.",
+    "sources": [
+     "2025/7/40"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Net cash provided by operating activities was $70.3 million in fiscal 2025.",
+    "sources": [
+     "2025/7/88"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "Pentair states actual results may materially differ from its estimates regarding future events and uncertainties.",
+    "sources": [
+     "2025/7/91"
+    ],
+    "question": "What specific factors could cause Pentair's actual financial results to differ significantly from its reported estimates?"
+   },
+   {
+    "part": "questions",
+    "text": "Pentair cannot predict how future changes in credit markets will impact its ability to manage inventory and finance acquisitions.",
+    "sources": [
+     "2025/7/17"
+    ],
+    "question": "How might adverse changes in credit market conditions affect Pentair's liquidity and acquisition financing capabilities?"
+   },
+   {
+    "part": "questions",
+    "text": "Pentair must make significant judgments about the realizability of its deferred tax assets based on future taxable income expectations.",
+    "sources": [
+     "2025/7/107"
+    ],
+    "question": "What evidence does Pentair rely on to determine whether it can fully realize the benefits of its deferred tax assets?"
+   },
+   {
+    "part": "questions",
+    "text": "Pentair cannot assure that future borrowings will be available under its credit facilities to service indebtedness or meet commitments.",
+    "sources": [
+     "2025/7/85"
+    ],
+    "question": "If Pentair fails to generate sufficient cash flow, what alternative financing options might it pursue and how successful could they be?"
+   }
+  ]
+ }
+}

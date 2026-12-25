@@ -1,0 +1,570 @@
+{
+ "company": "Superior Industries",
+ "model": "qwen3.5:4b",
+ "search": {
+  "spent": {
+   "calls": 4,
+   "read": 6217,
+   "written": 828,
+   "seconds": 249
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Superior Industries risks failing to comply with Polish tax incentive conditions and repaying received funds.",
+    "sources": [
+     "2024/1A/70",
+     "2024/1A/71"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Superior Industries faces a higher purchase price for Superior Industries Europe AG shares due to appraisal proceedings.",
+    "sources": [
+     "2024/1A/23"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Superior Industries may be unable to repay redeemable preferred stock upon holder redemption.",
+    "sources": [
+     "2024/1A/36",
+     "2024/1A/67"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Superior Industries faces credit agreement restrictions on asset sales and incurring additional obligations.",
+    "sources": [
+     "2025/1A/42",
+     "2024/1A/37"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Superior Industries risks material adverse effects from pandemics, epidemics, and public health crises.",
+    "sources": [
+     "2025/1A/6",
+     "2024/1A/6"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Superior Industries cannot predict the potential effects of evolving security threats or incidents.",
+    "sources": [
+     "2025/1A/81"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "Superior Industries relies on a limited number of customers, so losing a major client or demand drop hurts its results.",
+    "sources": [
+     "2025/1A/9"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Customer pressure to cut costs could reduce Superior Industries' revenues, margins, and cash flows if savings are insufficient.",
+    "sources": [
+     "2025/1A/20"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "The Ukraine Conflict may increase Superior Industries' costs and disrupt its supply chain while reducing sales and earnings.",
+    "sources": [
+     "2025/1A/73"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Litigation or production delays under customer contracts could lead to fines, lost orders, and adverse financial effects for Superior Industries.",
+    "sources": [
+     "2025/1A/25"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Superior Industries reported a decrease in North American segment income from operations of $8.8 million for 2024.",
+    "sources": [
+     "2025/7/30"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "The company experienced a drop in net cash provided by operating activities to $18.3 million in 2024.",
+    "sources": [
+     "2025/7/71"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Superior Industries expects capital expenditures between $30.0 million and $40.0 million for 2025.",
+    "sources": [
+     "2025/7/34"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "A decrease in net interest expense of $67.1 million was partially offset by a reduction in interest income.",
+    "sources": [
+     "2025/7/23"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "Superior Industries states cybersecurity disruptions could adversely affect its financial condition and competitive position.",
+    "sources": [
+     "2025/1A/81"
+    ],
+    "question": "What specific methods might attackers use to disrupt Superior Industries' systems?"
+   },
+   {
+    "part": "questions",
+    "text": "Superior Industries warns it may be unable to anticipate the techniques needed to defend against future cybersecurity attacks.",
+    "sources": [
+     "2025/1A/81"
+    ],
+    "question": "How will Superior Industries predict the extent and frequency of future cyber incidents?"
+   },
+   {
+    "part": "questions",
+    "text": "Superior Industries notes its current insurance coverage might not be adequate to cover claims from a cybersecurity attack.",
+    "sources": [
+     "2025/1A/81"
+    ],
+    "question": "What is the maximum amount Superior Industries' insurance policy will pay for a cyber breach?"
+   },
+   {
+    "part": "questions",
+    "text": "Superior Industries admits it cannot ensure new products will launch on schedule or meet customer demands.",
+    "sources": [
+     "2025/1A/11"
+    ],
+    "question": "What specific timeline has Superior Industries set for launching its next major automotive component product?"
+   }
+  ]
+ },
+ "guess": {
+  "spent": {
+   "calls": 1,
+   "read": 3632,
+   "written": 200,
+   "seconds": 102
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Superior Industries now faces specific risks from the Ukraine Conflict affecting its supply chain and sales.",
+    "sources": [
+     "2025/1A/73"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "The company added a risk regarding increased tariffs on raw aluminum rising to 25% in March 2025.",
+    "sources": [
+     "2025/1A/13"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "Superior Industries now explicitly states it does not expect to repay all principal due by maturity dates.",
+    "sources": [
+     "2025/1A/40"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "The company clarified that the Revolving Credit Facility and Term Loan Facility mature on December 15, 2027 and December 15, 2028.",
+    "sources": [
+     "2025/1A/42"
+    ],
+    "kind": "changed"
+   }
+  ]
+ },
+ "checklist": {
+  "spent": {
+   "calls": 12,
+   "read": 8965,
+   "written": 334,
+   "seconds": 198
+  },
+  "rows": [
+   {
+    "item": "customer",
+    "source": "2025/8/80",
+    "quote": "The related percentage of total sales for the following customers each accounted for 10% or more of the Company's total sales for the years ended December 31, 2024 and 2023:"
+   },
+   {
+    "item": "supplier",
+    "source": "2025/1/17",
+    "quote": "Our aluminum requirements are met through purchase orders with major global producers."
+   },
+   {
+    "item": "lawsuit",
+    "source": "2025/3/2",
+    "quote": "In March 2022, the German Federal Cartel Office initiated an investigation related to European light alloy wheel manufacturers, including Superior Industries Europe AG (a wholly owned subsidiary of the Company), on suspicion of conduct restricting competition."
+   },
+   {
+    "item": "debt",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "covenant",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "concern",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "auditor",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "weakness",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "impairment",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "breach",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "restructuring",
+    "source": "2025/8/232",
+    "quote": "During 2024, the Company initiated a program to reduce its global workforce..."
+   },
+   {
+    "item": "deal",
+    "source": "2025/1A/51",
+    "quote": "including restrictions on our ability to: ... engage in mergers or consolidations or sell all or substantially all of our assets;"
+   }
+  ]
+ },
+ "whole": {
+  "spent": {
+   "calls": 1,
+   "read": 35808,
+   "written": 1333,
+   "seconds": 2006
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Superior Industries now reports a $520.0 million Term Loan Facility maturing in 2028 instead of the previous $400.0 million facility.",
+    "sources": [],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "The report filed in 2025 includes specific details about a $79.6 million loss on deconsolidation of its German subsidiary SPG.",
+    "sources": [],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "Superior Industries now faces potential new tariffs of up to 25% on imports from Mexico and Canada effective March 4, 2025.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "The 2025 report states that automotive industry production volumes in primary markets declined 3.9% during the year ended December 31, 2024.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "Volatility in the cyclical automotive industry could materially adversely affect Superior Industries' financial performance and cash flows due to fluctuating consumer demand and economic conditions in Europe and the United States.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "The company faces significant competition from larger competitors and low-cost foreign producers, which threatens its ability to maintain manufacturing capacity and global market share.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Public health crises and supply chain disruptions, such as semiconductor shortages, could reduce production volumes and increase costs for Superior Industries' operations.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "High levels of indebtedness and restrictive credit covenants limit the company's flexibility to refinance debt or respond to economic downturns without risking an event of default.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "These risks collectively expose Superior Industries to potential declines in sales, increased expenses, and reduced liquidity that could impair its financial condition and operating results.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "The company may be unable to successfully launch new products or maintain technological advantages, leading to a loss of market share and lower margins.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "International trade agreements and manufacturing operations in foreign countries subject the company to tariffs, labor laws, and geopolitical instability that could negatively impact business and cash flows.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Superior Industries is vulnerable to fluctuations in raw material costs like aluminum and energy prices, which may not be fully passed on to customers and thus reduce operating margins.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "The company relies heavily on a limited number of major customers, meaning a significant decrease in demand from any single client could adversely affect its revenues and financial condition.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Labor disruptions at unionized customer facilities or cybersecurity incidents could result in business interruptions, data theft, and increased costs that harm the company's competitive position.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Superior Industries may fail to comply with restrictive covenants in its credit agreements, leading to debt acceleration and foreclosure on pledged assets if it cannot maintain required leverage ratios.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "The company is subject to taxation risks in multiple jurisdictions where interest deductions are limited and tax laws are dynamic, potentially increasing future tax burdens.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "A delisting of common stock from the NYSE could trigger mandatory redemptions of preferred stock and reduce investor confidence, liquidity, and access to capital markets.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Superior Industries faces risks related to its German tax group status and profit and loss transfer agreements that do not meet specific prerequisites for tax consolidation.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "The Ukraine Conflict has caused energy price increases and supply chain disruptions that continue to adversely affect the company's European operations and sales volumes.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Fluctuations in foreign currencies and commodity prices expose the company to financial volatility that impacts reported earnings and cash flows from operations.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "The company may be unable to renew insurance policies on acceptable terms, leaving it exposed to uninsured losses from property or liability claims.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Competitors copying products or intellectual property infringement disputes could lead to injunctions, lost orders, and substantial damages that harm Superior Industries' assets and results of operations.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Value added sales adjusted for foreign exchange decreased by 7.6% to $690.4 million in the year ended December 31, 2024 compared to $747.6 million in 2023.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Net loss for the year ended December 31, 2024 was $78.2 million, representing a loss per diluted share of $4.25.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "North American segment net sales decreased by 1.0% due to lower pass-through costs and product mix, while European segment net sales decreased by 18.6%.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Capital expenditures for the year ended December 31, 2024 were not explicitly totaled but included a $12.2 million commitment under outstanding purchase orders as of December 31, 2024.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Superior Industries sold trade receivables totaling $708.8 million in 2024 under factoring arrangements, compared to $734.8 million in 2023.",
+    "sources": []
+   },
+   {
+    "part": "questions",
+    "text": "Uncertainty remains regarding whether Superior Industries will be able to successfully refinance its substantial indebtedness before maturity dates.",
+    "sources": [],
+    "question": "Can the company generate sufficient cash flow or secure new financing to repay all principal due under its indebtedness by December 2027 and 2028?"
+   },
+   {
+    "part": "questions",
+    "text": "It is unclear if Superior Industries will maintain compliance with its Secured Net Leverage Ratio and Total Net Leverage Ratio covenants in the future.",
+    "sources": [],
+    "question": "Will the company be able to meet the quarterly leverage ratio tests of no more than 3.75:1.00 and 4.75:1.00 without triggering an event of default?"
+   },
+   {
+    "part": "questions",
+    "text": "The impact of potential new tariffs on imports from Mexico, Canada, and China is currently being evaluated by management.",
+    "sources": [],
+    "question": "How will the implementation of up to 25% tariffs on Mexican and Canadian goods affect Superior Industries' manufacturing costs and sales volumes?"
+   },
+   {
+    "part": "questions",
+    "text": "Superior Industries has a shareholders' deficit of $276.2 million as of December 31, 2024, which impacts its ability to absorb losses.",
+    "sources": [],
+    "question": "What specific actions will the Board of Directors take to address the negative equity position and potential redemption obligations for preferred stock?"
+   }
+  ]
+ },
+ "other": {
+  "spent": {
+   "calls": 4,
+   "read": 5298,
+   "written": 769,
+   "seconds": 219
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Superior Industries states that artificial intelligence tools may cause privacy breaches or inaccurate results.",
+    "sources": [
+     "2025/1A/57",
+     "2025/1A/58"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "Superior Industries notes that the market price of its common stock may be volatile in the future.",
+    "sources": [
+     "2025/1A/81"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "Superior Industries mentions that several U.S. states have adopted mandatory reporting related to GHG emissions.",
+    "sources": [
+     "2025/1A/51"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Superior Industries notes that the Oak Hill Group has the right to designate one person as its nominee for election to the Board.",
+    "sources": [
+     "2024/1A/95"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "Consolidation among customers may reduce their spending or acquire competitors, negatively impacting Superior Industries' demand.",
+    "sources": [
+     "2025/1A/44"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Adverse weather and natural disasters could damage facilities and disrupt operations, causing revenue loss for Superior Industries.",
+    "sources": [
+     "2025/1A/47"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Supplier concentration risks disruption of key products if major suppliers fail or change relationships, harming Superior Industries.",
+    "sources": [
+     "2025/1A/46"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Cybersecurity incidents threaten data systems and could cause material disruptions to Superior Industries' information operations.",
+    "sources": [
+     "2025/1A/54"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Superior Industries reported net income of $51.9 million for the year ended December 31, 2024.",
+    "sources": [
+     "2025/7/39"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Net cash provided by operating activities was $169.5 million during the year ended December 31, 2024.",
+    "sources": [
+     "2025/7/42"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Adjusted EBITDA increased by $98.5 million compared to the prior year ended December 31, 2023.",
+    "sources": [
+     "2025/7/39"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "International upstream investments increased to a level above 2015 levels throughout 2024.",
+    "sources": [
+     "2025/7/17"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "Expro states that actual results may differ from its estimates under different assumptions or conditions.",
+    "sources": [
+     "2025/7/101"
+    ],
+    "question": "What specific factors could cause Expro's actual financial results to diverge significantly from its reported estimates?"
+   },
+   {
+    "part": "questions",
+    "text": "Expro recognizes tax benefits only when it is more likely than not that the benefit will be sustained upon audit.",
+    "sources": [
+     "2025/7/118"
+    ],
+    "question": "How does Expro define the threshold for recognizing a tax benefit in its consolidated financial statements?"
+   },
+   {
+    "part": "questions",
+    "text": "Expro uses judgments and assumptions to determine the fair value of assets acquired in business combinations.",
+    "sources": [
+     "2025/7/107"
+    ],
+    "question": "What specific valuation techniques does Expro employ to estimate the fair value of intangible assets in acquisitions?"
+   },
+   {
+    "part": "questions",
+    "text": "Expro records valuation allowances for deferred tax assets when realization is more likely than not to fail.",
+    "sources": [
+     "2025/7/116"
+    ],
+    "question": "What criteria does Expro use to decide whether a portion of its gross deferred tax assets will not be realized?"
+   }
+  ]
+ }
+}

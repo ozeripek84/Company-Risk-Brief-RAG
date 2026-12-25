@@ -6,6 +6,7 @@ search    it reads only passages that a search found and the changes that code f
 checked   the same sentences, but only those that their sources support
 """
 
+import re
 from dataclasses import dataclass, field
 
 from . import changes
@@ -23,6 +24,7 @@ SETUPS = ("whole", "search", "checked")
 NOTHING = "No source found."
 MOST = 6  # changes in a brief
 EACH = {"risks": 4, "growth": 4, "questions": 4}  # sentences
+LONG = 400  # characters of a row; a small model that ignores "one sentence" would never end without it
 KINDS = {"new": "New", "removed": "Removed", "changed": "Changed"}
 ASKED = {
     "risks": [
@@ -77,15 +79,15 @@ class Claim:
 
 
 FIELDS = {
-    "text": {"type": "string"},
+    "text": {"type": "string", "maxLength": LONG},
     "sources": {"type": "array", "items": {"type": "integer"}},
-    "question": {"type": "string"},
+    "question": {"type": "string", "maxLength": LONG},
     "kind": {"type": "string", "enum": list(KINDS)},
 }
 
 
 def listed(*names: str, most: int = MOST) -> dict:
-    """The form of an answer: a list of sentences with these fields. Without a limit a small model never ends."""
+    """The form of an answer: a list of sentences with these fields."""
     row = {
         "type": "object",
         "properties": {name: FIELDS[name] for name in names},
@@ -101,14 +103,20 @@ def listed(*names: str, most: int = MOST) -> dict:
 
 
 def claims(part: str, rows: list[dict], shown: list[Passage]) -> list[Claim]:
-    """One claim for each sentence, also if the model put several into one row. Repetitions are dropped."""
+    """One claim for each sentence, also if the model put several into one row.
+
+    Repetitions are dropped, and the end of a row that the limit cut in the middle of a sentence.
+    """
     out: dict[str, Claim] = {}
     for row in rows:
         cited = [shown[n - 1] for n in dict.fromkeys(row.get("sources", [])) if 1 <= n <= len(shown)]
-        for text in sentences(" ".join(row["text"].split())):
+        texts = sentences(" ".join(row["text"].split()))
+        if len(row["text"]) >= LONG and not re.search(r"[.!?][\"”’)]*$", texts[-1]):
+            texts.pop()
+        for text in texts:
             out.setdefault(text, Claim(part, text, cited, row.get("kind", "")))
-        if row["text"].strip() and row.get("question"):
-            out[text].question = row["question"].strip()
+        if texts and row.get("question"):
+            out[texts[-1]].question = row["question"].strip()
     return list(out.values())
 
 
