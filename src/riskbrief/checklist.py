@@ -1,13 +1,12 @@
 """Twelve points that a reader of an annual report looks for: the evidence, or "not found in the report".
 
-The model must copy the words that prove a point. Code looks them up in the passage, and the checker asks if
-the passage supports the point itself: a report that only warns of a lawsuit does not say that there is one.
+The model must copy the words that prove a point, and code looks them up in the passage. So no evidence is
+invented. If it proves the point is a harder question: no checker could tell on the companies for tuning.
 """
 
 import re
 from dataclasses import dataclass
 
-from .check import Checker, named
 from .data import Passage, years
 from .search import Index, only
 
@@ -135,10 +134,8 @@ def fill(model, index: Index, company: str) -> list[Evidence]:
     return out
 
 
-def check(evidence: list[Evidence], company: str, checker: Checker) -> list[Evidence]:
+def check(evidence: list[Evidence]) -> list[Evidence]:
     for e in evidence:
         if e.source and not (plain(e.quote) and plain(e.quote) in plain(f"{e.source.title} {e.source.text}")):
             e.problem = "the quote is not in the passage"
-        elif e.source and not checker.supports(named(e.source), e.item.states.format(c=company)):
-            e.problem = "the passage does not state it"
     return evidence

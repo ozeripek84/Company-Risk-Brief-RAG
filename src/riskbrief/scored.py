@@ -17,7 +17,7 @@ from .with_langchain import LangChainIndex
 
 LABELS = compared.LABELS
 RUNS = ROOT / "evals" / "runs"
-WRITTEN = ("search", "guess", "whole")  # `checked` is `search` without the sentences that fail
+WRITTEN = ("search", "whole")  # `checked` is `search` without the sentences that fail
 
 
 def names(part: str) -> list[str]:
@@ -43,7 +43,7 @@ def sentences(company: str, checker: Checker, labels: dict) -> tuple[list[dict],
     return out, seconds
 
 
-def points(company: str, checker: Checker, truth: dict, proofs: dict) -> list[dict]:
+def points(company: str, truth: dict, proofs: dict) -> list[dict]:
     """The checklist: what the model claimed, what is left after the check, and what the report says.
 
     `proves`: a label that says if the quote of the model proves the point.
@@ -54,7 +54,7 @@ def points(company: str, checker: Checker, truth: dict, proofs: dict) -> list[di
         checklist.Evidence(items[r["item"]], known.get(r["source"]), r["quote"])
         for r in measure.stored(company)["checklist"]["rows"]
     ]
-    checklist.check(found, company, checker)
+    checklist.check(found)
     return [
         {
             "company": company,
@@ -141,7 +141,7 @@ def score() -> None:
         indexes[company] = index = Index(indexed(company), encoder)
         mine, seconds[company] = sentences(company, checker, labels)
         rows += mine
-        items += points(company, checker, truth, proofs)
+        items += points(company, truth, proofs)
         risks += coverage(company, told)
         for kind, claims in controls.sets(company, index).items():
             brief.check(claims, checker, company if kind == "other company, guard on" else "")

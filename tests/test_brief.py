@@ -105,11 +105,6 @@ def test_the_control_asks_about_a_company_that_the_reports_are_not_about(server,
         assert "Other Corp" in prompt and "Acme" not in prompt
 
 
-class Never:
-    def supports(self, source, sentence):
-        return False
-
-
 class Always:
     def supports(self, source, sentence):
         return True
@@ -122,14 +117,14 @@ def test_a_report_of_another_company_is_no_source(acme):
     assert brief.check(claims, Always(), acme)[0].problem == ""
 
 
-def test_a_point_needs_the_exact_words_and_a_passage_that_states_it(server, acme, index):
+def test_a_point_needs_the_exact_words_of_a_passage(server, acme, index):
     server.output = {"passage": 1, "quote": "largest customer accounted for 18% of our sales"}
-    found = checklist.check(checklist.fill(llm.connect(), index, acme), acme, Always())
+    found = checklist.check(checklist.fill(llm.connect(), index, acme))
     assert len(found) == 12 and all(e.source.id == "2025/1A/1" and not e.problem for e in found)
-    assert {e.problem for e in checklist.check(found, acme, Never())} == {"the passage does not state it"}
-    server.output = {"passage": 1, "quote": "a customer that nobody mentioned"}
-    found = checklist.check(checklist.fill(llm.connect(), index, acme), acme, Always())
-    assert {e.problem for e in found} == {"the quote is not in the passage"}
+    for quote in ("a customer that nobody mentioned", " "):
+        server.output = {"passage": 1, "quote": quote}
+        found = checklist.check(checklist.fill(llm.connect(), index, acme))
+        assert {e.problem for e in found} == {"the quote is not in the passage"}
     server.output = {"passage": 0, "quote": ""}
     assert not any(e.source for e in checklist.fill(llm.connect(), index, acme))
 

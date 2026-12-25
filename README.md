@@ -110,8 +110,8 @@ model gets numbered passages and must give the number of the passage behind ever
 thousands, millions and percent taken into account. Then a small model decides if the passage says what the sentence
 says. A sentence that fails either check is not shown. The brief says "No source found." in its place, and why.
 
-**The checklist.** The model must copy the words that prove a point. Code looks them up in the passage, and the checker
-asks if the passage states the point. Otherwise the answer is "Not found in the report."
+**The checklist.** The model must copy the words that prove a point, and code looks them up in the passage. If they are
+not there, the answer is "Not found in the report."
 
 ## Finding what changed
 

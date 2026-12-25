@@ -21,7 +21,7 @@ class Model:
     revision: str
     file: str
     supported: int | None  # the class that means "supported"; None: a class for every token
-    least: float  # score of a sentence that passes, chosen on the companies for tuning
+    least: float  # score of a sentence that passes, see checkers.py
 
 
 MODELS = {
@@ -30,24 +30,24 @@ MODELS = {
         "189710b0e62677591bc00aa0be5251f2297de351",
         "onnx/model.onnx",
         1,
-        0.5,
+        0.247,
     ),
     "spans": Model(
         "Tamarillo/groundedness-guard-small",
         "8288064201e1d5df0c2b80ef77f7b8c341c742ff",
         "onnx/model_quantized.onnx",
         None,
-        0.5,
+        0.645,
     ),
     "nli": Model(
         "cross-encoder/nli-deberta-v3-base",
         "6c749ce3425cd33b46d187e45b92bbf96ee12ec7",
         "onnx/model.onnx",
         1,
-        0.5,
+        0.673,
     ),
 }
-DEFAULT = "guard"
+DEFAULT = "spans"
 
 
 class Checker:

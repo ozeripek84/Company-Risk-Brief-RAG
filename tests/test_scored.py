@@ -33,8 +33,8 @@ FOUND = {
     },
     "checklist": [
         {"stated": True, "claimed": True, "proves": True, "problem": ""},
-        {"stated": True, "claimed": True, "proves": True, "problem": "the passage does not state it"},
-        {"stated": False, "claimed": True, "proves": False, "problem": "the passage does not state it"},
+        {"stated": True, "claimed": True, "proves": True, "problem": "the quote is not in the passage"},
+        {"stated": False, "claimed": True, "proves": False, "problem": "the quote is not in the passage"},
         {"stated": False, "claimed": False, "proves": None, "problem": ""},
         {"stated": None, "claimed": False, "proves": None, "problem": ""},
     ],
@@ -52,7 +52,7 @@ def test_a_checked_brief_has_only_the_sentences_that_passed():
 def test_the_checklist_counts_evidence_and_silence():
     alone, checked = report.points(FOUND).splitlines()[2:]
     assert alone == "| The model alone | 2 of 2 | 1 of 2 | 1 |"
-    assert checked == "| With the check | 1 of 2 | 2 of 2 | 0 |"
+    assert checked == "| With the quote looked up | 1 of 2 | 2 of 2 | 0 |"
 
 
 def test_the_cost_of_the_check_is_a_mean():

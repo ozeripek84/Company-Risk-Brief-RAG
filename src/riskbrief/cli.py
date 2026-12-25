@@ -35,11 +35,10 @@ def write(company: str, stored: bool) -> None:
 
 
 def fill(company: str) -> None:
-    from .check import Checker
     from .llm import connect
 
     found = checklist.fill(connect(), index(company), company)
-    print(page.checklist(company, checklist.check(found, company, Checker())))
+    print(page.checklist(company, checklist.check(found)))
 
 
 def main() -> None:

@@ -8,6 +8,7 @@ from fractions import Fraction
 from rag_evalkit.metrics import interval, sign_flip
 
 from . import data, measure
+from .check import DEFAULT, MODELS
 
 README = data.ROOT / "README.md"
 FILES = ("changes", "checkers-chosen", "briefs", "checklist", "controls", "langchain")
@@ -151,19 +152,25 @@ def changes(found: dict) -> str:
 
 
 def checkers(found: dict) -> str:
-    chosen = found["checkers-chosen"]
-    true, false = chosen["supported"], chosen["sentences"] - chosen["supported"]
-    rows = [
-        [
-            name,
-            f"{c['auc']:.2f}",
-            f"{c['false let through']} of {false}",
-            f"{c['true rejected']} of {true}",
-        ]
-        for key, name in CHECKERS.items()
-        for c in [chosen["checkers"][key]]
-    ]
-    return table(["", "AUC", "False sentences let through", "True sentences rejected"], rows)
+    chosen, points_ = (found["checkers-chosen"][k] for k in ("sentences", "points"))
+    claim(chosen["checkers"][DEFAULT]["least"] == MODELS[DEFAULT].least)  # the program uses this threshold
+    true, false = chosen["supported"], chosen["size"] - chosen["supported"]
+    rows = []
+    for key, name in CHECKERS.items():
+        c, p = chosen["checkers"][key], points_["checkers"].get(key)
+        if key in MODELS:
+            name = f"[{name}](https://huggingface.co/{MODELS[key].name})" + ", used here" * (key == DEFAULT)
+        rows.append(
+            [
+                name,
+                f"{c['auc']:.2f}",
+                f"{c['false let through']} of {false}",
+                f"{c['true rejected']} of {true}",
+                f"{p['auc']:.2f}" if p else "",
+            ]
+        )
+    head = ["", "Sentences: AUC", "False ones let through", "True ones rejected", "Checklist: AUC"]
+    return table(head, rows)
 
 
 def controls(found: dict) -> str:
@@ -181,7 +188,7 @@ def points(found: dict) -> str:
     rows = []
     for name, kept in (
         ("The model alone", lambda r: r["claimed"]),
-        ("With the check", lambda r: r["claimed"] and not r["problem"]),
+        ("With the quote looked up", lambda r: r["claimed"] and not r["problem"]),
     ):
         mine = [r for r in found["checklist"] if r["stated"] is not None]
         yes, no = [r for r in mine if r["stated"]], [r for r in mine if not r["stated"]]
