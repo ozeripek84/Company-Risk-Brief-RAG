@@ -1,17 +1,69 @@
-"""The command line: `brief changes`, `brief write`, `brief checklist`, and the measurement."""
+"""The command line: a brief, a checklist or a list of changes for one company, and the measurement."""
 
 import argparse
 
-from .data import companies
+from . import brief, checklist, page
+from .data import companies, years
+
+
+def index(company: str):
+    from .search import Encoder, Index, indexed
+
+    return Index(indexed(company), Encoder())
+
+
+def show_changes(company: str) -> None:
+    *_, before, year = years(company)
+    for change in brief.main_changes(company, before, year):
+        risk = change.after or change.before
+        print(f"{change.kind:8} {change.size:5} words  {page.short(risk.title)}")
+
+
+def write(company: str, stored: bool) -> None:
+    from .check import Checker
+
+    if stored:
+        from .measure import stored_claims
+
+        claims = stored_claims(company, "search")
+    else:
+        from .llm import connect
+
+        claims = brief.write(connect(), index(company), company)
+    print(page.brief(company, brief.check(claims, Checker())))
+
+
+def fill(company: str) -> None:
+    from .check import Checker
+    from .llm import connect
+
+    found = checklist.fill(connect(), index(company), company)
+    print(page.checklist(company, checklist.check(found, company, Checker())))
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(prog="brief", description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
+    helps = {
+        "changes": "risks that are new, removed or changed since the report before (no language model)",
+        "write": "the brief, only with sentences that their sources support",
+        "checklist": "twelve points, each with evidence or 'not found'",
+    }
+    for name, text in helps.items():
+        c = commands.add_parser(name, help=text)
+        c.add_argument("company", choices=list(companies()), metavar="company", help=", ".join(companies()))
+        if name == "write":
+            c.add_argument("--stored", action="store_true", help="check the stored draft, no language model")
     c = commands.add_parser("draft", help="the briefs of the measurement, unchecked (needs a language model)")
-    c.add_argument("company", nargs="*", choices=[[], *companies()])
+    c.add_argument("companies", nargs="*", metavar="company")
     args = parser.parse_args()
-    if args.command == "draft":
+    if args.command == "changes":
+        show_changes(args.company)
+    elif args.command == "write":
+        write(args.company, args.stored)
+    elif args.command == "checklist":
+        fill(args.company)
+    else:
         from .measure import draft
 
-        draft(args.company)
+        draft(args.companies)

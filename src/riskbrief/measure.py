@@ -45,6 +45,19 @@ def drafts(model, index: Index, company: str) -> dict:
     return out
 
 
+def stored(company: str) -> dict:
+    file = DRAFTS / f"{company.lower().replace(' ', '-')}.json"
+    return json.loads(file.read_text(encoding="utf-8"))
+
+
+def stored_claims(company: str, setup: str) -> list[brief.Claim]:
+    known = {p.id: p for p in indexed(company)}
+    return [
+        brief.Claim(**r | {"sources": [known[i] for i in r["sources"]]})
+        for r in stored(company)[setup]["rows"]
+    ]
+
+
 def draft(names: list[str]) -> None:
     model = connect()
     for company in names or list(companies()):
