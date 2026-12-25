@@ -91,6 +91,31 @@ class Checker:
         return self.score(source, sentence) >= self.model.least
 
 
+class Judge:
+    """The language model itself as the checker, to compare. It answers yes or no."""
+
+    def __init__(self) -> None:
+        from .llm import connect
+
+        self.llm = connect()
+
+    def score(self, source: str, sentence: str) -> float:
+        form = {
+            "type": "object",
+            "properties": {"supported": {"type": "boolean"}},
+            "required": ["supported"],
+            "additionalProperties": False,
+        }
+        question = "Does the passage state everything that the sentence says?"
+        text = f"Passage:\n{source}\n\nSentence: {sentence}\n\n{question}"
+        return float(self.llm.complete(JUDGE, text, form)["supported"])
+
+
+JUDGE = """You check sentences against a passage of an annual report, and use nothing else that you know. A
+sentence is supported only if the passage states all of it: who, what, how much, when, and in which direction.
+A sentence that says more than the passage, or turns a possibility into a fact, is not supported."""
+
+
 def numbers(text: str) -> list[tuple[float, int, str]]:
     """Value as written, its decimals, and its unit: "$1.25 billion" is (1.25, 2, "billion")."""
     text = re.sub(r"\b(" + "|".join(COUNT) + r")\b", lambda m: str(COUNT[m[0].lower()]), text, flags=re.I)

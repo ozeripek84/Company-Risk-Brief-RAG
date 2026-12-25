@@ -22,6 +22,7 @@ PARTS = {
 SETUPS = ("whole", "search", "checked")
 NOTHING = "No source found."
 MOST = 6  # changes in a brief
+EACH = {"risks": 4, "growth": 4, "questions": 4}  # sentences
 KINDS = {"new": "New", "removed": "Removed", "changed": "Changed"}
 ASKED = {
     "risks": [
@@ -55,13 +56,13 @@ company.""",
     "growth": """Write {n} sentences about signs of growth, or of shrinking, at {company}: sales, profit, orders, new
 products, investments. Give the numbers that the passages give.""",
     "questions": """Name {n} things that the report of {company} leaves open and that a careful reader would ask the
-management about. For each, give one sentence that says what the report states, then the question.""",
+management about. For each, give one sentence about the company that says what is uncertain, then the question.""",
 }
 RULES = """You write a short brief about a company from numbered passages of its annual reports, and from nothing
 else. Every sentence states one thing that a passage says, in at most 30 words, and names the company or "it", never
-"we". Copy numbers exactly as the passage gives them, and never compute new ones. Give the number of the passage that
-says it as the source. Give two only if the sentence needs both. If the passages do not say enough, write fewer
-sentences."""
+"we". Write about the company, not about passages or reports. Copy numbers exactly as the passage gives them, and
+never compute new ones. Give the number of the passage that says it as the source. Give two only if the sentence
+needs both. If the passages do not say enough, write fewer sentences."""
 SHOWN = 900  # characters of a passage in the prompt
 
 
@@ -83,8 +84,8 @@ FIELDS = {
 }
 
 
-def listed(*names: str) -> dict:
-    """The form of an answer: a list of sentences with these fields."""
+def listed(*names: str, most: int = MOST) -> dict:
+    """The form of an answer: a list of sentences with these fields. Without a limit a small model never ends."""
     row = {
         "type": "object",
         "properties": {name: FIELDS[name] for name in names},
@@ -93,7 +94,7 @@ def listed(*names: str) -> dict:
     }
     return {
         "type": "object",
-        "properties": {"sentences": {"type": "array", "items": row}},
+        "properties": {"sentences": {"type": "array", "items": row, "maxItems": most}},
         "required": ["sentences"],
         "additionalProperties": False,
     }
@@ -147,7 +148,7 @@ LABEL = {
 
 
 def ask(model, part: str, text: str, task: str, shown: list[Passage]) -> list[Claim]:
-    form = listed("text", "sources", *["question"] * (part == "questions"))
+    form = listed("text", "sources", *["question"] * (part == "questions"), most=EACH.get(part, MOST))
     return claims(part, model.complete(RULES, f"{text}\n\n{task}", form)["sentences"], shown)
 
 
@@ -163,7 +164,7 @@ def write(model, index: Index, company: str, name: str = "") -> list[Claim]:
         found = index.several(questions, only(company, year, SECTIONS[part]), 2)
         text = "\n".join(f"[{i}] {p.title}\n{p.text[:SHOWN]}" for i, p in enumerate(found, 1))
         if found:
-            out += ask(model, part, text, TASK[part].format(company=name, n=4), found)
+            out += ask(model, part, text, TASK[part].format(company=name, n=EACH[part]), found)
     return out
 
 
@@ -181,9 +182,9 @@ GUESS = """These passages come from the risk factors of {company} in its report 
 filed in {year}. Write up to {n} sentences about what changed: risks that are new in {year}, risks that were removed, and
 risks that both reports have but that changed. For each, give the kind."""
 WHOLE = """You write a short brief about a company from its annual reports, and from nothing else. Every sentence
-states one thing that a report says, in at most 30 words, and names the company or "it", never "we". Copy numbers
-exactly as the report gives them, and never compute new ones. If the reports do not say enough, write fewer
-sentences."""
+states one thing that a report says, in at most 30 words, and names the company or "it", never "we". Write about the
+company, not about reports. Copy numbers exactly as the report gives them, and never compute new ones. If the
+reports do not say enough, write fewer sentences."""
 
 
 def whole_text(company: str) -> str:
@@ -209,13 +210,15 @@ def write_whole(model, company: str) -> list[Claim]:
         "changes": GUESS.replace("These passages come from", "Compare").format(
             company=company, before=before, year=year, n=MOST
         )
-    } | {part: TASK[part].format(company=company, n=4) for part in ASKED}
+    } | {part: TASK[part].format(company=company, n=EACH[part]) for part in ASKED}
     form = {
         "type": "object",
         "properties": {
-            part: listed("text", *{"changes": ["kind"], "questions": ["question"]}.get(part, []))[
-                "properties"
-            ]["sentences"]
+            part: listed(
+                "text",
+                *{"changes": ["kind"], "questions": ["question"]}.get(part, []),
+                most=EACH.get(part, MOST),
+            )["properties"]["sentences"]
             for part in PARTS
         },
         "required": list(PARTS),

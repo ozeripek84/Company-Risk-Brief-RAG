@@ -66,6 +66,7 @@ class Claude:
         import anthropic
 
         self.model, self.client, self.spent = model, anthropic.Anthropic(), Spent()
+        self.fit = anthropic.transform_schema  # limits that this API does not take become descriptions
 
     def complete(self, system: str, user: str, schema: dict) -> dict:
         started = time.perf_counter()
@@ -74,7 +75,7 @@ class Claude:
             max_tokens=2 * LONGEST,
             system=system,
             messages=[{"role": "user", "content": user}],
-            output_config={"effort": "low", "format": {"type": "json_schema", "schema": schema}},
+            output_config={"effort": "low", "format": {"type": "json_schema", "schema": self.fit(schema)}},
             betas=["server-side-fallback-2026-07-01"],
             fallbacks="default",
         )

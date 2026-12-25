@@ -127,6 +127,7 @@ def test_every_provider_works_from_the_env_file(server, tmp_path, monkeypatch, f
     ((asked, given, body),) = server.seen
     assert (asked, given, body["model"]) == (path, key, model)
     assert json.dumps(brief.listed("text"))[1:40] in json.dumps(body)
+    assert ('"maxItems": 6' in json.dumps(body)) == (path != "/v1/messages")  # that API rejects it
     assert (connected.spent.calls, connected.spent.read, connected.spent.written) == (1, 10, 5)
 
 
