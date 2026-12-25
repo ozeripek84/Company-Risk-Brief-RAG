@@ -38,3 +38,7 @@ def test_the_link_leads_to_the_filing(acme):
     assert data.link(acme, 2025) == (
         "https://www.sec.gov/Archives/edgar/data/7/000000000725000001/0000000007-25-000001-index.htm"
     )
+
+
+def test_an_empty_section_has_no_passages(acme):
+    assert data.passages(acme, 2025, "2") == []

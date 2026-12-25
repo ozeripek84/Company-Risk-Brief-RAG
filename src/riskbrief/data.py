@@ -142,6 +142,8 @@ def heading(block: str, after: str | None) -> bool:
 
 def passages(company: str, year: int, section: str) -> list[Passage]:
     parts = blocks(report(company, year)[section])
+    if not parts:  # some reports only name a section
+        return []
     above = [heading(block, after) for block, after in zip(parts, [*parts[1:], None], strict=True)]
     # Some reports have no line of its own for each risk. Then the first sentence of a paragraph is the title.
     inline = section == "1A" and sum(len(p.split()) for p in parts) > 700 * max(1, sum(above))
