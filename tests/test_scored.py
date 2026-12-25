@@ -29,13 +29,14 @@ FOUND = {
             {"company": "A", "told in": {"whole": [], "search": [1], "guess": []}},
             {"company": "A", "told in": {"whole": [0], "search": [0, 1], "guess": []}},
         ],
-        "spent": {c: {"whole": SPENT, "search": SPENT} for c in "AB"},
+        "spent": {c: {"whole": SPENT | {"read": 900}, "search": SPENT} for c in "AB"},
         "check seconds": {"A": 1.0, "B": 3.0},
     },
     "checklist": [
         {"stated": True, "claimed": True, "proves": True, "problem": ""},
         {"stated": True, "claimed": True, "proves": True, "problem": "the quote is not in the passage"},
         {"stated": False, "claimed": True, "proves": False, "problem": "the quote is not in the passage"},
+        {"stated": False, "claimed": True, "proves": False, "problem": ""},
         {"stated": False, "claimed": False, "proves": None, "problem": ""},
         {"stated": None, "claimed": False, "proves": None, "problem": ""},
     ],
@@ -57,13 +58,20 @@ def test_a_sentence_under_a_wrong_heading_is_in_its_source_but_not_true():
 
 
 def test_the_checklist_counts_evidence_and_silence():
-    alone, checked = report.points(FOUND).splitlines()[2:]
-    assert alone == "| The model alone | 2 of 2 | 1 of 2 | 1 |"
-    assert checked == "| With the quote looked up | 1 of 2 | 2 of 2 | 0 |"
+    alone, checked = report.points(FOUND).splitlines()[2:4]
+    assert alone == "| The model alone | 2 of 2 | 1 of 3 | 2 |"
+    assert checked == "| With the quote looked up | 1 of 2 | 2 of 3 | 1 |"
+
+
+def test_the_parts_of_a_brief_are_counted_on_their_own():
+    assert report.count(FOUND, "search", "risks") == (1, 4)
+    assert report.count(FOUND, "checked", "risks") == (0, 2)
+    assert report.count(FOUND, "search", "changes") == (0, 0)
+    assert report.verdicts(FOUND) == {"good": 2, "good lost": 1, "bad": 2, "bad stopped": 1}
 
 
 def test_the_cost_of_the_check_is_a_mean():
-    assert report.cost(FOUND).splitlines()[-1].endswith("| 100 | 10 | 1 | 2 |")
+    assert report.cost(FOUND).splitlines()[4].endswith("| 100 | 10 | 1 | 2 |")
 
 
 def test_the_run_files_fit_the_release_gate(tmp_path, monkeypatch):

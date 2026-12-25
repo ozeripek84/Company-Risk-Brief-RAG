@@ -1,0 +1,58 @@
+{
+ "risks": 1281,
+ "groups": {
+  "new absent": 38,
+  "new changed": 117,
+  "new same": 497,
+  "old absent": 17,
+  "old changed": 117,
+  "old same": 495
+ },
+ "labels": {
+  "absent": 37,
+  "same": 52,
+  "changed": 56
+ },
+ "cosine limit": 0.7996,
+ "methods": {
+  "sentences": {
+   "flagged": 55,
+   "precision": 0.7895,
+   "recall": 1.0
+  },
+  "embeddings": {
+   "flagged": 42,
+   "precision": 0.8278,
+   "recall": 0.8333
+  },
+  "titles": {
+   "flagged": 195,
+   "precision": 0.3407,
+   "recall": 1.0
+  }
+ },
+ "flagged and labelled": {
+  "new": {
+   "absent": 30,
+   "changed": 8
+  },
+  "old": {
+   "absent": 7,
+   "changed": 9,
+   "same": 1
+  }
+ },
+ "not flagged and labelled": {
+  "sampled": 90,
+  "missed": 0
+ },
+ "years swapped": {
+  "changes": 175,
+  "turned around": 175,
+  "kinds": {
+   "changed": 120,
+   "removed": 17,
+   "new": 38
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "sentences": {
+  "size": 60,
+  "supported": 47,
+  "checkers": {
+   "numbers": {
+    "least": 0.5,
+    "auc": 0.528,
+    "false let through": 12,
+    "true rejected": 1
+   },
+   "guard": {
+    "least": 0.247,
+    "auc": 0.657,
+    "false let through": 8,
+    "true rejected": 1
+   },
+   "spans": {
+    "least": 0.645,
+    "auc": 0.824,
+    "false let through": 3,
+    "true rejected": 4
+   },
+   "nli": {
+    "least": 0.673,
+    "auc": 0.711,
+    "false let through": 1,
+    "true rejected": 28
+   },
+   "judge": {
+    "least": 0.5,
+    "auc": 0.77,
+    "false let through": 1,
+    "true rejected": 18
+   }
+  }
+ },
+ "points": {
+  "size": 21,
+  "supported": 14,
+  "checkers": {
+   "guard": {
+    "least": 0.043,
+    "auc": 0.51,
+    "false let through": 6,
+    "true rejected": 0
+   },
+   "spans": {
+    "least": 0.022,
+    "auc": 0.602,
+    "false let through": 5,
+    "true rejected": 0
+   },
+   "nli": {
+    "least": 0.0,
+    "auc": 0.52,
+    "false let through": 5,
+    "true rejected": 0
+   },
+   "judge": {
+    "least": 0.5,
+    "auc": 0.536,
+    "false let through": 0,
+    "true rejected": 13
+   }
+  }
+ }
+}

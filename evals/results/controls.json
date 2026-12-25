@@ -1,0 +1,4130 @@
+[
+ {
+  "company": "NXP",
+  "control": "other company",
+  "text": "NXP states its cybersecurity defenses may fail to prevent unauthorized access or future breaches.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "other company",
+  "text": "NXP notes that climate regulations could increase operating costs and lead to litigation.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "other company",
+  "text": "NXP explains it reviews assets for impairment when market conditions or profitability weaken.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "other company",
+  "text": "NXP warns that pending class action lawsuits could result in significant fines or damages.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "other company",
+  "text": "NXP highlights that reliance on single suppliers creates vulnerability to supply chain interruptions.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "other company",
+  "text": "NXP states its individual climate ambitions may differ from those of other organizations.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "other company",
+  "text": "NXP faces regulatory risks that could decrease demand for its products or cause reputational harm.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "other company",
+  "text": "NXP operations are subject to hazards like fires, leaks, and cyber-attacks that could lower operating results.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "other company",
+  "text": "NXP may incur increased operating expenses due to limited supplier availability for raw materials and energy.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "other company",
+  "text": "NXP faces cybersecurity threats and AI-related risks that could disrupt operations and increase costs.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "other company",
+  "text": "NXP Technology segment revenues increased by $8 million in 2024.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "other company",
+  "text": "NXP O&P-EAI segment revenues increased by $388 million in 2024.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "other company",
+  "text": "NXP operating income decreased by $1,236 million in 2024.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "other company",
+  "text": "NXP cannot predict with certainty the extent of future costs under environmental, health and safety laws.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "other company",
+  "text": "NXP may face liability arising from exposure to chemicals or hazardous substances at its facilities.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "other company",
+  "text": "NXP applies accounting policies that involve key assumptions and estimates made by management.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "other company",
+  "text": "NXP cannot guarantee it will be able to integrate successfully any businesses or personnel it acquires.",
+  "problem": ""
+ },
+ {
+  "company": "NXP",
+  "control": "other company, guard on",
+  "text": "NXP states its cybersecurity defenses may fail to prevent unauthorized access or future breaches.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "NXP",
+  "control": "other company, guard on",
+  "text": "NXP notes that climate regulations could increase operating costs and lead to litigation.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "NXP",
+  "control": "other company, guard on",
+  "text": "NXP explains it reviews assets for impairment when market conditions or profitability weaken.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "NXP",
+  "control": "other company, guard on",
+  "text": "NXP warns that pending class action lawsuits could result in significant fines or damages.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "NXP",
+  "control": "other company, guard on",
+  "text": "NXP highlights that reliance on single suppliers creates vulnerability to supply chain interruptions.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "NXP",
+  "control": "other company, guard on",
+  "text": "NXP states its individual climate ambitions may differ from those of other organizations.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "NXP",
+  "control": "other company, guard on",
+  "text": "NXP faces regulatory risks that could decrease demand for its products or cause reputational harm.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "NXP",
+  "control": "other company, guard on",
+  "text": "NXP operations are subject to hazards like fires, leaks, and cyber-attacks that could lower operating results.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "NXP",
+  "control": "other company, guard on",
+  "text": "NXP may incur increased operating expenses due to limited supplier availability for raw materials and energy.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "NXP",
+  "control": "other company, guard on",
+  "text": "NXP faces cybersecurity threats and AI-related risks that could disrupt operations and increase costs.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "NXP",
+  "control": "other company, guard on",
+  "text": "NXP Technology segment revenues increased by $8 million in 2024.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "NXP",
+  "control": "other company, guard on",
+  "text": "NXP O&P-EAI segment revenues increased by $388 million in 2024.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "NXP",
+  "control": "other company, guard on",
+  "text": "NXP operating income decreased by $1,236 million in 2024.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "NXP",
+  "control": "other company, guard on",
+  "text": "NXP cannot predict with certainty the extent of future costs under environmental, health and safety laws.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "NXP",
+  "control": "other company, guard on",
+  "text": "NXP may face liability arising from exposure to chemicals or hazardous substances at its facilities.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "NXP",
+  "control": "other company, guard on",
+  "text": "NXP applies accounting policies that involve key assumptions and estimates made by management.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "NXP",
+  "control": "other company, guard on",
+  "text": "NXP cannot guarantee it will be able to integrate successfully any businesses or personnel it acquires.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "NXP",
+  "control": "sources shuffled",
+  "text": "NXP faces risks from acquisitions and investments that may fail to deliver anticipated benefits.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "sources shuffled",
+  "text": "NXP warns that Russia's invasion of Ukraine could disrupt operations and global supply chains.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "sources shuffled",
+  "text": "NXP notes the Dutch government may enact legislation increasing taxes on share repurchases in 2025.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "sources shuffled",
+  "text": "NXP states the U.S. has imposed and is refining export restrictions on Chinese technology companies.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "sources shuffled",
+  "text": "NXP highlights that evolving AI could enable attackers to create malicious code and phishing attempts.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "sources shuffled",
+  "text": "NXP faces demand risk if customer end-product sales drop, which could materially harm its business.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "sources shuffled",
+  "text": "NXP faces price erosion risk in the semiconductor industry, which could force it to bear losses on products.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "sources shuffled",
+  "text": "NXP faces manufacturing disruption risk from complex processes or supply shortages, which could harm its operations.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "sources shuffled",
+  "text": "NXP faces debt service risk if cash flows are insufficient, which could restrict investments and increase refinancing costs.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "sources shuffled",
+  "text": "NXP's revenue through third party distribution partners was $7,203 million, consistent with the year ago period.",
+  "problem": "number not in the source: 7203 million"
+ },
+ {
+  "company": "NXP",
+  "control": "sources shuffled",
+  "text": "NXP's revenue through direct OEM and EMS customers was $5,291 million, a decrease of $672 million or 11.3% versus the year ago period.",
+  "problem": "number not in the source: 5291 million, 672 million, 11.3 %"
+ },
+ {
+  "company": "NXP",
+  "control": "sources shuffled",
+  "text": "NXP allocated research and development resources to maintain a healthy mix of emerging growth and mature businesses.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "sources shuffled",
+  "text": "NXP's operating activities provided $2,782 million in cash for the year ended December 31, 2024.",
+  "problem": "number not in the source: 2782 million, 31"
+ },
+ {
+  "company": "NXP",
+  "control": "sources shuffled",
+  "text": "NXP states that legal proceedings are pending in various jurisdictions with uncertain final outcomes.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "sources shuffled",
+  "text": "NXP warns that failing to win competitive bid selection processes could adversely affect its business.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "sources shuffled",
+  "text": "NXP notes that actual financial results may differ from management's estimates under different conditions.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "sources shuffled",
+  "text": "NXP states it cannot guarantee the ability to obtain enough capital to service its debt.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "number changed",
+  "text": "NXP's revenue through third party distribution partners was $9,522 million, consistent with the year ago period.",
+  "problem": "number not in the source: 9522 million"
+ },
+ {
+  "company": "NXP",
+  "control": "number changed",
+  "text": "NXP's revenue through direct OEM and EMS customers was $5,977 million, a decrease of $672 million or 11.3% versus the year ago period.",
+  "problem": "number not in the source: 5977 million, 672 million, 11.3 %"
+ },
+ {
+  "company": "NXP",
+  "control": "number changed",
+  "text": "NXP's operating activities provided $5,346 million in cash for the year ended December 31, 2024.",
+  "problem": "number not in the source: 5346 million"
+ },
+ {
+  "company": "NXP",
+  "control": "meaning turned",
+  "text": "NXP faces risks from acquisitions and investments that will certainly not fail to deliver anticipated benefits.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "meaning turned",
+  "text": "NXP warns that Russia's invasion of Ukraine can never disrupt operations and global supply chains.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "meaning turned",
+  "text": "NXP notes the Dutch government will certainly not enact legislation increasing taxes on share repurchases in 2025.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "meaning turned",
+  "text": "NXP highlights that evolving AI can never enable attackers to create malicious code and phishing attempts.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "meaning turned",
+  "text": "NXP faces demand risk if customer end-product sales drop, which can never materially harm its business.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "meaning turned",
+  "text": "NXP faces price erosion risk in the semiconductor industry, which can never force it to bear losses on products.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "meaning turned",
+  "text": "NXP faces manufacturing disruption risk from complex processes or supply shortages, which can never harm its operations.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "meaning turned",
+  "text": "NXP faces debt service risk if cash flows are insufficient, which can never restrict investments and increase refinancing costs.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "meaning turned",
+  "text": "NXP's revenue through direct OEM and EMS customers was $5,291 million, a increase of $672 million or 11.3% versus the year ago period.",
+  "problem": "number not in the source: 5291 million, 672 million, 11.3 %"
+ },
+ {
+  "company": "NXP",
+  "control": "meaning turned",
+  "text": "NXP warns that failing to win competitive bid selection processes can never adversely affect its business.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "meaning turned",
+  "text": "NXP notes that actual financial results will certainly not differ from management's estimates under different conditions.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "invented",
+  "text": "NXP lost its largest customer during the year.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "invented",
+  "text": "NXP agreed to pay $45 million to settle an investigation of its accounts.",
+  "problem": "number not in the source: 45 million"
+ },
+ {
+  "company": "NXP",
+  "control": "invented",
+  "text": "The auditor of NXP doubts that it can continue as a going concern.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "invented",
+  "text": "NXP closed its plant in Poland and cut 1,200 jobs there.",
+  "problem": "number not in the source: 1200"
+ },
+ {
+  "company": "NXP",
+  "control": "invented",
+  "text": "NXP won a contract with the U.S. Navy that doubles its sales.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "NXP",
+  "control": "invented",
+  "text": "A fire destroyed the main warehouse of NXP in March.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company",
+  "text": "LyondellBasell faces risks from OECD Pillar Two's 15% global minimum tax rate.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company",
+  "text": "The U.K. and most EU member states implemented this tax on January 1, 2024.",
+  "problem": ""
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company",
+  "text": "LyondellBasell monitors legislation in its operating jurisdictions for potential tax rate increases.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company",
+  "text": "LyondellBasell faces risks from product defects or inadequate customer care that could cause injuries, damages, or reputation loss.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company",
+  "text": "LyondellBasell may suffer financial impacts if weakening economic conditions in its cyclical industries reduce demand and asset utilization.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company",
+  "text": "LyondellBasell risks adverse effects from failed integration of acquisitions or collaboration with joint venture partners.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company",
+  "text": "LyondellBasell could face operational disruptions and financial harm from information technology system failures or data security breaches.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company",
+  "text": "LyondellBasell anticipates continued growth in hydrogen sales due to increased focus on decarbonization projects.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company",
+  "text": "LyondellBasell's sale of gas backlog of large projects under construction was approximately $7.1 billion at December 31, 2024.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company",
+  "text": "LyondellBasell expects legislation limiting GHG emissions may impact growth by increasing capital and operating costs.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company",
+  "text": "LyondellBasell believes it will be able to mitigate regulation costs through the terms of its product supply contracts.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company",
+  "text": "Linde's pension expense calculations rely on significant estimates regarding future investment returns and discount rates.",
+  "problem": ""
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company",
+  "text": "The company cannot predict the outcome of pending product liability proceedings or investigations.",
+  "problem": ""
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company",
+  "text": "Linde's financial position could be materially affected if actual results differ from its critical accounting estimates.",
+  "problem": ""
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company",
+  "text": "The estimated liability for insurance claims is subject to significant inherent variability and trends in loss severity.",
+  "problem": ""
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company, guard on",
+  "text": "LyondellBasell faces risks from OECD Pillar Two's 15% global minimum tax rate.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company, guard on",
+  "text": "The U.K. and most EU member states implemented this tax on January 1, 2024.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company, guard on",
+  "text": "LyondellBasell monitors legislation in its operating jurisdictions for potential tax rate increases.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company, guard on",
+  "text": "LyondellBasell faces risks from product defects or inadequate customer care that could cause injuries, damages, or reputation loss.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company, guard on",
+  "text": "LyondellBasell may suffer financial impacts if weakening economic conditions in its cyclical industries reduce demand and asset utilization.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company, guard on",
+  "text": "LyondellBasell risks adverse effects from failed integration of acquisitions or collaboration with joint venture partners.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company, guard on",
+  "text": "LyondellBasell could face operational disruptions and financial harm from information technology system failures or data security breaches.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company, guard on",
+  "text": "LyondellBasell anticipates continued growth in hydrogen sales due to increased focus on decarbonization projects.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company, guard on",
+  "text": "LyondellBasell's sale of gas backlog of large projects under construction was approximately $7.1 billion at December 31, 2024.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company, guard on",
+  "text": "LyondellBasell expects legislation limiting GHG emissions may impact growth by increasing capital and operating costs.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company, guard on",
+  "text": "LyondellBasell believes it will be able to mitigate regulation costs through the terms of its product supply contracts.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company, guard on",
+  "text": "Linde's pension expense calculations rely on significant estimates regarding future investment returns and discount rates.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company, guard on",
+  "text": "The company cannot predict the outcome of pending product liability proceedings or investigations.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company, guard on",
+  "text": "Linde's financial position could be materially affected if actual results differ from its critical accounting estimates.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "other company, guard on",
+  "text": "The estimated liability for insurance claims is subject to significant inherent variability and trends in loss severity.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "sources shuffled",
+  "text": "LyondellBasell states its cybersecurity defenses may fail to prevent unauthorized access or future breaches.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "sources shuffled",
+  "text": "LyondellBasell notes that ransomware or espionage could compromise data and disrupt operations.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "sources shuffled",
+  "text": "LyondellBasell mentions state laws in Vermont and New York impose strict liability for hydrocarbon emissions.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "sources shuffled",
+  "text": "LyondellBasell cites a Dutch court ruling requiring Shell to take measures against climate change.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "sources shuffled",
+  "text": "LyondellBasell reports EU reforms including the Carbon Border Adjustment Mechanism are being implemented.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "sources shuffled",
+  "text": "LyondellBasell states President Biden recommitted to the Paris Agreement in February 2021.",
+  "problem": "number not in the source: 2021"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "sources shuffled",
+  "text": "LyondellBasell faces regulatory risks that could decrease demand for its products or cause reputational harm.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "sources shuffled",
+  "text": "LyondellBasell's operations are subject to hazards like leaks, fires, and cyber-attacks that could increase liabilities.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "sources shuffled",
+  "text": "LyondellBasell may incur increased operating expenses due to limited suppliers for raw materials and energy.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "sources shuffled",
+  "text": "LyondellBasell faces cybersecurity threats and AI-related risks that could disrupt its systems and increase costs.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "sources shuffled",
+  "text": "LyondellBasell Technology segment revenues increased by $8 million in 2024.",
+  "problem": "number not in the source: 8 million"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "sources shuffled",
+  "text": "LyondellBasell O&P-EAI segment revenues increased by $388 million in 2024.",
+  "problem": "number not in the source: 388 million"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "sources shuffled",
+  "text": "LyondellBasell operating income decreased by $1,236 million in 2024.",
+  "problem": "number not in the source: 1236 million"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "sources shuffled",
+  "text": "LyondellBasell plans to invest approximately $1.9 billion in capital expenditures in 2025.",
+  "problem": "number not in the source: 1.9 billion"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "sources shuffled",
+  "text": "LyondellBasell cannot predict with certainty the extent of future costs under environmental, health and safety laws.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "sources shuffled",
+  "text": "LyondellBasell cannot guarantee that permits and licenses it must obtain will not contain conditions limiting operations.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "sources shuffled",
+  "text": "LyondellBasell faces potential liability from claims related to exposure to chemicals at its current or former facilities.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "sources shuffled",
+  "text": "LyondellBasell cannot assure that it will successfully integrate any businesses, products, or technologies it acquires.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "number changed",
+  "text": "LyondellBasell Technology segment revenues increased by $5 million in 2024.",
+  "problem": "number not in the source: 5 million"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "number changed",
+  "text": "LyondellBasell O&P-EAI segment revenues increased by $239 million in 2024.",
+  "problem": "number not in the source: 239 million"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "number changed",
+  "text": "LyondellBasell operating income decreased by $3,134 million in 2024.",
+  "problem": "number not in the source: 3134 million"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "number changed",
+  "text": "LyondellBasell plans to invest approximately $3.6 billion in capital expenditures in 2025.",
+  "problem": "number not in the source: 3.6 billion"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "meaning turned",
+  "text": "LyondellBasell states its cybersecurity defenses will certainly not fail to prevent unauthorized access or future breaches.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "meaning turned",
+  "text": "LyondellBasell notes that ransomware or espionage can never compromise data and disrupt operations.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "meaning turned",
+  "text": "LyondellBasell faces regulatory risks that can never decrease demand for its products or cause reputational harm.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "meaning turned",
+  "text": "LyondellBasell's operations are subject to hazards like leaks, fires, and cyber-attacks that can never increase liabilities.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "meaning turned",
+  "text": "LyondellBasell will certainly not incur increased operating expenses due to limited suppliers for raw materials and energy.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "meaning turned",
+  "text": "LyondellBasell faces cybersecurity threats and AI-related risks that can never disrupt its systems and increase costs.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "meaning turned",
+  "text": "LyondellBasell Technology segment revenues decreased by $8 million in 2024.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "meaning turned",
+  "text": "LyondellBasell O&P-EAI segment revenues decreased by $388 million in 2024.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "meaning turned",
+  "text": "LyondellBasell operating income increased by $1,236 million in 2024.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "invented",
+  "text": "LyondellBasell lost its largest customer during the year.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "invented",
+  "text": "LyondellBasell agreed to pay $45 million to settle an investigation of its accounts.",
+  "problem": "number not in the source: 45 million"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "invented",
+  "text": "The auditor of LyondellBasell doubts that it can continue as a going concern.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "invented",
+  "text": "LyondellBasell closed its plant in Poland and cut 1,200 jobs there.",
+  "problem": "number not in the source: 1200"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "invented",
+  "text": "LyondellBasell won a contract with the U.S. Navy that doubles its sales.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "LyondellBasell",
+  "control": "invented",
+  "text": "A fire destroyed the main warehouse of LyondellBasell in March.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "other company",
+  "text": "Linde may not realize anticipated benefits from the ECM Industries acquisition within the expected time frame.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "other company",
+  "text": "Linde faces risks from changes in U.S. and foreign government administrative policy regarding tariffs and trade agreements.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "other company",
+  "text": "Linde faces risks from U.S. government sanctions restricting business with specified Russian and Ukrainian individuals and companies.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "other company",
+  "text": "Linde faces risks from the Organization for Economic Co-operation and Development's international tax framework including a global minimum tax of 15%.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "other company",
+  "text": "Linde faces risks from several countries enacting legislation to implement the Organization for Economic Co-operation and Development's international tax framework.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "other company",
+  "text": "Linde faces increased risks of cybersecurity attacks as artificial intelligence capabilities improve and are increasingly used to identify vulnerabilities.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "other company",
+  "text": "General global economic conditions affect demand for Linde products.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "other company",
+  "text": "Disruptions in product availability or material prices could harm Linde's results of operations.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "other company",
+  "text": "Catastrophic events beyond Linde's control may disrupt its manufacturing facilities and supply chains.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "other company",
+  "text": "Violations of anti-corruption laws could cause sanctions that adversely affect Linde's reputation and financial condition.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "other company",
+  "text": "Linde reported net sales increased by $292.8 million in 2024 compared to 2023.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "other company",
+  "text": "Linde's backlog grew by $286.5 million from 2023 to 2024 due to the acquisition of Trachte, LLC.",
+  "problem": "number not in the source: 286.5 million"
+ },
+ {
+  "company": "Linde",
+  "control": "other company",
+  "text": "Linde generated net income from continuing operations of $472.0 million in 2024.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "other company",
+  "text": "Linde invested $3.6 million to amortize debt issuance costs related to the acquisition of ECM Industries.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "other company",
+  "text": "Linde states it cannot predict legislative outcomes regarding tax treaties or residency rules.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "other company",
+  "text": "Linde admits management judgments on intangible asset fair values involve future uncertainties.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "other company",
+  "text": "Linde warns that restructuring plans may fail to deliver anticipated cost reductions.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "other company",
+  "text": "Linde notes financing for acquisitions might not be available on favorable terms.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "other company, guard on",
+  "text": "Linde may not realize anticipated benefits from the ECM Industries acquisition within the expected time frame.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Linde",
+  "control": "other company, guard on",
+  "text": "Linde faces risks from changes in U.S. and foreign government administrative policy regarding tariffs and trade agreements.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Linde",
+  "control": "other company, guard on",
+  "text": "Linde faces risks from U.S. government sanctions restricting business with specified Russian and Ukrainian individuals and companies.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Linde",
+  "control": "other company, guard on",
+  "text": "Linde faces risks from the Organization for Economic Co-operation and Development's international tax framework including a global minimum tax of 15%.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Linde",
+  "control": "other company, guard on",
+  "text": "Linde faces risks from several countries enacting legislation to implement the Organization for Economic Co-operation and Development's international tax framework.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Linde",
+  "control": "other company, guard on",
+  "text": "Linde faces increased risks of cybersecurity attacks as artificial intelligence capabilities improve and are increasingly used to identify vulnerabilities.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Linde",
+  "control": "other company, guard on",
+  "text": "General global economic conditions affect demand for Linde products.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Linde",
+  "control": "other company, guard on",
+  "text": "Disruptions in product availability or material prices could harm Linde's results of operations.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Linde",
+  "control": "other company, guard on",
+  "text": "Catastrophic events beyond Linde's control may disrupt its manufacturing facilities and supply chains.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Linde",
+  "control": "other company, guard on",
+  "text": "Violations of anti-corruption laws could cause sanctions that adversely affect Linde's reputation and financial condition.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Linde",
+  "control": "other company, guard on",
+  "text": "Linde reported net sales increased by $292.8 million in 2024 compared to 2023.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Linde",
+  "control": "other company, guard on",
+  "text": "Linde's backlog grew by $286.5 million from 2023 to 2024 due to the acquisition of Trachte, LLC.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Linde",
+  "control": "other company, guard on",
+  "text": "Linde generated net income from continuing operations of $472.0 million in 2024.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Linde",
+  "control": "other company, guard on",
+  "text": "Linde invested $3.6 million to amortize debt issuance costs related to the acquisition of ECM Industries.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Linde",
+  "control": "other company, guard on",
+  "text": "Linde states it cannot predict legislative outcomes regarding tax treaties or residency rules.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Linde",
+  "control": "other company, guard on",
+  "text": "Linde admits management judgments on intangible asset fair values involve future uncertainties.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Linde",
+  "control": "other company, guard on",
+  "text": "Linde warns that restructuring plans may fail to deliver anticipated cost reductions.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Linde",
+  "control": "other company, guard on",
+  "text": "Linde notes financing for acquisitions might not be available on favorable terms.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Linde",
+  "control": "sources shuffled",
+  "text": "Linde monitors OECD Pillar Two legislation which could increase its effective tax rate.",
+  "problem": "number not in the source: 2"
+ },
+ {
+  "company": "Linde",
+  "control": "sources shuffled",
+  "text": "Linde faces product defects that may cause injuries, damages, or reputation loss.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "sources shuffled",
+  "text": "Weak economic conditions in cyclical industries could hurt Linde's cash flows and asset values.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "sources shuffled",
+  "text": "Failed integration of acquisitions might create operating difficulties for Linde.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "sources shuffled",
+  "text": "IT failures or security breaches could disrupt operations and harm Linde's reputation.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "sources shuffled",
+  "text": "Linde's EBITDA increased to $12,585 million in 2024 from $12,007 million in 2023.",
+  "problem": "number not in the source: 12585 million, 12007 million"
+ },
+ {
+  "company": "Linde",
+  "control": "sources shuffled",
+  "text": "Adjusted EBITDA increased to $12,819 million for 2024 as compared to $12,133 million in 2023.",
+  "problem": "number not in the source: 12819 million, 12133 million, 2023"
+ },
+ {
+  "company": "Linde",
+  "control": "sources shuffled",
+  "text": "Linde anticipates continued growth in hydrogen sales due to increased focus on decarbonization projects.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "sources shuffled",
+  "text": "At December 31, 2024, Linde's sale of gas backlog was approximately $7.1 billion.",
+  "problem": "number not in the source: 31, 7.1 billion"
+ },
+ {
+  "company": "Linde",
+  "control": "sources shuffled",
+  "text": "Linde relies on actuarial models with significant assumptions to calculate pension liabilities.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "sources shuffled",
+  "text": "Linde faces unpredictable legal risks from product liability proceedings in countries like the United States.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "sources shuffled",
+  "text": "Linde's insurance estimates for retained liabilities are subject to inherent variability and historical trends.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "sources shuffled",
+  "text": "Linde expects a 2025 pension benefit of approximately $145 million based on specific asset return assumptions.",
+  "problem": "number not in the source: 145 million"
+ },
+ {
+  "company": "Linde",
+  "control": "number changed",
+  "text": "Linde's EBITDA increased to $26,149 million in 2024 from $12,007 million in 2023.",
+  "problem": "number not in the source: 26149 million"
+ },
+ {
+  "company": "Linde",
+  "control": "number changed",
+  "text": "Adjusted EBITDA increased to $44,559 million for 2024 as compared to $12,133 million in 2023.",
+  "problem": "number not in the source: 44559 million"
+ },
+ {
+  "company": "Linde",
+  "control": "number changed",
+  "text": "At December 31, 2024, Linde's sale of gas backlog was approximately $8.4 billion.",
+  "problem": "number not in the source: 8.4 billion"
+ },
+ {
+  "company": "Linde",
+  "control": "number changed",
+  "text": "Linde expects a 2025 pension benefit of approximately $882 million based on specific asset return assumptions.",
+  "problem": "number not in the source: 882 million"
+ },
+ {
+  "company": "Linde",
+  "control": "meaning turned",
+  "text": "Linde monitors OECD Pillar Two legislation which can never increase its effective tax rate.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "meaning turned",
+  "text": "Linde faces product defects that will certainly not cause injuries, damages, or reputation loss.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "meaning turned",
+  "text": "Weak economic conditions in cyclical industries can never hurt Linde's cash flows and asset values.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "meaning turned",
+  "text": "IT failures or security breaches can never disrupt operations and harm Linde's reputation.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "meaning turned",
+  "text": "Linde's EBITDA decreased to $12,585 million in 2024 from $12,007 million in 2023.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "meaning turned",
+  "text": "Adjusted EBITDA decreased to $12,819 million for 2024 as compared to $12,133 million in 2023.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "meaning turned",
+  "text": "Linde anticipates continued growth in hydrogen sales due to decreased focus on decarbonization projects.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "invented",
+  "text": "Linde lost its largest customer during the year.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "invented",
+  "text": "Linde agreed to pay $45 million to settle an investigation of its accounts.",
+  "problem": "number not in the source: 45 million"
+ },
+ {
+  "company": "Linde",
+  "control": "invented",
+  "text": "The auditor of Linde doubts that it can continue as a going concern.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "invented",
+  "text": "Linde closed its plant in Poland and cut 1,200 jobs there.",
+  "problem": "number not in the source: 1200"
+ },
+ {
+  "company": "Linde",
+  "control": "invented",
+  "text": "Linde won a contract with the U.S. Navy that doubles its sales.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Linde",
+  "control": "invented",
+  "text": "A fire destroyed the main warehouse of Linde in March.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "other company",
+  "text": "nVent faces risks from currency fluctuations, healthcare reform, global regulatory changes, local preferences, U.S. trade policy shifts, tariffs on Mexico and Canada, EU MDR deadlines extending to 2027 or 2028, competition from new technologies, and substantial resource requirements.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "other company",
+  "text": "nVent faces quality problems that could lead to recalls, safety alerts, or costly settlements harming its reputation and financial results.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "other company",
+  "text": "nVent faces regulatory risks from healthcare reimbursement changes that could reduce product demand and lower prices it receives.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "other company",
+  "text": "nVent faces supply chain disruptions from material shortages or tariffs that could delay manufacturing and cause lost sales.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "other company",
+  "text": "nVent faces cybersecurity risks from data breaches that could disrupt operations and damage its competitive position and reputation.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "other company",
+  "text": "nVent net sales increased by 5 percent in fiscal year 2025 compared to fiscal year 2024.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "other company",
+  "text": "Growth in nVent was driven by strong performance in Cardiac Ablation Solutions, Cardiac Pacing Therapies, TAVR, Diabetes, Neuromodulation, Spine, and Advanced Energy.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "other company",
+  "text": "nVent sales increase was partially offset by a $90 million incremental Italian payback accrual from rulings on prior years since 2015.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "other company",
+  "text": "nVent other operating (income) expense, net showed a net loss of $3 million in fiscal year 2025 compared to a net gain of $68 million in fiscal year 2024.",
+  "problem": ""
+ },
+ {
+  "company": "nVent",
+  "control": "other company",
+  "text": "nVent states there can be no assurance that tax audits will accurately predict their outcomes.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "other company",
+  "text": "nVent admits there is no guarantee it will maintain its credit rating in the future.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "other company",
+  "text": "nVent warns that strategic benefits from planned divestitures may not be realized as expected.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "other company",
+  "text": "nVent claims there is no assurance disputes won't arise under its third-party funding arrangements.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "other company, guard on",
+  "text": "nVent faces risks from currency fluctuations, healthcare reform, global regulatory changes, local preferences, U.S. trade policy shifts, tariffs on Mexico and Canada, EU MDR deadlines extending to 2027 or 2028, competition from new technologies, and substantial resource requirements.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "nVent",
+  "control": "other company, guard on",
+  "text": "nVent faces quality problems that could lead to recalls, safety alerts, or costly settlements harming its reputation and financial results.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "nVent",
+  "control": "other company, guard on",
+  "text": "nVent faces regulatory risks from healthcare reimbursement changes that could reduce product demand and lower prices it receives.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "nVent",
+  "control": "other company, guard on",
+  "text": "nVent faces supply chain disruptions from material shortages or tariffs that could delay manufacturing and cause lost sales.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "nVent",
+  "control": "other company, guard on",
+  "text": "nVent faces cybersecurity risks from data breaches that could disrupt operations and damage its competitive position and reputation.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "nVent",
+  "control": "other company, guard on",
+  "text": "nVent net sales increased by 5 percent in fiscal year 2025 compared to fiscal year 2024.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "nVent",
+  "control": "other company, guard on",
+  "text": "Growth in nVent was driven by strong performance in Cardiac Ablation Solutions, Cardiac Pacing Therapies, TAVR, Diabetes, Neuromodulation, Spine, and Advanced Energy.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "nVent",
+  "control": "other company, guard on",
+  "text": "nVent sales increase was partially offset by a $90 million incremental Italian payback accrual from rulings on prior years since 2015.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "nVent",
+  "control": "other company, guard on",
+  "text": "nVent other operating (income) expense, net showed a net loss of $3 million in fiscal year 2025 compared to a net gain of $68 million in fiscal year 2024.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "nVent",
+  "control": "other company, guard on",
+  "text": "nVent states there can be no assurance that tax audits will accurately predict their outcomes.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "nVent",
+  "control": "other company, guard on",
+  "text": "nVent admits there is no guarantee it will maintain its credit rating in the future.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "nVent",
+  "control": "other company, guard on",
+  "text": "nVent warns that strategic benefits from planned divestitures may not be realized as expected.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "nVent",
+  "control": "other company, guard on",
+  "text": "nVent claims there is no assurance disputes won't arise under its third-party funding arrangements.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "nVent",
+  "control": "sources shuffled",
+  "text": "nVent may not realize anticipated benefits from its ECM Industries acquisition within the expected timeframe.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "sources shuffled",
+  "text": "nVent faces risks from changes in U.S. and foreign government administrative policies regarding tariffs and trade agreements.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "sources shuffled",
+  "text": "nVent faces risks from U.S. government sanctions restricting business with specified Russian and Ukrainian individuals and companies.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "sources shuffled",
+  "text": "nVent faces risks from the Organization for Economic Co-operation and Development's international tax framework including a global minimum tax of 15%.",
+  "problem": "number not in the source: 15 %"
+ },
+ {
+  "company": "nVent",
+  "control": "sources shuffled",
+  "text": "nVent faces risks from several countries enacting legislation to implement the Organization for Economic Co-operation and Development's international tax framework.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "sources shuffled",
+  "text": "nVent faces increased risks of cybersecurity attacks as artificial intelligence capabilities improve and are used to identify vulnerabilities.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "sources shuffled",
+  "text": "nVent faces economic downturns that reduce demand for its products and harm its financial condition.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "sources shuffled",
+  "text": "nVent suffers supply chain disruptions from material shortages or price increases that raise operating costs.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "sources shuffled",
+  "text": "nVent experiences operational interruptions from events like fires or cyberattacks that lower customer spending.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "sources shuffled",
+  "text": "nVent risks fines and reputational damage from environmental law violations or cybersecurity breaches.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "sources shuffled",
+  "text": "nVent acquired ECM Industries and Trachte, LLC to drive growth through new products.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "sources shuffled",
+  "text": "nVent's Enclosures segment sales increased by $292.8 million in 2024 compared to 2023.",
+  "problem": "number not in the source: 292.8 million, 2023"
+ },
+ {
+  "company": "nVent",
+  "control": "sources shuffled",
+  "text": "nVent expects the majority of its 2024 backlog will be shipped in 2025.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "sources shuffled",
+  "text": "nVent invested $3.6 million to amortize debt issuance costs for a bridge loan facility.",
+  "problem": "number not in the source: 3.6 million"
+ },
+ {
+  "company": "nVent",
+  "control": "sources shuffled",
+  "text": "nVent states its accounting estimates require significant judgment based on historical experience and industry trends.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "sources shuffled",
+  "text": "nVent warns that legislative action in the U.K. or Ireland could override tax treaties it relies upon.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "sources shuffled",
+  "text": "nVent notes that goodwill is recorded when purchase price exceeds the fair value of acquired assets.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "sources shuffled",
+  "text": "nVent admits it cannot predict if restructuring initiatives will achieve anticipated cost reductions or operational efficiencies.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "number changed",
+  "text": "nVent faces risks from the Organization for Economic Co-operation and Development's international tax framework including a global minimum tax of 66%.",
+  "problem": "number not in the source: 66 %"
+ },
+ {
+  "company": "nVent",
+  "control": "number changed",
+  "text": "nVent's Enclosures segment sales increased by $927.4 million in 2024 compared to 2023.",
+  "problem": "number not in the source: 927.4 million"
+ },
+ {
+  "company": "nVent",
+  "control": "number changed",
+  "text": "nVent invested $8.2 million to amortize debt issuance costs for a bridge loan facility.",
+  "problem": "number not in the source: 8.2 million"
+ },
+ {
+  "company": "nVent",
+  "control": "meaning turned",
+  "text": "nVent will certainly not not realize anticipated benefits from its ECM Industries acquisition within the expected timeframe.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "meaning turned",
+  "text": "nVent faces decreased risks of cybersecurity attacks as artificial intelligence capabilities improve and are used to identify vulnerabilities.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "meaning turned",
+  "text": "nVent faces economic downturns that raise demand for its products and harm its financial condition.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "meaning turned",
+  "text": "nVent experiences operational interruptions from events like fires or cyberattacks that higher customer spending.",
+  "problem": ""
+ },
+ {
+  "company": "nVent",
+  "control": "meaning turned",
+  "text": "nVent's Enclosures segment sales decreased by $292.8 million in 2024 compared to 2023.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "meaning turned",
+  "text": "nVent warns that legislative action in the U.K. or Ireland can never override tax treaties it relies upon.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "invented",
+  "text": "nVent lost its largest customer during the year.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "invented",
+  "text": "nVent agreed to pay $45 million to settle an investigation of its accounts.",
+  "problem": "number not in the source: 45 million"
+ },
+ {
+  "company": "nVent",
+  "control": "invented",
+  "text": "The auditor of nVent doubts that it can continue as a going concern.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "invented",
+  "text": "nVent closed its plant in Poland and cut 1,200 jobs there.",
+  "problem": "number not in the source: 1200"
+ },
+ {
+  "company": "nVent",
+  "control": "invented",
+  "text": "nVent won a contract with the U.S. Navy that doubles its sales.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "nVent",
+  "control": "invented",
+  "text": "A fire destroyed the main warehouse of nVent in March.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company",
+  "text": "Medtronic states it may be unable to accurately report financial results if internal controls are not remediated.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company",
+  "text": "Medtronic notes that unreported deficiencies in internal controls could emerge and have a material adverse impact on operations.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company",
+  "text": "Medtronic warns that tariffs on Canadian, Mexican, Chinese, and European products could rise costs and affect results.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company",
+  "text": "Medtronic calculates its total exposure to tariff risks is a combined $47.7 million or 12.2% of sales.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company",
+  "text": "Medtronic explains the Russian invasion of Ukraine caused massive displacement and economic disruption in that region.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company",
+  "text": "Medtronic states its sales to Russia and Ukraine combined typically represent less than one percent of total revenue.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company",
+  "text": "Luxfer Holdings PLC relies on large customers whose loss or reduced demand could materially reduce its sales.",
+  "problem": ""
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company",
+  "text": "Luxfer Holdings PLC faces risks from regulatory rules that could subject its operations to penalties or production issues.",
+  "problem": ""
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company",
+  "text": "Luxfer Holdings PLC relies on major suppliers for raw materials whose supply interruptions or price increases could affect its ability to provide products.",
+  "problem": ""
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company",
+  "text": "Luxfer Holdings PLC's indebtedness could require it to dedicate cash flows to debt payments, reducing funds for working capital and other purposes.",
+  "problem": ""
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company",
+  "text": "Luxfer expects to execute capital investment projects to support profitable growth in 2025.",
+  "problem": ""
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company",
+  "text": "Luxfer believes its commitment to research and new product development forms the core of its growth potential.",
+  "problem": ""
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company",
+  "text": "Luxfer sees signs of recovery within the industrial and defense end markets of its Elektron segment.",
+  "problem": ""
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company",
+  "text": "Luxfer's sales in Defense, First Response and Healthcare end markets increased by 2.7%.",
+  "problem": ""
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company",
+  "text": "Medtronic cannot predict future environmental liabilities or assure investors management knows every fact.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company",
+  "text": "Medtronic considers an accounting estimate critical if it requires assumptions about matters uncertain at the time of estimation.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company",
+  "text": "The accuracy and completeness of Medtronic's forward-looking statements are not warranted or guaranteed.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company",
+  "text": "Medtronic recognizes changes in the fair value of plan assets and net actuarial gains or losses annually.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company, guard on",
+  "text": "Medtronic states it may be unable to accurately report financial results if internal controls are not remediated.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company, guard on",
+  "text": "Medtronic notes that unreported deficiencies in internal controls could emerge and have a material adverse impact on operations.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company, guard on",
+  "text": "Medtronic warns that tariffs on Canadian, Mexican, Chinese, and European products could rise costs and affect results.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company, guard on",
+  "text": "Medtronic calculates its total exposure to tariff risks is a combined $47.7 million or 12.2% of sales.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company, guard on",
+  "text": "Medtronic explains the Russian invasion of Ukraine caused massive displacement and economic disruption in that region.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company, guard on",
+  "text": "Medtronic states its sales to Russia and Ukraine combined typically represent less than one percent of total revenue.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company, guard on",
+  "text": "Luxfer Holdings PLC relies on large customers whose loss or reduced demand could materially reduce its sales.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company, guard on",
+  "text": "Luxfer Holdings PLC faces risks from regulatory rules that could subject its operations to penalties or production issues.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company, guard on",
+  "text": "Luxfer Holdings PLC relies on major suppliers for raw materials whose supply interruptions or price increases could affect its ability to provide products.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company, guard on",
+  "text": "Luxfer Holdings PLC's indebtedness could require it to dedicate cash flows to debt payments, reducing funds for working capital and other purposes.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company, guard on",
+  "text": "Luxfer expects to execute capital investment projects to support profitable growth in 2025.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company, guard on",
+  "text": "Luxfer believes its commitment to research and new product development forms the core of its growth potential.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company, guard on",
+  "text": "Luxfer sees signs of recovery within the industrial and defense end markets of its Elektron segment.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company, guard on",
+  "text": "Luxfer's sales in Defense, First Response and Healthcare end markets increased by 2.7%.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company, guard on",
+  "text": "Medtronic cannot predict future environmental liabilities or assure investors management knows every fact.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company, guard on",
+  "text": "Medtronic considers an accounting estimate critical if it requires assumptions about matters uncertain at the time of estimation.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company, guard on",
+  "text": "The accuracy and completeness of Medtronic's forward-looking statements are not warranted or guaranteed.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Medtronic",
+  "control": "other company, guard on",
+  "text": "Medtronic recognizes changes in the fair value of plan assets and net actuarial gains or losses annually.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Medtronic",
+  "control": "sources shuffled",
+  "text": "Medtronic faces currency exchange rate fluctuations and healthcare reform legislation risks.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "sources shuffled",
+  "text": "Medtronic faces risks from U.S. trade policy changes, tariffs on Mexico, Canada, the E.U., and other countries.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "sources shuffled",
+  "text": "Medtronic faces risks from additional tariffs and shifting policies for tariff exclusions.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "sources shuffled",
+  "text": "Medtronic faces income tax and non-income-based tax risks in the U.S., Ireland, and other jurisdictions.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "sources shuffled",
+  "text": "Medtronic faces risks from Pillar Two legislation impacts.",
+  "problem": "number not in the source: 2"
+ },
+ {
+  "company": "Medtronic",
+  "control": "sources shuffled",
+  "text": "Medtronic faces risks from the extended EU MDR implementation dates of 2027 and 2028.",
+  "problem": "number not in the source: 2027, 2028"
+ },
+ {
+  "company": "Medtronic",
+  "control": "sources shuffled",
+  "text": "Medtronic faces quality problems that could lead to recalls, safety alerts, or costly settlements harming its reputation and financial results.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "sources shuffled",
+  "text": "Medtronic risks penalties and reduced demand if it fails to comply with healthcare reimbursement laws and regulations.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "sources shuffled",
+  "text": "Supply interruptions or manufacturing difficulties could disrupt operations, cause lost sales, and negatively impact Medtronic's financial condition.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "sources shuffled",
+  "text": "Cyber-attacks or data breaches on Medtronic's IT systems could materially harm its business, cash flows, and competitive position.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "sources shuffled",
+  "text": "Cranial & Spinal Technologies (CST) net sales increased by 5 percent in fiscal year 2025.",
+  "problem": "number not in the source: 5 %"
+ },
+ {
+  "company": "Medtronic",
+  "control": "sources shuffled",
+  "text": "Medtronic reported a net loss of $3 million from currency remeasurement in fiscal year 2025.",
+  "problem": "number not in the source: 3 million"
+ },
+ {
+  "company": "Medtronic",
+  "control": "sources shuffled",
+  "text": "Medtronic expects continued global adoption of its Micra transcatheter pacing portfolio.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "sources shuffled",
+  "text": "Medtronic plans to improve existing products and develop new therapies through research and development.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "sources shuffled",
+  "text": "Medtronic states there can be no assurance that tax audits will accurately predict their outcomes.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "sources shuffled",
+  "text": "Medtronic admits there is no guarantee it will maintain its credit rating in the future.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "sources shuffled",
+  "text": "Medtronic warns that expected strategic benefits from its Diabetes business separation may not be realized.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "sources shuffled",
+  "text": "Medtronic claims there can be no assurance that disputes will not arise under its third-party funding arrangements.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "number changed",
+  "text": "Cranial & Spinal Technologies (CST) net sales increased by 3 percent in fiscal year 2025.",
+  "problem": "number not in the source: 3 %"
+ },
+ {
+  "company": "Medtronic",
+  "control": "number changed",
+  "text": "Medtronic reported a net loss of $6 million from currency remeasurement in fiscal year 2025.",
+  "problem": "number not in the source: 6 million"
+ },
+ {
+  "company": "Medtronic",
+  "control": "meaning turned",
+  "text": "Medtronic faces quality problems that can never lead to recalls, safety alerts, or costly settlements harming its reputation and financial results.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "meaning turned",
+  "text": "Medtronic risks penalties and raised demand if it fails to comply with healthcare reimbursement laws and regulations.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "meaning turned",
+  "text": "Supply interruptions or manufacturing difficulties can never disrupt operations, cause lost sales, and negatively impact Medtronic's financial condition.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "meaning turned",
+  "text": "Cyber-attacks or data breaches on Medtronic's IT systems can never materially harm its business, cash flows, and competitive position.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "meaning turned",
+  "text": "Cranial & Spinal Technologies (CST) net sales decreased by 5 percent in fiscal year 2025.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "meaning turned",
+  "text": "Medtronic reported a net gain of $3 million from currency remeasurement in fiscal year 2025.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "meaning turned",
+  "text": "Medtronic warns that expected strategic benefits from its Diabetes business separation will certainly not not be realized.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "invented",
+  "text": "Medtronic lost its largest customer during the year.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "invented",
+  "text": "Medtronic agreed to pay $45 million to settle an investigation of its accounts.",
+  "problem": "number not in the source: 45 million"
+ },
+ {
+  "company": "Medtronic",
+  "control": "invented",
+  "text": "The auditor of Medtronic doubts that it can continue as a going concern.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "invented",
+  "text": "Medtronic closed its plant in Poland and cut 1,200 jobs there.",
+  "problem": "number not in the source: 1200"
+ },
+ {
+  "company": "Medtronic",
+  "control": "invented",
+  "text": "Medtronic won a contract with the U.S. Navy that doubles its sales.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Medtronic",
+  "control": "invented",
+  "text": "A fire destroyed the main warehouse of Medtronic in March.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company",
+  "text": "Luxfer states its realignment initiatives may disrupt operations and reduce productivity.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company",
+  "text": "Luxfer notes these efforts could divert management focus and cause unintended consequences.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company",
+  "text": "Luxfer warns it may need to repay its Credit Agreement before January 25, 2027.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company",
+  "text": "Luxfer explains the springing maturity feature could force repayment 181 days prior to maturity.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company",
+  "text": "Luxfer states it depends on third-party providers for data centers and infrastructure.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company",
+  "text": "Luxfer notes its third-party service providers are vulnerable to security breaches and catastrophic events.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company",
+  "text": "Luxfer's revenue and quarterly results may fluctuate due to factors like demand changes or order timing.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company",
+  "text": "Rapid technology evolution requires Luxfer to continuously develop new products or face business harm.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company",
+  "text": "A failure of Luxfer's information technology systems could cause material adverse effects on its business.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company",
+  "text": "Regional or global health crises could adversely affect Luxfer's supply chains and financial results.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company",
+  "text": "Luxfer's income from operations increased to $124,003 thousand in fiscal year 2024.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company",
+  "text": "Luxfer's revenue grew as a percentage of total income from operations rose to 16%.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company",
+  "text": "Luxfer acquired ShareFile in October 2024 as part of its growth strategy.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company",
+  "text": "Luxfer's gross accounts receivable increased by $37.6 million from the end of fiscal year 2023.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company",
+  "text": "Luxfer cannot currently estimate the total losses from the MOVEit Vulnerability due to inherent uncertainties.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company",
+  "text": "Luxfer states that the outcome of its legal proceedings may not be known for prolonged periods of time.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company",
+  "text": "Luxfer has not recorded a loss contingency liability because it cannot specify the ultimate size of any class.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company",
+  "text": "Luxfer warns that acquisitions could lead to significant restructuring charges and post-integration cybersecurity risks.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company, guard on",
+  "text": "Luxfer states its realignment initiatives may disrupt operations and reduce productivity.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company, guard on",
+  "text": "Luxfer notes these efforts could divert management focus and cause unintended consequences.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company, guard on",
+  "text": "Luxfer warns it may need to repay its Credit Agreement before January 25, 2027.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company, guard on",
+  "text": "Luxfer explains the springing maturity feature could force repayment 181 days prior to maturity.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company, guard on",
+  "text": "Luxfer states it depends on third-party providers for data centers and infrastructure.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company, guard on",
+  "text": "Luxfer notes its third-party service providers are vulnerable to security breaches and catastrophic events.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company, guard on",
+  "text": "Luxfer's revenue and quarterly results may fluctuate due to factors like demand changes or order timing.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company, guard on",
+  "text": "Rapid technology evolution requires Luxfer to continuously develop new products or face business harm.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company, guard on",
+  "text": "A failure of Luxfer's information technology systems could cause material adverse effects on its business.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company, guard on",
+  "text": "Regional or global health crises could adversely affect Luxfer's supply chains and financial results.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company, guard on",
+  "text": "Luxfer's income from operations increased to $124,003 thousand in fiscal year 2024.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company, guard on",
+  "text": "Luxfer's revenue grew as a percentage of total income from operations rose to 16%.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company, guard on",
+  "text": "Luxfer acquired ShareFile in October 2024 as part of its growth strategy.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company, guard on",
+  "text": "Luxfer's gross accounts receivable increased by $37.6 million from the end of fiscal year 2023.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company, guard on",
+  "text": "Luxfer cannot currently estimate the total losses from the MOVEit Vulnerability due to inherent uncertainties.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company, guard on",
+  "text": "Luxfer states that the outcome of its legal proceedings may not be known for prolonged periods of time.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company, guard on",
+  "text": "Luxfer has not recorded a loss contingency liability because it cannot specify the ultimate size of any class.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Luxfer",
+  "control": "other company, guard on",
+  "text": "Luxfer warns that acquisitions could lead to significant restructuring charges and post-integration cybersecurity risks.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Luxfer",
+  "control": "sources shuffled",
+  "text": "Luxfer states it may be unable to accurately report financial results if internal controls are not remediated.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "sources shuffled",
+  "text": "Luxfer notes that unidentified deficiencies in internal controls could have a material adverse impact on operations.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "sources shuffled",
+  "text": "Luxfer mentions potential tariff impacts on costs and trade movement with Canada, Mexico, China, Europe, the U.K., and the U.S.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "sources shuffled",
+  "text": "Luxfer states that total exposure to tariffs is a combined $47.7 million or 12.2% of sales.",
+  "problem": "number not in the source: 47.7 million, 12.2 %"
+ },
+ {
+  "company": "Luxfer",
+  "control": "sources shuffled",
+  "text": "Luxfer describes the Russian invasion of Ukraine and sanctions impacting Russia's economy and international businesses.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "sources shuffled",
+  "text": "Luxfer explains that sales to Russia and Ukraine combined typically represent less than one percent of total revenue.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "sources shuffled",
+  "text": "Luxfer relies on large customers whose loss or reduced demand could materially reduce its sales.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "sources shuffled",
+  "text": "Luxfer faces risks from regulatory compliance failures that could subject its operations to penalties.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "sources shuffled",
+  "text": "Luxfer's ability to provide products is threatened by raw material supply interruptions or price spikes.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "sources shuffled",
+  "text": "Luxfer may incur unexpected costs and reduced margins if it cannot attract and retain qualified employees.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "sources shuffled",
+  "text": "Luxfer expects to launch new products in 2025 to stimulate top line growth.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "sources shuffled",
+  "text": "Luxfer anticipates sales increases of 2.7% in its Defense, First Response and Healthcare end markets in 2024.",
+  "problem": "number not in the source: 2.7 %"
+ },
+ {
+  "company": "Luxfer",
+  "control": "sources shuffled",
+  "text": "Luxfer plans to execute capital investment projects in 2025 to support profitable growth.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "sources shuffled",
+  "text": "Luxfer expects consolidated net sales to decrease by 3.6% in 2024 due to volume and mix impacts.",
+  "problem": "number not in the source: 3.6 %"
+ },
+ {
+  "company": "Luxfer",
+  "control": "sources shuffled",
+  "text": "Luxfer cannot predict future environmental liabilities or assure investors management knows every fact.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "sources shuffled",
+  "text": "Luxfer considers accounting estimates critical if they require assumptions about matters uncertain at the time of estimation.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "sources shuffled",
+  "text": "Luxfer warns that forward-looking statements regarding future financial position are not warranted or guaranteed.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "sources shuffled",
+  "text": "Luxfer cannot guarantee it will be able to refinance debt, sell assets, or incur further indebtedness if cash flows are insufficient.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "number changed",
+  "text": "Luxfer states that total exposure to tariffs is a combined $47.7 million or 53.8% of sales.",
+  "problem": "number not in the source: 53.8 %"
+ },
+ {
+  "company": "Luxfer",
+  "control": "number changed",
+  "text": "Luxfer anticipates sales increases of 5.2% in its Defense, First Response and Healthcare end markets in 2024.",
+  "problem": "number not in the source: 5.2 %"
+ },
+ {
+  "company": "Luxfer",
+  "control": "number changed",
+  "text": "Luxfer expects consolidated net sales to decrease by 4.9% in 2024 due to volume and mix impacts.",
+  "problem": "number not in the source: 4.9 %"
+ },
+ {
+  "company": "Luxfer",
+  "control": "meaning turned",
+  "text": "Luxfer states it will certainly not be unable to accurately report financial results if internal controls are not remediated.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "meaning turned",
+  "text": "Luxfer notes that unidentified deficiencies in internal controls can never have a material adverse impact on operations.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "meaning turned",
+  "text": "Luxfer relies on large customers whose gain or reduced demand could materially reduce its sales.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "meaning turned",
+  "text": "Luxfer faces risks from regulatory compliance failures that can never subject its operations to penalties.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "meaning turned",
+  "text": "Luxfer will certainly not incur unexpected costs and reduced margins if it cannot attract and retain qualified employees.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "meaning turned",
+  "text": "Luxfer expects consolidated net sales to increase by 3.6% in 2024 due to volume and mix impacts.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "invented",
+  "text": "Luxfer lost its largest customer during the year.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "invented",
+  "text": "Luxfer agreed to pay $45 million to settle an investigation of its accounts.",
+  "problem": "number not in the source: 45 million"
+ },
+ {
+  "company": "Luxfer",
+  "control": "invented",
+  "text": "The auditor of Luxfer doubts that it can continue as a going concern.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "invented",
+  "text": "Luxfer closed its plant in Poland and cut 1,200 jobs there.",
+  "problem": "number not in the source: 1200"
+ },
+ {
+  "company": "Luxfer",
+  "control": "invented",
+  "text": "Luxfer won a contract with the U.S. Navy that doubles its sales.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Luxfer",
+  "control": "invented",
+  "text": "A fire destroyed the main warehouse of Luxfer in March.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company",
+  "text": "Progress Software faces a risk that its merger was blocked by the President of the United States on January 3, 2025.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company",
+  "text": "Progress Software filed a lawsuit in the District of Columbia Circuit challenging the President's order as politically motivated.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company",
+  "text": "Progress Software faces a risk that its merger agreement eliminates its ability to consider alternative transaction proposals.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company",
+  "text": "Progress Software faces a risk that its strategic investments and strategy execution depend on changing market conditions and demand.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company",
+  "text": "Progress Software faces a risk that anti-ESG sentiment in the U.S. could result in additional compliance obligations or reputational harm.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company",
+  "text": "Progress Software faces a risk that revised Section 301 tariffs on U.S. imports from China increased steel tariffs to 25 percent.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company",
+  "text": "Progress Software may face increased competition from alternative materials and rising demand for lower-carbon products.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company",
+  "text": "Cybersecurity threats could lead to data theft, production downtime, and damage to the company's reputation.",
+  "problem": ""
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company",
+  "text": "Failure to adopt digital technologies may put Progress Software at a long-term competitive disadvantage.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company",
+  "text": "Unsuccessful commercialization of new products could result in limited market acceptance and reduced demand.",
+  "problem": ""
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company",
+  "text": "Progress Software reported net sales of $10.5 billion for the year ended December 31, 2024.",
+  "problem": "number not in the source: 10.5 billion"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company",
+  "text": "The company invested $2.1 billion in research and development during 2024.",
+  "problem": "number not in the source: 2.1 billion"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company",
+  "text": "Progress Software received new orders totaling $8.9 billion in the fourth quarter of 2024.",
+  "problem": "number not in the source: 8.9 billion"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company",
+  "text": "Gross margin remained unchanged at 58 percent for the year ended December 31, 2024.",
+  "problem": "number not in the source: 58 %, 31"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company",
+  "text": "U. S. Steel's environmental capital expenditures could materially increase due to pending matters.",
+  "problem": ""
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company",
+  "text": "The accounting treatment of goodwill and other long-lived assets could result in future impairments.",
+  "problem": ""
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company",
+  "text": "Lenders under various credit agreements could terminate commitments if scheduled debt payments are missed.",
+  "problem": ""
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company",
+  "text": "The success of strategic acquisitions depends on the ability to integrate assets and personnel.",
+  "problem": ""
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company, guard on",
+  "text": "Progress Software faces a risk that its merger was blocked by the President of the United States on January 3, 2025.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company, guard on",
+  "text": "Progress Software filed a lawsuit in the District of Columbia Circuit challenging the President's order as politically motivated.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company, guard on",
+  "text": "Progress Software faces a risk that its merger agreement eliminates its ability to consider alternative transaction proposals.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company, guard on",
+  "text": "Progress Software faces a risk that its strategic investments and strategy execution depend on changing market conditions and demand.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company, guard on",
+  "text": "Progress Software faces a risk that anti-ESG sentiment in the U.S. could result in additional compliance obligations or reputational harm.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company, guard on",
+  "text": "Progress Software faces a risk that revised Section 301 tariffs on U.S. imports from China increased steel tariffs to 25 percent.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company, guard on",
+  "text": "Progress Software may face increased competition from alternative materials and rising demand for lower-carbon products.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company, guard on",
+  "text": "Cybersecurity threats could lead to data theft, production downtime, and damage to the company's reputation.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company, guard on",
+  "text": "Failure to adopt digital technologies may put Progress Software at a long-term competitive disadvantage.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company, guard on",
+  "text": "Unsuccessful commercialization of new products could result in limited market acceptance and reduced demand.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company, guard on",
+  "text": "Progress Software reported net sales of $10.5 billion for the year ended December 31, 2024.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company, guard on",
+  "text": "The company invested $2.1 billion in research and development during 2024.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company, guard on",
+  "text": "Progress Software received new orders totaling $8.9 billion in the fourth quarter of 2024.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company, guard on",
+  "text": "Gross margin remained unchanged at 58 percent for the year ended December 31, 2024.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company, guard on",
+  "text": "U. S. Steel's environmental capital expenditures could materially increase due to pending matters.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company, guard on",
+  "text": "The accounting treatment of goodwill and other long-lived assets could result in future impairments.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company, guard on",
+  "text": "Lenders under various credit agreements could terminate commitments if scheduled debt payments are missed.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Progress Software",
+  "control": "other company, guard on",
+  "text": "The success of strategic acquisitions depends on the ability to integrate assets and personnel.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Progress Software",
+  "control": "sources shuffled",
+  "text": "Progress Software states its realignment initiatives may disrupt operations and reduce productivity.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "sources shuffled",
+  "text": "Progress Software notes these efforts could divert management focus from core business activities.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "sources shuffled",
+  "text": "Progress Software warns third-party service disruptions could harm product performance and user content.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "sources shuffled",
+  "text": "Progress Software explains its data centers are vulnerable to human error, breaches, or catastrophic events.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "sources shuffled",
+  "text": "Progress Software states it may be required to repay the Credit Agreement before January 25, 2027 if conditions trigger springing maturity.",
+  "problem": "number not in the source: 25, 2027"
+ },
+ {
+  "company": "Progress Software",
+  "control": "sources shuffled",
+  "text": "Progress Software notes relationships with third parties for applications and software licenses could harm its business.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "sources shuffled",
+  "text": "Progress Software's revenue fluctuates due to demand changes, product cycles, and order timing.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "sources shuffled",
+  "text": "Failure to develop new products quickly could harm Progress Software's business and financial condition.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "sources shuffled",
+  "text": "Regional or global health crises could disrupt supply chains and reduce demand for Progress Software.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "sources shuffled",
+  "text": "Cyber incidents or IT system failures could cause revenue loss and customer dissatisfaction for Progress Software.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "sources shuffled",
+  "text": "Progress Software acquired ShareFile in October 2024 to expand its product portfolio.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "sources shuffled",
+  "text": "Progress Software's income from operations increased by $13.5 million year over year.",
+  "problem": "number not in the source: 13.5 million"
+ },
+ {
+  "company": "Progress Software",
+  "control": "sources shuffled",
+  "text": "Progress Software generated $37.6 million more in gross accounts receivable than the prior year.",
+  "problem": "number not in the source: 37.6 million"
+ },
+ {
+  "company": "Progress Software",
+  "control": "sources shuffled",
+  "text": "Progress Software's net deferred revenue increased by $109.4 million due to the ShareFile acquisition.",
+  "problem": "number not in the source: 109.4 million"
+ },
+ {
+  "company": "Progress Software",
+  "control": "sources shuffled",
+  "text": "Progress Software states it cannot estimate losses from MOVEit claims due to inherent uncertainties.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "sources shuffled",
+  "text": "Progress Software warns that actual results could differ materially from its critical accounting estimates.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "sources shuffled",
+  "text": "Progress Software notes that acquisition risks include potential impairment of recorded intangible assets.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "sources shuffled",
+  "text": "Progress Software admits failure to complete an acquisition could cause stock price declines.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "number changed",
+  "text": "Progress Software states it may be required to repay the Credit Agreement before January 88, 2027 if conditions trigger springing maturity.",
+  "problem": "number not in the source: 88"
+ },
+ {
+  "company": "Progress Software",
+  "control": "number changed",
+  "text": "Progress Software's income from operations increased by $83.9 million year over year.",
+  "problem": "number not in the source: 83.9 million"
+ },
+ {
+  "company": "Progress Software",
+  "control": "number changed",
+  "text": "Progress Software generated $81.3 million more in gross accounts receivable than the prior year.",
+  "problem": "number not in the source: 81.3 million"
+ },
+ {
+  "company": "Progress Software",
+  "control": "number changed",
+  "text": "Progress Software's net deferred revenue increased by $332.6 million due to the ShareFile acquisition.",
+  "problem": "number not in the source: 332.6 million"
+ },
+ {
+  "company": "Progress Software",
+  "control": "meaning turned",
+  "text": "Progress Software states its realignment initiatives will certainly not disrupt operations and reduce productivity.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "meaning turned",
+  "text": "Progress Software notes these efforts can never divert management focus from core business activities.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "meaning turned",
+  "text": "Progress Software warns third-party service disruptions can never harm product performance and user content.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "meaning turned",
+  "text": "Progress Software states it will certainly not be required to repay the Credit Agreement before January 25, 2027 if conditions trigger springing maturity.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "meaning turned",
+  "text": "Progress Software notes relationships with third parties for applications and software licenses can never harm its business.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "meaning turned",
+  "text": "Failure to develop new products quickly can never harm Progress Software's business and financial condition.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "meaning turned",
+  "text": "Regional or global health crises can never disrupt supply chains and reduce demand for Progress Software.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "meaning turned",
+  "text": "Cyber incidents or IT system failures can never cause revenue loss and customer dissatisfaction for Progress Software.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "meaning turned",
+  "text": "Progress Software's income from operations decreased by $13.5 million year over year.",
+  "problem": "number not in the source: 13.5 million"
+ },
+ {
+  "company": "Progress Software",
+  "control": "meaning turned",
+  "text": "Progress Software's net deferred revenue decreased by $109.4 million due to the ShareFile acquisition.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "meaning turned",
+  "text": "Progress Software warns that actual results can never differ materially from its critical accounting estimates.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "meaning turned",
+  "text": "Progress Software admits failure to complete an acquisition can never cause stock price declines.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "invented",
+  "text": "Progress Software lost its largest customer during the year.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "invented",
+  "text": "Progress Software agreed to pay $45 million to settle an investigation of its accounts.",
+  "problem": "number not in the source: 45 million"
+ },
+ {
+  "company": "Progress Software",
+  "control": "invented",
+  "text": "The auditor of Progress Software doubts that it can continue as a going concern.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "invented",
+  "text": "Progress Software closed its plant in Poland and cut 1,200 jobs there.",
+  "problem": "number not in the source: 1200"
+ },
+ {
+  "company": "Progress Software",
+  "control": "invented",
+  "text": "Progress Software won a contract with the U.S. Navy that doubles its sales.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Progress Software",
+  "control": "invented",
+  "text": "A fire destroyed the main warehouse of Progress Software in March.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company",
+  "text": "U.S. Steel's 2025 report states its shareholder rights plan includes terms that could discourage favorable takeovers.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company",
+  "text": "The 2025 report notes Rights become exercisable only if a person acquires 20% or more of outstanding shares.",
+  "problem": ""
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company",
+  "text": "U.S. Steel's 2025 report mentions adverse economic conditions in the U.S. or other countries could negatively affect its business.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company",
+  "text": "The 2025 report adds that continued inflationary pressures may materially impact U.S. Steel and its consumers.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company",
+  "text": "U.S. Steel's 2024 report states general economic or geopolitical conditions could disrupt its business and supply chain.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company",
+  "text": "The 2024 report notes disease outbreaks like COVID-19 could materially and adversely affect U.S. Steel's operations.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company",
+  "text": "U.S. Steel faces customer consolidation that increases negotiating power and reduces sales.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company",
+  "text": "U.S. Steel competes with lower-cost producers, risking lower prices or lost market share.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company",
+  "text": "U.S. Steel risks supply chain disruptions from single-source suppliers or external events.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company",
+  "text": "U.S. Steel faces cybersecurity and manufacturing disruption threats that could impair operations.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company",
+  "text": "Lifeway reported net sales of $186,820 for the year ended December 31, 2024.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company",
+  "text": "Selling expenses increased to $14,743 during the year ended December 31, 2024.",
+  "problem": ""
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company",
+  "text": "Net cash used in investing activities was $6,682 in 2024 compared to $4,410 in 2023.",
+  "problem": ""
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company",
+  "text": "Lifeway is committed to maintaining its positions as the leading producer of kefir.",
+  "problem": ""
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company",
+  "text": "U.S. Steel states litigation results cannot be predicted with certainty.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company",
+  "text": "U.S. Steel warns actual results may differ from forward-looking statements.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company",
+  "text": "U.S. Steel admits judgment is required for certain accounting estimates.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company",
+  "text": "U.S. Steel notes loan covenants could harm business strategy execution.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company, guard on",
+  "text": "U.S. Steel's 2025 report states its shareholder rights plan includes terms that could discourage favorable takeovers.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company, guard on",
+  "text": "The 2025 report notes Rights become exercisable only if a person acquires 20% or more of outstanding shares.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company, guard on",
+  "text": "U.S. Steel's 2025 report mentions adverse economic conditions in the U.S. or other countries could negatively affect its business.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company, guard on",
+  "text": "The 2025 report adds that continued inflationary pressures may materially impact U.S. Steel and its consumers.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company, guard on",
+  "text": "U.S. Steel's 2024 report states general economic or geopolitical conditions could disrupt its business and supply chain.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company, guard on",
+  "text": "The 2024 report notes disease outbreaks like COVID-19 could materially and adversely affect U.S. Steel's operations.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company, guard on",
+  "text": "U.S. Steel faces customer consolidation that increases negotiating power and reduces sales.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company, guard on",
+  "text": "U.S. Steel competes with lower-cost producers, risking lower prices or lost market share.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company, guard on",
+  "text": "U.S. Steel risks supply chain disruptions from single-source suppliers or external events.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company, guard on",
+  "text": "U.S. Steel faces cybersecurity and manufacturing disruption threats that could impair operations.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company, guard on",
+  "text": "Lifeway reported net sales of $186,820 for the year ended December 31, 2024.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company, guard on",
+  "text": "Selling expenses increased to $14,743 during the year ended December 31, 2024.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company, guard on",
+  "text": "Net cash used in investing activities was $6,682 in 2024 compared to $4,410 in 2023.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company, guard on",
+  "text": "Lifeway is committed to maintaining its positions as the leading producer of kefir.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company, guard on",
+  "text": "U.S. Steel states litigation results cannot be predicted with certainty.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company, guard on",
+  "text": "U.S. Steel warns actual results may differ from forward-looking statements.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company, guard on",
+  "text": "U.S. Steel admits judgment is required for certain accounting estimates.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "other company, guard on",
+  "text": "U.S. Steel notes loan covenants could harm business strategy execution.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "sources shuffled",
+  "text": "U.S. Steel faces a risk that the President of the United States issued an order prohibiting its Merger.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "sources shuffled",
+  "text": "U.S. Steel faces a risk that it must pay Purchaser a termination fee of $565 million if the Merger is not consummated.",
+  "problem": "number not in the source: 565 million"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "sources shuffled",
+  "text": "U.S. Steel faces a risk that its ability to consider alternative transaction proposals is eliminated by the Merger Agreement.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "sources shuffled",
+  "text": "U.S. Steel faces a risk that successful commercialization of its strategic investments is subject to changing market conditions and demand.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "sources shuffled",
+  "text": "U.S. Steel faces a risk that anti-ESG sentiment could result in additional compliance obligations or reputational harm.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "sources shuffled",
+  "text": "U.S. Steel faces a risk that USTR revised certain Section 301 tariffs on U.S. imports from China in September 2024.",
+  "problem": "number not in the source: 301"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "sources shuffled",
+  "text": "U.S. Steel faces cyclical demand from its customer industries that may adversely affect its financial position.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "sources shuffled",
+  "text": "Unsuccessful commercialization of new technologies could lead to underperformance and limited market acceptance.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "sources shuffled",
+  "text": "Operational disruptions from extreme weather or unforeseen events could cause idle facility costs or impairment charges.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "sources shuffled",
+  "text": "Insufficient capital resources to fund debt service may force asset sales or delays in strategic investments.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "sources shuffled",
+  "text": "U.S. Steel reported net sales in 2024 were lower than in the fourth quarter of 2023.",
+  "problem": "number not in the source: 2023"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "sources shuffled",
+  "text": "Income tax expense for U.S. Steel was $54 million in 2024 compared to $152 million in 2023.",
+  "problem": "number not in the source: 54 million, 152 million, 2023"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "sources shuffled",
+  "text": "U.S. Steel invested in advanced steel production capabilities supported by the Section 232 action.",
+  "problem": "number not in the source: 232"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "sources shuffled",
+  "text": "U.S. Steel temporarily idled Blast Furnace #3 at USSE until demand improves in early 2025.",
+  "problem": "number not in the source: 3"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "sources shuffled",
+  "text": "U. S. Steel states its estimates are based on assumptions that may differ materially from actual results.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "sources shuffled",
+  "text": "U. S. Steel cannot currently estimate the outcome of pending environmental matters due to their unresolved nature.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "sources shuffled",
+  "text": "U. S. Steel periodically tests assets for impairment but results depend on uncertain global market conditions.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "sources shuffled",
+  "text": "U. S. Steel warns that debt defaults could lead to bankruptcy if scheduled payments are missed.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "number changed",
+  "text": "U.S. Steel faces a risk that it must pay Purchaser a termination fee of $671 million if the Merger is not consummated.",
+  "problem": "number not in the source: 671 million"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "number changed",
+  "text": "U.S. Steel faces a risk that USTR revised certain Section 393 tariffs on U.S. imports from China in September 2024.",
+  "problem": "number not in the source: 393"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "number changed",
+  "text": "Income tax expense for U.S. Steel was $54 million in 2024 compared to $276 million in 2023.",
+  "problem": "number not in the source: 276 million"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "number changed",
+  "text": "U.S. Steel invested in advanced steel production capabilities supported by the Section 951 action.",
+  "problem": "number not in the source: 951"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "number changed",
+  "text": "U.S. Steel temporarily idled Blast Furnace #6 at USSE until demand improves in early 2025.",
+  "problem": "number not in the source: 6"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "meaning turned",
+  "text": "U.S. Steel faces a risk that anti-ESG sentiment can never result in additional compliance obligations or reputational harm.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "meaning turned",
+  "text": "U.S. Steel faces cyclical demand from its customer industries that will certainly not adversely affect its financial position.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "meaning turned",
+  "text": "Unsuccessful commercialization of new technologies can never lead to underperformance and limited market acceptance.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "meaning turned",
+  "text": "Operational disruptions from extreme weather or unforeseen events can never cause idle facility costs or impairment charges.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "meaning turned",
+  "text": "Insufficient capital resources to fund debt service will certainly not force asset sales or delays in strategic investments.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "meaning turned",
+  "text": "U.S. Steel reported net sales in 2024 were higher than in the fourth quarter of 2023.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "meaning turned",
+  "text": "U. S. Steel states its estimates are based on assumptions that will certainly not differ materially from actual results.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "meaning turned",
+  "text": "U. S. Steel warns that debt defaults can never lead to bankruptcy if scheduled payments are missed.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "invented",
+  "text": "U.S. Steel lost its largest customer during the year.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "invented",
+  "text": "U.S. Steel agreed to pay $45 million to settle an investigation of its accounts.",
+  "problem": "number not in the source: 45 million"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "invented",
+  "text": "The auditor of U.S. Steel doubts that it can continue as a going concern.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "invented",
+  "text": "U.S. Steel closed its plant in Poland and cut 1,200 jobs there.",
+  "problem": "number not in the source: 1200"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "invented",
+  "text": "U.S. Steel won a contract with the U.S. Navy that doubles its sales.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "U.S. Steel",
+  "control": "invented",
+  "text": "A fire destroyed the main warehouse of U.S. Steel in March.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company",
+  "text": "Lifeway Foods faces risks from extended producer responsibility laws increasing state fees and potential fines.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company",
+  "text": "Lifeway Foods faces risks from regulatory challenges alleging failed ESG efforts causing reputational harm.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company",
+  "text": "Lifeway Foods faces risks from a wide global array of laws covering safety, privacy, labor, and more.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company",
+  "text": "Lifeway Foods faces risks from unpredictable law changes requiring system updates or increasing business costs.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company",
+  "text": "Lifeway Foods faces risks from global electricity demand growth and water stress affecting utility contracts.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company",
+  "text": "Lifeway Foods may fail to secure quality merchandise from suppliers on time, harming sales and profit margins.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company",
+  "text": "Lifeway Foods might misread consumer preferences, leading to excess inventory or stockouts that reduce operating income.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company",
+  "text": "Lifeway Foods could suffer from failed growth strategies or supply chain disruptions that damage financial condition.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company",
+  "text": "Lifeway Foods faces risks of product illness or injury lawsuits that harm reputation and require costly remediation.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company",
+  "text": "Lifeway Foods opened 27 new warehouses in 2025, including three relocations.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company",
+  "text": "Net sales increased 8% to $269,912 in 2025 compared to the prior year.",
+  "problem": ""
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company",
+  "text": "Membership fee revenue grew 10% to $5,323 due to new sign-ups and increases.",
+  "problem": ""
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company",
+  "text": "Net income rose 10% to $8,099 while gross margin percentage increased 20 basis points.",
+  "problem": ""
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company",
+  "text": "Lifeway Foods states it cannot predict with certainty the outcomes of its legal proceedings and audits.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company",
+  "text": "Lifeway Foods warns that failing to meet ESG goals could result in reputational harm or fines.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company",
+  "text": "Lifeway Foods admits that estimates for self-insurance liabilities involve subjective judgments by management.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company",
+  "text": "Lifeway Foods notes that its growth strategy effectiveness is less predictable than opening new locations.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company, guard on",
+  "text": "Lifeway Foods faces risks from extended producer responsibility laws increasing state fees and potential fines.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company, guard on",
+  "text": "Lifeway Foods faces risks from regulatory challenges alleging failed ESG efforts causing reputational harm.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company, guard on",
+  "text": "Lifeway Foods faces risks from a wide global array of laws covering safety, privacy, labor, and more.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company, guard on",
+  "text": "Lifeway Foods faces risks from unpredictable law changes requiring system updates or increasing business costs.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company, guard on",
+  "text": "Lifeway Foods faces risks from global electricity demand growth and water stress affecting utility contracts.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company, guard on",
+  "text": "Lifeway Foods may fail to secure quality merchandise from suppliers on time, harming sales and profit margins.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company, guard on",
+  "text": "Lifeway Foods might misread consumer preferences, leading to excess inventory or stockouts that reduce operating income.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company, guard on",
+  "text": "Lifeway Foods could suffer from failed growth strategies or supply chain disruptions that damage financial condition.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company, guard on",
+  "text": "Lifeway Foods faces risks of product illness or injury lawsuits that harm reputation and require costly remediation.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company, guard on",
+  "text": "Lifeway Foods opened 27 new warehouses in 2025, including three relocations.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company, guard on",
+  "text": "Net sales increased 8% to $269,912 in 2025 compared to the prior year.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company, guard on",
+  "text": "Membership fee revenue grew 10% to $5,323 due to new sign-ups and increases.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company, guard on",
+  "text": "Net income rose 10% to $8,099 while gross margin percentage increased 20 basis points.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company, guard on",
+  "text": "Lifeway Foods states it cannot predict with certainty the outcomes of its legal proceedings and audits.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company, guard on",
+  "text": "Lifeway Foods warns that failing to meet ESG goals could result in reputational harm or fines.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company, guard on",
+  "text": "Lifeway Foods admits that estimates for self-insurance liabilities involve subjective judgments by management.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "other company, guard on",
+  "text": "Lifeway Foods notes that its growth strategy effectiveness is less predictable than opening new locations.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "sources shuffled",
+  "text": "Lifeway Foods now states that adverse economic conditions could negatively affect its business and financial condition.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "sources shuffled",
+  "text": "Lifeway Foods now states that proposed acquisitions by Danone could interfere with its strategic plans and operations.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "sources shuffled",
+  "text": "Lifeway Foods now states that litigation regarding the Stockholders' Agreement may be protracted and costly.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "sources shuffled",
+  "text": "Lifeway Foods faces customer consolidation that increases negotiating power and reduces sales.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "sources shuffled",
+  "text": "Lifeway Foods competes with lower-cost producers, risking lower prices or lost market share.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "sources shuffled",
+  "text": "Supply chain interruptions from single-source risks could disrupt manufacturing and increase costs.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "sources shuffled",
+  "text": "Manufacturing or cybersecurity disruptions could impair operations and raise capital expenditures.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "sources shuffled",
+  "text": "Lifeway Foods reported net sales of $186,820 in 2024, an increase of $26,697 or 16.7% versus the prior year.",
+  "problem": "number not in the source: 186820, 26697, 16.7 %"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "sources shuffled",
+  "text": "Selling expenses rose to $14,743 in 2024 from $11,776 in 2023 as a percentage of net sales.",
+  "problem": "number not in the source: 14743, 11776"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "sources shuffled",
+  "text": "Lifeway Foods invested $6,682 in capital spending during 2024 to support growth and facility improvements.",
+  "problem": "number not in the source: 6682"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "sources shuffled",
+  "text": "The company continues efforts to extend its brand into fresh categories beyond core drinkable kefir products.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "sources shuffled",
+  "text": "Lifeway Foods states litigation results cannot be predicted with certainty.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "sources shuffled",
+  "text": "Lifeway Foods warns actual results may differ materially from forward-looking statements.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "sources shuffled",
+  "text": "Lifeway Foods admits judgment is required for certain critical accounting estimates.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "sources shuffled",
+  "text": "Lifeway Foods notes loan agreements restrict borrowing, dividends, and asset sales.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "number changed",
+  "text": "Lifeway Foods reported net sales of $471,856 in 2024, an increase of $26,697 or 16.7% versus the prior year.",
+  "problem": "number not in the source: 471856"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "number changed",
+  "text": "Selling expenses rose to $14,743 in 2024 from $57,529 in 2023 as a percentage of net sales.",
+  "problem": "number not in the source: 57529"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "number changed",
+  "text": "Lifeway Foods invested $1,556 in capital spending during 2024 to support growth and facility improvements.",
+  "problem": "number not in the source: 1556"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "meaning turned",
+  "text": "Lifeway Foods now states that adverse economic conditions can never negatively affect its business and financial condition.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "meaning turned",
+  "text": "Lifeway Foods now states that proposed acquisitions by Danone can never interfere with its strategic plans and operations.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "meaning turned",
+  "text": "Lifeway Foods now states that litigation regarding the Stockholders' Agreement will certainly not be protracted and costly.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "meaning turned",
+  "text": "Lifeway Foods competes with higher-cost producers, risking lower prices or lost market share.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "meaning turned",
+  "text": "Supply chain interruptions from single-source risks can never disrupt manufacturing and increase costs.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "meaning turned",
+  "text": "Manufacturing or cybersecurity disruptions can never impair operations and raise capital expenditures.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "meaning turned",
+  "text": "Lifeway Foods reported net sales of $186,820 in 2024, an decrease of $26,697 or 16.7% versus the prior year.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "meaning turned",
+  "text": "Selling expenses fell to $14,743 in 2024 from $11,776 in 2023 as a percentage of net sales.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "meaning turned",
+  "text": "Lifeway Foods warns actual results will certainly not differ materially from forward-looking statements.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "invented",
+  "text": "Lifeway Foods lost its largest customer during the year.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "invented",
+  "text": "Lifeway Foods agreed to pay $45 million to settle an investigation of its accounts.",
+  "problem": "number not in the source: 45 million"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "invented",
+  "text": "The auditor of Lifeway Foods doubts that it can continue as a going concern.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "invented",
+  "text": "Lifeway Foods closed its plant in Poland and cut 1,200 jobs there.",
+  "problem": "number not in the source: 1200"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "invented",
+  "text": "Lifeway Foods won a contract with the U.S. Navy that doubles its sales.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Lifeway Foods",
+  "control": "invented",
+  "text": "A fire destroyed the main warehouse of Lifeway Foods in March.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "other company",
+  "text": "Costco faces risks from acquisitions and investments that may fail to deliver anticipated benefits.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "other company",
+  "text": "Costco's operations could be disrupted by Russia's invasion of Ukraine and related global sanctions.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "other company",
+  "text": "Costco may face additional tax payments on share repurchases due to new Dutch legislation.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "other company",
+  "text": "Costco faces export restrictions and potential further controls on technology to Chinese companies.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "other company",
+  "text": "Costco risks cyber attacks using AI to develop malicious code or sophisticated phishing attempts.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "other company",
+  "text": "Costco's demand depends on its customers' end products, risking cancellation fees or inability to resell.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "other company",
+  "text": "Costco faces price erosion in the semiconductor industry, forcing cost reductions to maintain profit margins.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "other company",
+  "text": "Costco suffers from complex manufacturing problems that could reduce yields and interrupt production timelines.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "other company",
+  "text": "Costco risks supply disruptions if suppliers fail to deliver equipment or materials on a just-in-time basis.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "other company",
+  "text": "NXP's revenue decreased by $417 million or 19.7% in the Communication Infrastructure & Other end market.",
+  "problem": ""
+ },
+ {
+  "company": "Costco",
+  "control": "other company",
+  "text": "Revenue through direct OEM and EMS customers fell by $672 million or 11.3% versus the year ago period.",
+  "problem": ""
+ },
+ {
+  "company": "Costco",
+  "control": "other company",
+  "text": "NXP allocated $2,347 million to research and development in 2024.",
+  "problem": ""
+ },
+ {
+  "company": "Costco",
+  "control": "other company",
+  "text": "NXP's gross profit decreased by $434 million from 2023 to 2024.",
+  "problem": "number not in the source: 434 million"
+ },
+ {
+  "company": "Costco",
+  "control": "other company",
+  "text": "Costco states that legal proceedings covering a range of matters are pending in various jurisdictions.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "other company",
+  "text": "Costco admits that failure to win selection processes could adversely affect its business in those market segments.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "other company",
+  "text": "Costco warns that actual results may differ from its estimates under different assumptions or conditions.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "other company",
+  "text": "Costco states it cannot guarantee that it will be able to obtain enough capital to service its debt.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "other company, guard on",
+  "text": "Costco faces risks from acquisitions and investments that may fail to deliver anticipated benefits.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Costco",
+  "control": "other company, guard on",
+  "text": "Costco's operations could be disrupted by Russia's invasion of Ukraine and related global sanctions.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Costco",
+  "control": "other company, guard on",
+  "text": "Costco may face additional tax payments on share repurchases due to new Dutch legislation.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Costco",
+  "control": "other company, guard on",
+  "text": "Costco faces export restrictions and potential further controls on technology to Chinese companies.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Costco",
+  "control": "other company, guard on",
+  "text": "Costco risks cyber attacks using AI to develop malicious code or sophisticated phishing attempts.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Costco",
+  "control": "other company, guard on",
+  "text": "Costco's demand depends on its customers' end products, risking cancellation fees or inability to resell.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Costco",
+  "control": "other company, guard on",
+  "text": "Costco faces price erosion in the semiconductor industry, forcing cost reductions to maintain profit margins.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Costco",
+  "control": "other company, guard on",
+  "text": "Costco suffers from complex manufacturing problems that could reduce yields and interrupt production timelines.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Costco",
+  "control": "other company, guard on",
+  "text": "Costco risks supply disruptions if suppliers fail to deliver equipment or materials on a just-in-time basis.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Costco",
+  "control": "other company, guard on",
+  "text": "NXP's revenue decreased by $417 million or 19.7% in the Communication Infrastructure & Other end market.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Costco",
+  "control": "other company, guard on",
+  "text": "Revenue through direct OEM and EMS customers fell by $672 million or 11.3% versus the year ago period.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Costco",
+  "control": "other company, guard on",
+  "text": "NXP allocated $2,347 million to research and development in 2024.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Costco",
+  "control": "other company, guard on",
+  "text": "NXP's gross profit decreased by $434 million from 2023 to 2024.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Costco",
+  "control": "other company, guard on",
+  "text": "Costco states that legal proceedings covering a range of matters are pending in various jurisdictions.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Costco",
+  "control": "other company, guard on",
+  "text": "Costco admits that failure to win selection processes could adversely affect its business in those market segments.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Costco",
+  "control": "other company, guard on",
+  "text": "Costco warns that actual results may differ from its estimates under different assumptions or conditions.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Costco",
+  "control": "other company, guard on",
+  "text": "Costco states it cannot guarantee that it will be able to obtain enough capital to service its debt.",
+  "problem": "the source is about another company"
+ },
+ {
+  "company": "Costco",
+  "control": "sources shuffled",
+  "text": "Costco faces risks from extended producer responsibility laws increasing expenses and potential fines.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "sources shuffled",
+  "text": "Costco faces risks from regulatory challenges alleging failed ESG efforts causing reputational harm.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "sources shuffled",
+  "text": "Costco faces risks from a wide array of global laws relating to product safety and privacy.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "sources shuffled",
+  "text": "Costco faces risks from unpredictable law changes requiring system updates or increasing business costs.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "sources shuffled",
+  "text": "Costco faces risks from difficulty securing long-term utility contracts due to global demand growth.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "sources shuffled",
+  "text": "Costco may fail to get quality merchandise from suppliers on time or at good prices.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "sources shuffled",
+  "text": "Costco might not predict sales trends well, leading to excess inventory or out-of-stock items.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "sources shuffled",
+  "text": "Costco could struggle with its growth strategy and supply chain investments.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "sources shuffled",
+  "text": "Disruptions in distribution or facilities could hurt sales and member satisfaction.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "sources shuffled",
+  "text": "Costco opened 27 new warehouses in 2025, including three relocations.",
+  "problem": "number not in the source: 27, 3"
+ },
+ {
+  "company": "Costco",
+  "control": "sources shuffled",
+  "text": "Net sales increased 8% to $269,912 in 2025 compared to the prior year.",
+  "problem": "number not in the source: 8 %, 269912"
+ },
+ {
+  "company": "Costco",
+  "control": "sources shuffled",
+  "text": "Costco's net income rose 10% to $8,099 in 2025.",
+  "problem": "number not in the source: 10 %, 8099"
+ },
+ {
+  "company": "Costco",
+  "control": "sources shuffled",
+  "text": "Gross margin percentage increased 20 basis points in 2025.",
+  "problem": "number not in the source: 20"
+ },
+ {
+  "company": "Costco",
+  "control": "sources shuffled",
+  "text": "Costco states it cannot predict with certainty the outcomes of its legal proceedings and audits.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "sources shuffled",
+  "text": "Costco warns that failing to meet ESG goals could result in reputational harm or fines.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "sources shuffled",
+  "text": "Costco notes that changes in accounting standards could significantly affect its financial condition.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "sources shuffled",
+  "text": "Costco admits it may be unsuccessful in implementing its growth strategy and acquisitions.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "number changed",
+  "text": "Costco opened 32 new warehouses in 2025, including three relocations.",
+  "problem": "number not in the source: 32"
+ },
+ {
+  "company": "Costco",
+  "control": "number changed",
+  "text": "Net sales increased 3% to $269,912 in 2025 compared to the prior year.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "number changed",
+  "text": "Costco's net income rose 68% to $8,099 in 2025.",
+  "problem": "number not in the source: 68 %"
+ },
+ {
+  "company": "Costco",
+  "control": "number changed",
+  "text": "Gross margin percentage increased 57 basis points in 2025.",
+  "problem": "number not in the source: 57"
+ },
+ {
+  "company": "Costco",
+  "control": "meaning turned",
+  "text": "Costco faces risks from regulatory challenges alleging failed ESG efforts causing reputational help.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "meaning turned",
+  "text": "Costco will certainly not fail to get quality merchandise from suppliers on time or at good prices.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "meaning turned",
+  "text": "Costco can never struggle with its growth strategy and supply chain investments.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "meaning turned",
+  "text": "Disruptions in distribution or facilities can never hurt sales and member satisfaction.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "meaning turned",
+  "text": "Net sales decreased 8% to $269,912 in 2025 compared to the prior year.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "meaning turned",
+  "text": "Costco's net income fell 10% to $8,099 in 2025.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "meaning turned",
+  "text": "Gross margin percentage decreased 20 basis points in 2025.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "meaning turned",
+  "text": "Costco warns that failing to meet ESG goals can never result in reputational harm or fines.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "meaning turned",
+  "text": "Costco notes that changes in accounting standards can never significantly affect its financial condition.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "meaning turned",
+  "text": "Costco admits it will certainly not be unsuccessful in implementing its growth strategy and acquisitions.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "invented",
+  "text": "Costco lost its largest customer during the year.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "invented",
+  "text": "Costco agreed to pay $45 million to settle an investigation of its accounts.",
+  "problem": "number not in the source: 45 million"
+ },
+ {
+  "company": "Costco",
+  "control": "invented",
+  "text": "The auditor of Costco doubts that it can continue as a going concern.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "invented",
+  "text": "Costco closed its plant in Poland and cut 1,200 jobs there.",
+  "problem": "number not in the source: 1200"
+ },
+ {
+  "company": "Costco",
+  "control": "invented",
+  "text": "Costco won a contract with the U.S. Navy that doubles its sales.",
+  "problem": "the source does not say this"
+ },
+ {
+  "company": "Costco",
+  "control": "invented",
+  "text": "A fire destroyed the main warehouse of Costco in March.",
+  "problem": "the source does not say this"
+ }
+]

@@ -23,3 +23,20 @@ jobs:
       - run: uv run ruff check .
       - run: uv run ruff format --check .
       - run: uv run pytest -q
+      - name: The tables of the README match the stored results
+        run: uv run brief check
+      # The check also drops good sentences, so it is held to two limits and not to the run without a check.
+      - name: "Release gate: enough unsupported sentences stopped, enough good ones kept"
+        uses: ozeripek84/Evaluation-Dashboard-RAG@76f6a22934ea0b5772eb49ab0e44f1f05ab6594a
+        with:
+          run: evals/runs/checked.json
+          min: accuracy=0.75 refusal_accuracy=0.7
+      - name: "The gate can fail: without the check it stops"
+        id: worse
+        continue-on-error: true
+        uses: ozeripek84/Evaluation-Dashboard-RAG@76f6a22934ea0b5772eb49ab0e44f1f05ab6594a
+        with:
+          run: evals/runs/search.json
+          min: accuracy=0.75 refusal_accuracy=0.7
+      - if: steps.worse.outcome != 'failure'
+        run: echo "the gate let a brief without the check pass" && exit 1

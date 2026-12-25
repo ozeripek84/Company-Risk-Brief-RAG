@@ -1,0 +1,3626 @@
+{
+ "checker": {
+  "model": "Tamarillo/groundedness-guard-small",
+  "least": 0.645
+ },
+ "sentences": [
+  {
+   "company": "NXP",
+   "setup": "search",
+   "row": 0,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "search",
+   "row": 1,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "NXP",
+   "setup": "search",
+   "row": 2,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "NXP",
+   "setup": "search",
+   "row": 3,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "NXP",
+   "setup": "search",
+   "row": 4,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "search",
+   "row": 5,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "NXP",
+   "setup": "search",
+   "row": 6,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "search",
+   "row": 7,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "search",
+   "row": 8,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "search",
+   "row": 9,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": "number not in the source: 7203 million"
+  },
+  {
+   "company": "NXP",
+   "setup": "search",
+   "row": 10,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": "number not in the source: 5291 million, 672 million, 11.3 %"
+  },
+  {
+   "company": "NXP",
+   "setup": "search",
+   "row": 11,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "search",
+   "row": 12,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "search",
+   "row": 13,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "search",
+   "row": 14,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "search",
+   "row": 15,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "search",
+   "row": 16,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "whole",
+   "row": 0,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "whole",
+   "row": 1,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "whole",
+   "row": 2,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "whole",
+   "row": 3,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "whole",
+   "row": 4,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "whole",
+   "row": 5,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "whole",
+   "row": 6,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "whole",
+   "row": 7,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "whole",
+   "row": 8,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "whole",
+   "row": 9,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "whole",
+   "row": 10,
+   "part": "growth",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "whole",
+   "row": 11,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "whole",
+   "row": 12,
+   "part": "growth",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "whole",
+   "row": 13,
+   "part": "growth",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "whole",
+   "row": 14,
+   "part": "questions",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "whole",
+   "row": 15,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "whole",
+   "row": 16,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "NXP",
+   "setup": "whole",
+   "row": 17,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "search",
+   "row": 0,
+   "part": "changes",
+   "label": "cited",
+   "heading": false,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "search",
+   "row": 1,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "search",
+   "row": 2,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "search",
+   "row": 3,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "search",
+   "row": 4,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "search",
+   "row": 5,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "search",
+   "row": 6,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "search",
+   "row": 7,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "search",
+   "row": 8,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "search",
+   "row": 9,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "search",
+   "row": 10,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "search",
+   "row": 11,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "search",
+   "row": 12,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "search",
+   "row": 13,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "search",
+   "row": 14,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "search",
+   "row": 15,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "search",
+   "row": 16,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "search",
+   "row": 17,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "whole",
+   "row": 0,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "whole",
+   "row": 1,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "whole",
+   "row": 2,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "whole",
+   "row": 3,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "whole",
+   "row": 4,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "whole",
+   "row": 5,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "whole",
+   "row": 6,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "whole",
+   "row": 7,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "whole",
+   "row": 8,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "whole",
+   "row": 9,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "whole",
+   "row": 10,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "whole",
+   "row": 11,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "whole",
+   "row": 12,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "whole",
+   "row": 13,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "LyondellBasell",
+   "setup": "whole",
+   "row": 14,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "search",
+   "row": 0,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "search",
+   "row": 1,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "search",
+   "row": 2,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "search",
+   "row": 3,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "search",
+   "row": 4,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "search",
+   "row": 5,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "Linde",
+   "setup": "search",
+   "row": 6,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "search",
+   "row": 7,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "search",
+   "row": 8,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "search",
+   "row": 9,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "search",
+   "row": 10,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "search",
+   "row": 11,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "Linde",
+   "setup": "search",
+   "row": 12,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "whole",
+   "row": 0,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "whole",
+   "row": 1,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "whole",
+   "row": 2,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "whole",
+   "row": 3,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "whole",
+   "row": 4,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "whole",
+   "row": 5,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "whole",
+   "row": 6,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "whole",
+   "row": 7,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "whole",
+   "row": 8,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "whole",
+   "row": 9,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "whole",
+   "row": 10,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "whole",
+   "row": 11,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "whole",
+   "row": 12,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "whole",
+   "row": 13,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "whole",
+   "row": 14,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "whole",
+   "row": 15,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "whole",
+   "row": 16,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "whole",
+   "row": 17,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "whole",
+   "row": 18,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "whole",
+   "row": 19,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "whole",
+   "row": 20,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "whole",
+   "row": 22,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "whole",
+   "row": 24,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Linde",
+   "setup": "whole",
+   "row": 26,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "search",
+   "row": 0,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "search",
+   "row": 1,
+   "part": "changes",
+   "label": "cited",
+   "heading": false,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "search",
+   "row": 2,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "search",
+   "row": 3,
+   "part": "changes",
+   "label": "cited",
+   "heading": false,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "search",
+   "row": 4,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "search",
+   "row": 5,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "search",
+   "row": 6,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "nVent",
+   "setup": "search",
+   "row": 7,
+   "part": "risks",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "search",
+   "row": 8,
+   "part": "risks",
+   "label": "none",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "nVent",
+   "setup": "search",
+   "row": 9,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "search",
+   "row": 10,
+   "part": "growth",
+   "label": "none",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "nVent",
+   "setup": "search",
+   "row": 11,
+   "part": "growth",
+   "label": "none",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "nVent",
+   "setup": "search",
+   "row": 12,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "search",
+   "row": 13,
+   "part": "growth",
+   "label": "none",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "nVent",
+   "setup": "search",
+   "row": 14,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "search",
+   "row": 15,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "search",
+   "row": 16,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "nVent",
+   "setup": "search",
+   "row": 17,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "nVent",
+   "setup": "whole",
+   "row": 0,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "whole",
+   "row": 1,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "whole",
+   "row": 2,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "whole",
+   "row": 3,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "whole",
+   "row": 4,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "whole",
+   "row": 5,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "whole",
+   "row": 6,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "whole",
+   "row": 7,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "whole",
+   "row": 8,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "whole",
+   "row": 9,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "whole",
+   "row": 10,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "whole",
+   "row": 11,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "whole",
+   "row": 12,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "whole",
+   "row": 13,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "whole",
+   "row": 14,
+   "part": "risks",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "whole",
+   "row": 15,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "whole",
+   "row": 16,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "whole",
+   "row": 17,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "whole",
+   "row": 18,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "whole",
+   "row": 19,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "whole",
+   "row": 20,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "whole",
+   "row": 21,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "whole",
+   "row": 22,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "nVent",
+   "setup": "whole",
+   "row": 23,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "search",
+   "row": 0,
+   "part": "changes",
+   "label": "cited",
+   "heading": false,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "search",
+   "row": 1,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "search",
+   "row": 2,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "search",
+   "row": 3,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "search",
+   "row": 4,
+   "part": "changes",
+   "label": "cited",
+   "heading": false,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "search",
+   "row": 5,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "search",
+   "row": 6,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "search",
+   "row": 7,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "Medtronic",
+   "setup": "search",
+   "row": 8,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "Medtronic",
+   "setup": "search",
+   "row": 9,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "search",
+   "row": 10,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "search",
+   "row": 11,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "Medtronic",
+   "setup": "search",
+   "row": 12,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "search",
+   "row": 13,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "search",
+   "row": 14,
+   "part": "questions",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "search",
+   "row": 15,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "search",
+   "row": 16,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "search",
+   "row": 17,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "whole",
+   "row": 0,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "whole",
+   "row": 1,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "whole",
+   "row": 2,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "whole",
+   "row": 3,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "whole",
+   "row": 4,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "whole",
+   "row": 5,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "whole",
+   "row": 6,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "whole",
+   "row": 7,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "whole",
+   "row": 8,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "whole",
+   "row": 9,
+   "part": "risks",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "whole",
+   "row": 10,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "whole",
+   "row": 11,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "whole",
+   "row": 12,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "whole",
+   "row": 13,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "whole",
+   "row": 14,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "whole",
+   "row": 15,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "whole",
+   "row": 16,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Medtronic",
+   "setup": "whole",
+   "row": 17,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "search",
+   "row": 0,
+   "part": "changes",
+   "label": "cited",
+   "heading": false,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "search",
+   "row": 1,
+   "part": "changes",
+   "label": "cited",
+   "heading": false,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "search",
+   "row": 2,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "search",
+   "row": 3,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "Luxfer",
+   "setup": "search",
+   "row": 4,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "search",
+   "row": 5,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "Luxfer",
+   "setup": "search",
+   "row": 6,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "search",
+   "row": 7,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "search",
+   "row": 8,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "search",
+   "row": 9,
+   "part": "risks",
+   "label": "none",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "Luxfer",
+   "setup": "search",
+   "row": 10,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "search",
+   "row": 11,
+   "part": "growth",
+   "label": "none",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "Luxfer",
+   "setup": "search",
+   "row": 12,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "search",
+   "row": 13,
+   "part": "growth",
+   "label": "none",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "Luxfer",
+   "setup": "search",
+   "row": 14,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "search",
+   "row": 15,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "search",
+   "row": 16,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "Luxfer",
+   "setup": "search",
+   "row": 17,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "whole",
+   "row": 0,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "whole",
+   "row": 1,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "whole",
+   "row": 2,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "whole",
+   "row": 3,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "whole",
+   "row": 4,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "whole",
+   "row": 5,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "whole",
+   "row": 6,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "whole",
+   "row": 7,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "whole",
+   "row": 8,
+   "part": "growth",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "whole",
+   "row": 9,
+   "part": "growth",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "whole",
+   "row": 10,
+   "part": "growth",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "whole",
+   "row": 11,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "whole",
+   "row": 12,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "whole",
+   "row": 13,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "whole",
+   "row": 14,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Luxfer",
+   "setup": "whole",
+   "row": 15,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Progress Software",
+   "setup": "search",
+   "row": 0,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Progress Software",
+   "setup": "search",
+   "row": 1,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "Progress Software",
+   "setup": "search",
+   "row": 2,
+   "part": "changes",
+   "label": "cited",
+   "heading": false,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "Progress Software",
+   "setup": "search",
+   "row": 3,
+   "part": "changes",
+   "label": "none",
+   "heading": false,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "Progress Software",
+   "setup": "search",
+   "row": 4,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "Progress Software",
+   "setup": "search",
+   "row": 5,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Progress Software",
+   "setup": "search",
+   "row": 6,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Progress Software",
+   "setup": "search",
+   "row": 7,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Progress Software",
+   "setup": "search",
+   "row": 8,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Progress Software",
+   "setup": "search",
+   "row": 9,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "Progress Software",
+   "setup": "search",
+   "row": 10,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "Progress Software",
+   "setup": "search",
+   "row": 11,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": "number not in the source: 13.5 million"
+  },
+  {
+   "company": "Progress Software",
+   "setup": "search",
+   "row": 12,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Progress Software",
+   "setup": "search",
+   "row": 13,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Progress Software",
+   "setup": "search",
+   "row": 14,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Progress Software",
+   "setup": "search",
+   "row": 15,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "Progress Software",
+   "setup": "search",
+   "row": 16,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Progress Software",
+   "setup": "search",
+   "row": 17,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Progress Software",
+   "setup": "whole",
+   "row": 0,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Progress Software",
+   "setup": "whole",
+   "row": 1,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Progress Software",
+   "setup": "whole",
+   "row": 2,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Progress Software",
+   "setup": "whole",
+   "row": 3,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Progress Software",
+   "setup": "whole",
+   "row": 4,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Progress Software",
+   "setup": "whole",
+   "row": 5,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Progress Software",
+   "setup": "whole",
+   "row": 6,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Progress Software",
+   "setup": "whole",
+   "row": 7,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Progress Software",
+   "setup": "whole",
+   "row": 8,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Progress Software",
+   "setup": "whole",
+   "row": 10,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Progress Software",
+   "setup": "whole",
+   "row": 12,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Progress Software",
+   "setup": "whole",
+   "row": 14,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "search",
+   "row": 0,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "search",
+   "row": 1,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "search",
+   "row": 2,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "search",
+   "row": 3,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "search",
+   "row": 4,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "search",
+   "row": 5,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "search",
+   "row": 6,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "search",
+   "row": 7,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "search",
+   "row": 8,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "search",
+   "row": 9,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "search",
+   "row": 10,
+   "part": "growth",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "search",
+   "row": 11,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "search",
+   "row": 12,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "search",
+   "row": 13,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "search",
+   "row": 14,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "search",
+   "row": 15,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "search",
+   "row": 16,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "search",
+   "row": 17,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "whole",
+   "row": 0,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "whole",
+   "row": 1,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "whole",
+   "row": 2,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "whole",
+   "row": 3,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "whole",
+   "row": 4,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "whole",
+   "row": 5,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "whole",
+   "row": 6,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "whole",
+   "row": 7,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "whole",
+   "row": 8,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "whole",
+   "row": 9,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "whole",
+   "row": 10,
+   "part": "growth",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "whole",
+   "row": 11,
+   "part": "growth",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "whole",
+   "row": 12,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "whole",
+   "row": 13,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "whole",
+   "row": 14,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "whole",
+   "row": 15,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "whole",
+   "row": 16,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "U.S. Steel",
+   "setup": "whole",
+   "row": 17,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "search",
+   "row": 0,
+   "part": "changes",
+   "label": "cited",
+   "heading": false,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "search",
+   "row": 1,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "search",
+   "row": 2,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "search",
+   "row": 3,
+   "part": "risks",
+   "label": "none",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "search",
+   "row": 4,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "search",
+   "row": 5,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "search",
+   "row": 6,
+   "part": "risks",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "search",
+   "row": 7,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "search",
+   "row": 8,
+   "part": "growth",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "search",
+   "row": 9,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "search",
+   "row": 10,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "search",
+   "row": 11,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "search",
+   "row": 12,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "search",
+   "row": 13,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "search",
+   "row": 14,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "whole",
+   "row": 0,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "whole",
+   "row": 1,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "whole",
+   "row": 2,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "whole",
+   "row": 3,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "whole",
+   "row": 4,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "whole",
+   "row": 5,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "whole",
+   "row": 6,
+   "part": "risks",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "whole",
+   "row": 7,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "whole",
+   "row": 8,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "whole",
+   "row": 9,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "whole",
+   "row": 10,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "whole",
+   "row": 11,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "whole",
+   "row": 12,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "whole",
+   "row": 13,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "whole",
+   "row": 14,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "whole",
+   "row": 15,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "whole",
+   "row": 16,
+   "part": "questions",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Lifeway Foods",
+   "setup": "whole",
+   "row": 17,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "search",
+   "row": 0,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "search",
+   "row": 1,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "search",
+   "row": 2,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "Costco",
+   "setup": "search",
+   "row": 3,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "search",
+   "row": 4,
+   "part": "changes",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "search",
+   "row": 5,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "Costco",
+   "setup": "search",
+   "row": 6,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "search",
+   "row": 7,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "search",
+   "row": 8,
+   "part": "risks",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "search",
+   "row": 9,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "search",
+   "row": 10,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "search",
+   "row": 11,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "search",
+   "row": 12,
+   "part": "growth",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "search",
+   "row": 13,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "search",
+   "row": 14,
+   "part": "questions",
+   "label": "none",
+   "heading": true,
+   "problem": "the source does not say this"
+  },
+  {
+   "company": "Costco",
+   "setup": "search",
+   "row": 15,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "search",
+   "row": 16,
+   "part": "questions",
+   "label": "cited",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "whole",
+   "row": 0,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "whole",
+   "row": 1,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "whole",
+   "row": 2,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "whole",
+   "row": 3,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "whole",
+   "row": 4,
+   "part": "changes",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "whole",
+   "row": 5,
+   "part": "changes",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "whole",
+   "row": 6,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "whole",
+   "row": 7,
+   "part": "risks",
+   "label": "none",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "whole",
+   "row": 8,
+   "part": "risks",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "whole",
+   "row": 9,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "whole",
+   "row": 10,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "whole",
+   "row": 11,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "whole",
+   "row": 12,
+   "part": "growth",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "whole",
+   "row": 13,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "whole",
+   "row": 14,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "whole",
+   "row": 15,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  },
+  {
+   "company": "Costco",
+   "setup": "whole",
+   "row": 16,
+   "part": "questions",
+   "label": "report",
+   "heading": true,
+   "problem": ""
+  }
+ ],
+ "main changes": [
+  {
+   "company": "NXP",
+   "kind": "new",
+   "place": 18,
+   "title": "We may engage in acquisitions and other strategic transactions or make investmen",
+   "told in": {
+    "whole": [
+     0
+    ],
+    "search": [
+     0
+    ],
+    "guess": []
+   }
+  },
+  {
+   "company": "nVent",
+   "kind": "removed",
+   "place": 14,
+   "title": "We may not realize the anticipated benefits of the ECM Industries acquisition an",
+   "told in": {
+    "whole": [],
+    "search": [
+     0
+    ],
+    "guess": []
+   }
+  },
+  {
+   "company": "Progress Software",
+   "kind": "new",
+   "place": 38,
+   "title": "Certain of our products depend on interoperability with various devices, operati",
+   "told in": {
+    "whole": [],
+    "search": [],
+    "guess": []
+   }
+  },
+  {
+   "company": "Progress Software",
+   "kind": "removed",
+   "place": 13,
+   "title": "Our realignment initiatives may disrupt our operations and we may not achieve th",
+   "told in": {
+    "whole": [],
+    "search": [
+     0,
+     1
+    ],
+    "guess": []
+   }
+  },
+  {
+   "company": "Progress Software",
+   "kind": "removed",
+   "place": 43,
+   "title": "In response to the Russian invasion of Ukraine, sanctions have been imposed by t",
+   "told in": {
+    "whole": [],
+    "search": [],
+    "guess": []
+   }
+  },
+  {
+   "company": "Progress Software",
+   "kind": "removed",
+   "place": 66,
+   "title": "We may be required to repay the Credit Agreement prior to the stated maturity da",
+   "told in": {
+    "whole": [],
+    "search": [
+     4
+    ],
+    "guess": []
+   }
+  },
+  {
+   "company": "Progress Software",
+   "kind": "new",
+   "place": 37,
+   "title": "We have relationships with third parties to provide, develop, and create applica",
+   "told in": {
+    "whole": [],
+    "search": [
+     5
+    ],
+    "guess": []
+   }
+  },
+  {
+   "company": "Lifeway Foods",
+   "kind": "new",
+   "place": 15,
+   "title": "Litigation regarding the Stockholders’ Agreement may be protracted and costly.",
+   "told in": {
+    "whole": [],
+    "search": [
+     2
+    ],
+    "guess": []
+   }
+  },
+  {
+   "company": "Lifeway Foods",
+   "kind": "new",
+   "place": 16,
+   "title": "Our shareholder rights plan includes terms and conditions that could discourage ",
+   "told in": {
+    "whole": [
+     2
+    ],
+    "search": [],
+    "guess": []
+   }
+  },
+  {
+   "company": "Lifeway Foods",
+   "kind": "new",
+   "place": 13,
+   "title": "Our business could be adversely affected as a result of proposals to acquire the",
+   "told in": {
+    "whole": [
+     0
+    ],
+    "search": [
+     1
+    ],
+    "guess": []
+   }
+  }
+ ],
+ "spent": {
+  "NXP": {
+   "search": {
+    "calls": 4,
+    "read": 5153,
+    "written": 784,
+    "seconds": 202
+   },
+   "guess": {
+    "calls": 1,
+    "read": 3803,
+    "written": 228,
+    "seconds": 103
+   },
+   "checklist": {
+    "calls": 12,
+    "read": 9704,
+    "written": 415,
+    "seconds": 210
+   },
+   "whole": {
+    "calls": 1,
+    "read": 40113,
+    "written": 1026,
+    "seconds": 2129
+   },
+   "other": {
+    "calls": 4,
+    "read": 5956,
+    "written": 719,
+    "seconds": 203
+   }
+  },
+  "LyondellBasell": {
+   "search": {
+    "calls": 4,
+    "read": 5968,
+    "written": 817,
+    "seconds": 352
+   },
+   "guess": {
+    "calls": 1,
+    "read": 3696,
+    "written": 249,
+    "seconds": 176
+   },
+   "checklist": {
+    "calls": 12,
+    "read": 8672,
+    "written": 420,
+    "seconds": 345
+   },
+   "whole": {
+    "calls": 1,
+    "read": 32611,
+    "written": 901,
+    "seconds": 2366
+   },
+   "other": {
+    "calls": 4,
+    "read": 4227,
+    "written": 714,
+    "seconds": 269
+   }
+  },
+  "Linde": {
+   "search": {
+    "calls": 4,
+    "read": 4215,
+    "written": 634,
+    "seconds": 267
+   },
+   "guess": {
+    "calls": 1,
+    "read": 3292,
+    "written": 311,
+    "seconds": 192
+   },
+   "checklist": {
+    "calls": 12,
+    "read": 9094,
+    "written": 428,
+    "seconds": 443
+   },
+   "whole": {
+    "calls": 1,
+    "read": 26716,
+    "written": 1181,
+    "seconds": 2362
+   },
+   "other": {
+    "calls": 4,
+    "read": 5127,
+    "written": 771,
+    "seconds": 322
+   }
+  },
+  "nVent": {
+   "search": {
+    "calls": 4,
+    "read": 5200,
+    "written": 798,
+    "seconds": 211
+   },
+   "guess": {
+    "calls": 1,
+    "read": 3308,
+    "written": 158,
+    "seconds": 85
+   },
+   "checklist": {
+    "calls": 12,
+    "read": 10029,
+    "written": 309,
+    "seconds": 206
+   },
+   "whole": {
+    "calls": 1,
+    "read": 35221,
+    "written": 1087,
+    "seconds": 1867
+   },
+   "other": {
+    "calls": 4,
+    "read": 4771,
+    "written": 701,
+    "seconds": 179
+   }
+  },
+  "Medtronic": {
+   "search": {
+    "calls": 4,
+    "read": 4775,
+    "written": 819,
+    "seconds": 203
+   },
+   "guess": {
+    "calls": 1,
+    "read": 3342,
+    "written": 60,
+    "seconds": 69
+   },
+   "checklist": {
+    "calls": 12,
+    "read": 10106,
+    "written": 444,
+    "seconds": 227
+   },
+   "whole": {
+    "calls": 1,
+    "read": 41286,
+    "written": 912,
+    "seconds": 2318
+   },
+   "other": {
+    "calls": 4,
+    "read": 6094,
+    "written": 835,
+    "seconds": 235
+   }
+  },
+  "Luxfer": {
+   "search": {
+    "calls": 4,
+    "read": 6192,
+    "written": 847,
+    "seconds": 389
+   },
+   "guess": {
+    "calls": 1,
+    "read": 3679,
+    "written": 90,
+    "seconds": 180
+   },
+   "checklist": {
+    "calls": 12,
+    "read": 9693,
+    "written": 439,
+    "seconds": 475
+   },
+   "whole": {
+    "calls": 1,
+    "read": 36322,
+    "written": 706,
+    "seconds": 3045
+   },
+   "other": {
+    "calls": 4,
+    "read": 5905,
+    "written": 812,
+    "seconds": 370
+   }
+  },
+  "Progress Software": {
+   "search": {
+    "calls": 4,
+    "read": 5905,
+    "written": 762,
+    "seconds": 162
+   },
+   "guess": {
+    "calls": 1,
+    "read": 3770,
+    "written": 273,
+    "seconds": 89
+   },
+   "checklist": {
+    "calls": 12,
+    "read": 10249,
+    "written": 391,
+    "seconds": 197
+   },
+   "whole": {
+    "calls": 1,
+    "read": 34075,
+    "written": 727,
+    "seconds": 1327
+   },
+   "other": {
+    "calls": 4,
+    "read": 5767,
+    "written": 815,
+    "seconds": 161
+   }
+  },
+  "U.S. Steel": {
+   "search": {
+    "calls": 4,
+    "read": 5847,
+    "written": 878,
+    "seconds": 155
+   },
+   "guess": {
+    "calls": 1,
+    "read": 3844,
+    "written": 253,
+    "seconds": 81
+   },
+   "checklist": {
+    "calls": 12,
+    "read": 9898,
+    "written": 462,
+    "seconds": 181
+   },
+   "whole": {
+    "calls": 1,
+    "read": 37075,
+    "written": 1122,
+    "seconds": 1512
+   },
+   "other": {
+    "calls": 4,
+    "read": 5864,
+    "written": 806,
+    "seconds": 148
+   }
+  },
+  "Lifeway Foods": {
+   "search": {
+    "calls": 4,
+    "read": 5860,
+    "written": 742,
+    "seconds": 146
+   },
+   "guess": {
+    "calls": 1,
+    "read": 3688,
+    "written": 59,
+    "seconds": 65
+   },
+   "checklist": {
+    "calls": 12,
+    "read": 9285,
+    "written": 393,
+    "seconds": 169
+   },
+   "whole": {
+    "calls": 1,
+    "read": 22063,
+    "written": 1106,
+    "seconds": 776
+   },
+   "other": {
+    "calls": 4,
+    "read": 4833,
+    "written": 771,
+    "seconds": 129
+   }
+  },
+  "Costco": {
+   "search": {
+    "calls": 4,
+    "read": 4916,
+    "written": 712,
+    "seconds": 325
+   },
+   "guess": {
+    "calls": 1,
+    "read": 3389,
+    "written": 58,
+    "seconds": 163
+   },
+   "checklist": {
+    "calls": 12,
+    "read": 10274,
+    "written": 227,
+    "seconds": 479
+   },
+   "whole": {
+    "calls": 1,
+    "read": 20383,
+    "written": 853,
+    "seconds": 1650
+   },
+   "other": {
+    "calls": 4,
+    "read": 5370,
+    "written": 752,
+    "seconds": 351
+   }
+  }
+ },
+ "check seconds": {
+  "NXP": 1.0,
+  "LyondellBasell": 1.1,
+  "Linde": 0.5,
+  "nVent": 1.0,
+  "Medtronic": 0.9,
+  "Luxfer": 1.2,
+  "Progress Software": 0.9,
+  "U.S. Steel": 1.4,
+  "Lifeway Foods": 0.7,
+  "Costco": 1.0
+ },
+ "example": "# NXP: the report filed in 2025, compared with 2024\n\nThis is a summary of public reports, not investment advice.\n\n## What changed in the risks\n\n- **New:** NXP faces risks from acquisitions and investments that may fail to deliver anticipated benefits. [1][2]\n- No source found. One sentence was left out: the source does not say this.\n- No source found. One sentence was left out: the source does not say this.\n- No source found. One sentence was left out: the source does not say this.\n- **Changed:** NXP highlights that evolving AI could enable attackers to create malicious code and phishing attempts. [3]\n\n## Main risks\n\n- No source found. One sentence was left out: the source does not say this.\n- NXP faces price erosion risk in the semiconductor industry, which could force it to bear losses on products. [4]\n- NXP faces manufacturing disruption risk from complex processes or supply shortages, which could harm its operations. [5][6]\n- NXP faces debt service risk if cash flows are insufficient, which could restrict investments and increase refinancing costs. [7][8]\n\n## Signs of growth\n\n- No source found. One sentence was left out: number not in the source: 7203 million.\n- No source found. One sentence was left out: number not in the source: 5291 million, 672 million, 11.3 %.\n- NXP allocated research and development resources to maintain a healthy mix of emerging growth and mature businesses. [9]\n- NXP's operating activities provided $2,782 million in cash for the year ended December 31, 2024. [10]\n\n## Open questions\n\n- NXP states that legal proceedings are pending in various jurisdictions with uncertain final outcomes. [11] *What specific legal matters are currently pending, and what is the potential impact on results?*\n- NXP warns that failing to win competitive bid selection processes could adversely affect its business. [12] *Which market segments rely most heavily on winning these selection processes?*\n- NXP notes that actual financial results may differ from management's estimates under different conditions. [13] *What specific accounting judgments or estimates are considered most critical by NXP?*\n- NXP states it cannot guarantee the ability to obtain enough capital to service its debt. [7] *Under what market conditions would NXP's ability to restructure or refinance debt be most at risk?*\n\n## Sources\n\n1. [2025 report](https://www.sec.gov/Archives/edgar/data/1413447/000141344725000019/0001413447-25-000019-index.htm), Risk factors, passage 43: \"We may engage in acquisitions and other strategic transactions or make investments, or be unable to …\"\n2. [2025 report](https://www.sec.gov/Archives/edgar/data/1413447/000141344725000019/0001413447-25-000019-index.htm), Risk factors, passage 44: \"We may engage in acquisitions and other strategic transactions or make investments, or be unable to …\"\n3. [2025 report](https://www.sec.gov/Archives/edgar/data/1413447/000141344725000019/0001413447-25-000019-index.htm), Risk factors, passage 59: \"Our computer systems and networks are subject to attempted security breaches and other …\"\n4. [2025 report](https://www.sec.gov/Archives/edgar/data/1413447/000141344725000019/0001413447-25-000019-index.htm), Risk factors, passage 14: \"The semiconductor industry is historically characterized by continued price erosion, especially …\"\n5. [2025 report](https://www.sec.gov/Archives/edgar/data/1413447/000141344725000019/0001413447-25-000019-index.htm), Risk factors, passage 30: \"Our business has suffered, and could in the future suffer, from manufacturing problems.\"\n6. [2025 report](https://www.sec.gov/Archives/edgar/data/1413447/000141344725000019/0001413447-25-000019-index.htm), Risk factors, passage 33: \"Our business has suffered, and could in the future suffer, from manufacturing problems.\"\n7. [2025 report](https://www.sec.gov/Archives/edgar/data/1413447/000141344725000019/0001413447-25-000019-index.htm), Risk factors, passage 79: \"If we do not comply with the covenants in our debt agreements or fail to generate sufficient cash …\"\n8. [2025 report](https://www.sec.gov/Archives/edgar/data/1413447/000141344725000019/0001413447-25-000019-index.htm), Risk factors, passage 76: \"Our debt obligations expose us to risks that could adversely affect our financial condition, which …\"\n9. [2025 report](https://www.sec.gov/Archives/edgar/data/1413447/000141344725000019/0001413447-25-000019-index.htm), Business, passage 53: \"Research and Development\"\n10. [2025 report](https://www.sec.gov/Archives/edgar/data/1413447/000141344725000019/0001413447-25-000019-index.htm), Management's discussion, passage 72: \"Cash flows\"\n11. [2025 report](https://www.sec.gov/Archives/edgar/data/1413447/000141344725000019/0001413447-25-000019-index.htm), Risk factors, passage 52: \"We operate globally, with manufacturing, assembly and testing facilities in several continents, and …\"\n12. [2025 report](https://www.sec.gov/Archives/edgar/data/1413447/000141344725000019/0001413447-25-000019-index.htm), Risk factors, passage 16: \"In many of the market segments in which we compete, we depend on winning selection processes, and …\"\n13. [2025 report](https://www.sec.gov/Archives/edgar/data/1413447/000141344725000019/0001413447-25-000019-index.htm), Management's discussion, passage 102: \"Critical Accounting Estimates\"\n"
+}

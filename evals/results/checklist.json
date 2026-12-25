@@ -1,0 +1,1082 @@
+[
+ {
+  "company": "NXP",
+  "item": "customer",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/1/50"
+ },
+ {
+  "company": "NXP",
+  "item": "supplier",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/1A/32"
+ },
+ {
+  "company": "NXP",
+  "item": "lawsuit",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/8/326"
+ },
+ {
+  "company": "NXP",
+  "item": "debt",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/7/58"
+ },
+ {
+  "company": "NXP",
+  "item": "covenant",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "NXP",
+  "item": "concern",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "NXP",
+  "item": "auditor",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "NXP",
+  "item": "weakness",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "NXP",
+  "item": "impairment",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "NXP",
+  "item": "breach",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/1A/59"
+ },
+ {
+  "company": "NXP",
+  "item": "restructuring",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/7/15"
+ },
+ {
+  "company": "NXP",
+  "item": "deal",
+  "claimed": true,
+  "proves": false,
+  "problem": "the quote is not in the passage",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "LyondellBasell",
+  "item": "customer",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "LyondellBasell",
+  "item": "supplier",
+  "claimed": true,
+  "proves": true,
+  "problem": "the quote is not in the passage",
+  "stated": true,
+  "evidence": "2025/1A/8"
+ },
+ {
+  "company": "LyondellBasell",
+  "item": "lawsuit",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/8/465"
+ },
+ {
+  "company": "LyondellBasell",
+  "item": "debt",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/8/226"
+ },
+ {
+  "company": "LyondellBasell",
+  "item": "covenant",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "LyondellBasell",
+  "item": "concern",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "LyondellBasell",
+  "item": "auditor",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "LyondellBasell",
+  "item": "weakness",
+  "claimed": true,
+  "proves": false,
+  "problem": "the quote is not in the passage",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "LyondellBasell",
+  "item": "impairment",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "LyondellBasell",
+  "item": "breach",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/1A/65"
+ },
+ {
+  "company": "LyondellBasell",
+  "item": "restructuring",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/1A/32"
+ },
+ {
+  "company": "LyondellBasell",
+  "item": "deal",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/1/50"
+ },
+ {
+  "company": "Linde",
+  "item": "customer",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Linde",
+  "item": "supplier",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Linde",
+  "item": "lawsuit",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/8/367"
+ },
+ {
+  "company": "Linde",
+  "item": "debt",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/7/112"
+ },
+ {
+  "company": "Linde",
+  "item": "covenant",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Linde",
+  "item": "concern",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Linde",
+  "item": "auditor",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Linde",
+  "item": "weakness",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Linde",
+  "item": "impairment",
+  "claimed": true,
+  "proves": false,
+  "problem": "the quote is not in the passage",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Linde",
+  "item": "breach",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/1A/17"
+ },
+ {
+  "company": "Linde",
+  "item": "restructuring",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/7/26"
+ },
+ {
+  "company": "Linde",
+  "item": "deal",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/7/109"
+ },
+ {
+  "company": "nVent",
+  "item": "customer",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "nVent",
+  "item": "supplier",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "nVent",
+  "item": "lawsuit",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/3/5"
+ },
+ {
+  "company": "nVent",
+  "item": "debt",
+  "claimed": true,
+  "proves": true,
+  "problem": "the quote is not in the passage",
+  "stated": true,
+  "evidence": "2025/8/186"
+ },
+ {
+  "company": "nVent",
+  "item": "covenant",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "nVent",
+  "item": "concern",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "nVent",
+  "item": "auditor",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "nVent",
+  "item": "weakness",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "nVent",
+  "item": "impairment",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "nVent",
+  "item": "breach",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/1A/40"
+ },
+ {
+  "company": "nVent",
+  "item": "restructuring",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/1A/10"
+ },
+ {
+  "company": "nVent",
+  "item": "deal",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/7/11"
+ },
+ {
+  "company": "Medtronic",
+  "item": "customer",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Medtronic",
+  "item": "supplier",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/1A/8"
+ },
+ {
+  "company": "Medtronic",
+  "item": "lawsuit",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/8/429"
+ },
+ {
+  "company": "Medtronic",
+  "item": "debt",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/8/196"
+ },
+ {
+  "company": "Medtronic",
+  "item": "covenant",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Medtronic",
+  "item": "concern",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Medtronic",
+  "item": "auditor",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Medtronic",
+  "item": "weakness",
+  "claimed": true,
+  "proves": false,
+  "problem": "the quote is not in the passage",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Medtronic",
+  "item": "impairment",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Medtronic",
+  "item": "breach",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/1A/45"
+ },
+ {
+  "company": "Medtronic",
+  "item": "restructuring",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/7/66"
+ },
+ {
+  "company": "Medtronic",
+  "item": "deal",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": null,
+  "evidence": ""
+ },
+ {
+  "company": "Luxfer",
+  "item": "customer",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Luxfer",
+  "item": "supplier",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": null,
+  "evidence": ""
+ },
+ {
+  "company": "Luxfer",
+  "item": "lawsuit",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/3/1"
+ },
+ {
+  "company": "Luxfer",
+  "item": "debt",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/8/168"
+ },
+ {
+  "company": "Luxfer",
+  "item": "covenant",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Luxfer",
+  "item": "concern",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Luxfer",
+  "item": "auditor",
+  "claimed": true,
+  "proves": false,
+  "problem": "the quote is not in the passage",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Luxfer",
+  "item": "weakness",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/9A/2"
+ },
+ {
+  "company": "Luxfer",
+  "item": "impairment",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Luxfer",
+  "item": "breach",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/1A/47"
+ },
+ {
+  "company": "Luxfer",
+  "item": "restructuring",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/7/20"
+ },
+ {
+  "company": "Luxfer",
+  "item": "deal",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/7/22"
+ },
+ {
+  "company": "Progress Software",
+  "item": "customer",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Progress Software",
+  "item": "supplier",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Progress Software",
+  "item": "lawsuit",
+  "claimed": true,
+  "proves": true,
+  "problem": "the quote is not in the passage",
+  "stated": true,
+  "evidence": "2025/8/309"
+ },
+ {
+  "company": "Progress Software",
+  "item": "debt",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/8/171"
+ },
+ {
+  "company": "Progress Software",
+  "item": "covenant",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Progress Software",
+  "item": "concern",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Progress Software",
+  "item": "auditor",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Progress Software",
+  "item": "weakness",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Progress Software",
+  "item": "impairment",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Progress Software",
+  "item": "breach",
+  "claimed": true,
+  "proves": true,
+  "problem": "the quote is not in the passage",
+  "stated": true,
+  "evidence": "2025/1A/20"
+ },
+ {
+  "company": "Progress Software",
+  "item": "restructuring",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/7/48"
+ },
+ {
+  "company": "Progress Software",
+  "item": "deal",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "U.S. Steel",
+  "item": "customer",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/1/17"
+ },
+ {
+  "company": "U.S. Steel",
+  "item": "supplier",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "U.S. Steel",
+  "item": "lawsuit",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/3/5"
+ },
+ {
+  "company": "U.S. Steel",
+  "item": "debt",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/8/316"
+ },
+ {
+  "company": "U.S. Steel",
+  "item": "covenant",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "U.S. Steel",
+  "item": "concern",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "U.S. Steel",
+  "item": "auditor",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "U.S. Steel",
+  "item": "weakness",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "U.S. Steel",
+  "item": "impairment",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "U.S. Steel",
+  "item": "breach",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/1A/49"
+ },
+ {
+  "company": "U.S. Steel",
+  "item": "restructuring",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/7/64"
+ },
+ {
+  "company": "U.S. Steel",
+  "item": "deal",
+  "claimed": true,
+  "proves": true,
+  "problem": "the quote is not in the passage",
+  "stated": true,
+  "evidence": "2025/7/2"
+ },
+ {
+  "company": "Lifeway Foods",
+  "item": "customer",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/8/177"
+ },
+ {
+  "company": "Lifeway Foods",
+  "item": "supplier",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/1A/11"
+ },
+ {
+  "company": "Lifeway Foods",
+  "item": "lawsuit",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/1A/38"
+ },
+ {
+  "company": "Lifeway Foods",
+  "item": "debt",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Lifeway Foods",
+  "item": "covenant",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Lifeway Foods",
+  "item": "concern",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Lifeway Foods",
+  "item": "auditor",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Lifeway Foods",
+  "item": "weakness",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Lifeway Foods",
+  "item": "impairment",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Lifeway Foods",
+  "item": "breach",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": null,
+  "evidence": ""
+ },
+ {
+  "company": "Lifeway Foods",
+  "item": "restructuring",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Lifeway Foods",
+  "item": "deal",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Costco",
+  "item": "customer",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Costco",
+  "item": "supplier",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Costco",
+  "item": "lawsuit",
+  "claimed": true,
+  "proves": true,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/8/203"
+ },
+ {
+  "company": "Costco",
+  "item": "debt",
+  "claimed": true,
+  "proves": false,
+  "problem": "",
+  "stated": true,
+  "evidence": "2025/8/137"
+ },
+ {
+  "company": "Costco",
+  "item": "covenant",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Costco",
+  "item": "concern",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Costco",
+  "item": "auditor",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Costco",
+  "item": "weakness",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Costco",
+  "item": "impairment",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Costco",
+  "item": "breach",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": null,
+  "evidence": ""
+ },
+ {
+  "company": "Costco",
+  "item": "restructuring",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ },
+ {
+  "company": "Costco",
+  "item": "deal",
+  "claimed": false,
+  "proves": null,
+  "problem": "",
+  "stated": false,
+  "evidence": ""
+ }
+]
