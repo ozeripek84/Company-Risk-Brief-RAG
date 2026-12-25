@@ -1,0 +1,15 @@
+.env
+.venv/
+.cache/
+data/
+*.db
+*.sqlite*
+*.parquet
+*.onnx
+*.gguf
+*.npy
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+*.jsonl.gz
