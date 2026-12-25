@@ -1,0 +1,28 @@
+# Reads the big files of the dataset once, to choose companies. Not needed to run the project.
+name: locate
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  locate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      max-parallel: 3
+      matrix:
+        year: [2023, 2024, 2025]
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          for part in train test validate; do
+            python3 src/riskbrief/locate.py ${{ matrix.year }}/$part.jsonl >> located-${{ matrix.year }}.jsonl
+          done
+          wc -l located-*.jsonl
+      - uses: actions/upload-artifact@v7
+        with:
+          name: located-${{ matrix.year }}
+          path: located-*.jsonl
