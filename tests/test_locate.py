@@ -11,7 +11,7 @@ def test_the_byte_range_of_every_report_leads_back_to_its_line(tmp_path, monkeyp
     raw = "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in reports).encode()
     (tmp_path / "part.jsonl").write_bytes(raw)
     monkeypatch.setattr(locate, "FILES", tmp_path.as_uri())
-    locate.main("part.jsonl")
+    locate.locate("part.jsonl")
     rows = [json.loads(line) for line in capsys.readouterr().out.splitlines()]
     assert [json.loads(raw[r["start"] :][: r["bytes"]]) for r in rows] == reports
     assert rows[0]["characters"] == {"1": 4, "1A": 12}

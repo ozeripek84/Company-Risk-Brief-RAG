@@ -1,0 +1,408 @@
+[
+ {
+  "company": "Expro",
+  "cik": "1575828",
+  "country": "Netherlands",
+  "part": "tune",
+  "reports": {
+   "2023": {
+    "file": "2023/train.jsonl",
+    "start": 429803942,
+    "bytes": 353826,
+    "accession": "0001437749-23-004408",
+    "sha256": "7b4226818d53388a02c51fc0dddd15e37d4886fafe0ac37f3c8f54876615b798"
+   },
+   "2024": {
+    "file": "2024/train.jsonl",
+    "start": 1026011920,
+    "bytes": 346771,
+    "accession": "0001437749-24-005041",
+    "sha256": "289dfd1c67e9605b19e533db09b63e8833a67cb74dc75bb4f377d6a302d5a8cd"
+   },
+   "2025": {
+    "file": "2025/test.jsonl",
+    "start": 138160900,
+    "bytes": 356358,
+    "accession": "0001437749-25-005059",
+    "sha256": "ad2fc8eede8ff8a0ba53678acd982c59c69efb1cf5e9a456843d74ca202a09d2"
+   }
+  }
+ },
+ {
+  "company": "Pentair",
+  "cik": "77360",
+  "country": "Ireland",
+  "part": "tune",
+  "reports": {
+   "2023": {
+    "file": "2023/train.jsonl",
+    "start": 824481146,
+    "bytes": 319117,
+    "accession": "0000077360-23-000006",
+    "sha256": "48581ebdb725507d734c6d7e2c6bf3a6d79ed17a1dddc0677600b7cc270edf1a"
+   },
+   "2024": {
+    "file": "2024/train.jsonl",
+    "start": 936449497,
+    "bytes": 320634,
+    "accession": "0000077360-24-000007",
+    "sha256": "aea5a25dab6421272e897120c0bcee708db12c5c9a8353d6dc916950476d6c7b"
+   },
+   "2025": {
+    "file": "2025/test.jsonl",
+    "start": 64337034,
+    "bytes": 322826,
+    "accession": "0000077360-25-000006",
+    "sha256": "c42a35ae266c66be052d27c29c61226fd8dbeb2653f82d14b4c69c600e8a326b"
+   }
+  }
+ },
+ {
+  "company": "Titan Machinery",
+  "cik": "1409171",
+  "country": "United States",
+  "part": "tune",
+  "reports": {
+   "2023": {
+    "file": "2023/train.jsonl",
+    "start": 1544232777,
+    "bytes": 335492,
+    "accession": "0001409171-23-000011",
+    "sha256": "626ed2e86cf5eba6267c02dc770b8e06388693fe7b0c6e4907249adba3f6ff82"
+   },
+   "2024": {
+    "file": "2024/train.jsonl",
+    "start": 1660041829,
+    "bytes": 328160,
+    "accession": "0001409171-24-000028",
+    "sha256": "85469ded2a6b2b7e1dd90fecad8457367d2bd08ebf4a61bc20a287786828735a"
+   },
+   "2025": {
+    "file": "2025/train.jsonl",
+    "start": 1164932519,
+    "bytes": 341184,
+    "accession": "0001409171-25-000027",
+    "sha256": "fff8abdba67c549b7e24ff29f620263d4abbae6b7f06c79b223153f67758451e"
+   }
+  }
+ },
+ {
+  "company": "Superior Industries",
+  "cik": "95552",
+  "country": "United States",
+  "part": "tune",
+  "reports": {
+   "2023": {
+    "file": "2023/train.jsonl",
+    "start": 1689197946,
+    "bytes": 261383,
+    "accession": "0000950170-23-005808",
+    "sha256": "8009faa300ef9eeb7e37bd39956658adb35ac295bdf87f1d15369ba355058d63"
+   },
+   "2024": {
+    "file": "2024/test.jsonl",
+    "start": 142144413,
+    "bytes": 265750,
+    "accession": "0000950170-24-027903",
+    "sha256": "6876ed3ada818fd7cd6eb4b46a44ed98aac0756925906af0b208f8a9a640a6d5"
+   },
+   "2025": {
+    "file": "2025/train.jsonl",
+    "start": 105244395,
+    "bytes": 265583,
+    "accession": "0000950170-25-034599",
+    "sha256": "0b7892d70d0d942ce23b159e21c3e0e68a1cd4b5e0c66ee26beced10267161e5"
+   }
+  }
+ },
+ {
+  "company": "NXP",
+  "cik": "1413447",
+  "country": "Netherlands",
+  "part": "test",
+  "reports": {
+   "2023": {
+    "file": "2023/train.jsonl",
+    "start": 43872030,
+    "bytes": 352782,
+    "accession": "0001413447-23-000006",
+    "sha256": "8032a14383afbe46cf7bbe3f6da1d6f4f6aec4d0a716f8fc34b496b4c6ff3527"
+   },
+   "2024": {
+    "file": "2024/train.jsonl",
+    "start": 1079274560,
+    "bytes": 345526,
+    "accession": "0001413447-24-000013",
+    "sha256": "7a04da71f7e4c740cb6c597b6f2cea1b0159d6afe3b23ae0ba95712a8db4d113"
+   },
+   "2025": {
+    "file": "2025/train.jsonl",
+    "start": 1573269930,
+    "bytes": 345874,
+    "accession": "0001413447-25-000019",
+    "sha256": "f70146f3d4b28d7c47cb0f1d465cd8621be65a3245ba7b8bc4fe6152a44d8617"
+   }
+  }
+ },
+ {
+  "company": "LyondellBasell",
+  "cik": "1489393",
+  "country": "Netherlands",
+  "part": "test",
+  "reports": {
+   "2023": {
+    "file": "2023/train.jsonl",
+    "start": 608112679,
+    "bytes": 387190,
+    "accession": "0001489393-23-000006",
+    "sha256": "2afec168c9d35e2b85760029b1714581b73869284581a49db3e68cb149fe3906"
+   },
+   "2024": {
+    "file": "2024/train.jsonl",
+    "start": 282202919,
+    "bytes": 384075,
+    "accession": "0001489393-24-000012",
+    "sha256": "0e3fdf921422d0212907cf87cc5673cdd3770a39dcd5f49a003bc24cf92a3be2"
+   },
+   "2025": {
+    "file": "2025/train.jsonl",
+    "start": 1111747031,
+    "bytes": 379750,
+    "accession": "0001489393-25-000008",
+    "sha256": "b264f6301868129b2df2b97f8089c7a389048c4d312b9165abae74a81b360b8e"
+   }
+  }
+ },
+ {
+  "company": "Linde",
+  "cik": "1707925",
+  "country": "Ireland",
+  "part": "test",
+  "reports": {
+   "2023": {
+    "file": "2023/train.jsonl",
+    "start": 800099647,
+    "bytes": 320697,
+    "accession": "0001628280-23-005434",
+    "sha256": "d14799c999222ac5de9b503538eb31aad5ac4a94d977e8bca9b3f9fd0f07c565"
+   },
+   "2024": {
+    "file": "2024/train.jsonl",
+    "start": 789821983,
+    "bytes": 325433,
+    "accession": "0001628280-24-007424",
+    "sha256": "729e2877fe72e894ac83c12311c112c66a496338465feb0a9875a4138a396e8f"
+   },
+   "2025": {
+    "file": "2025/train.jsonl",
+    "start": 916289257,
+    "bytes": 326695,
+    "accession": "0001628280-25-007990",
+    "sha256": "f1257b99066369437b24677c50389afa829d92b69f0c801095b0dfa17895d9a0"
+   }
+  }
+ },
+ {
+  "company": "nVent",
+  "cik": "1720635",
+  "country": "Ireland",
+  "part": "test",
+  "reports": {
+   "2023": {
+    "file": "2023/test.jsonl",
+    "start": 31105376,
+    "bytes": 294562,
+    "accession": "0001720635-23-000009",
+    "sha256": "3bc6f4918afc771a07200a36164fafda6a6a6e54105cc11fd364dab29327f6c8"
+   },
+   "2024": {
+    "file": "2024/train.jsonl",
+    "start": 553349535,
+    "bytes": 308919,
+    "accession": "0001720635-24-000012",
+    "sha256": "5de45e1775591c5f54d45098f06b1bf35b546b899915a828a5aa3578556ac79e"
+   },
+   "2025": {
+    "file": "2025/train.jsonl",
+    "start": 1397918476,
+    "bytes": 306857,
+    "accession": "0001720635-25-000018",
+    "sha256": "2f187167237ea528c788bc052b7f9578ea1c1c31416c29785735643ad1dca3fd"
+   }
+  }
+ },
+ {
+  "company": "Medtronic",
+  "cik": "1613103",
+  "country": "Ireland",
+  "part": "test",
+  "reports": {
+   "2023": {
+    "file": "2023/train.jsonl",
+    "start": 614211703,
+    "bytes": 447138,
+    "accession": "0001613103-23-000040",
+    "sha256": "9b48d5d25622c544f8ced2446eda9cf08f0eb16d9d98154820ab337de59759ec"
+   },
+   "2024": {
+    "file": "2024/train.jsonl",
+    "start": 83596532,
+    "bytes": 447860,
+    "accession": "0001613103-24-000072",
+    "sha256": "4878023fe6b04cd801c9df17c3b38b88a6310e608fe897efc3c32c1a65083887"
+   },
+   "2025": {
+    "file": "2025/train.jsonl",
+    "start": 1103485226,
+    "bytes": 442848,
+    "accession": "0001613103-25-000091",
+    "sha256": "4999fa02c4ca7486230aab135e3e01db8c84b12a59bfa34808ed5f78c35c5bb6"
+   }
+  }
+ },
+ {
+  "company": "Luxfer",
+  "cik": "1096056",
+  "country": "United Kingdom",
+  "part": "test",
+  "reports": {
+   "2023": {
+    "file": "2023/train.jsonl",
+    "start": 37468321,
+    "bytes": 296943,
+    "accession": "0001096056-23-000009",
+    "sha256": "cd9767a27157934a1ecdff1f274b9fdf2cb0c58343019eb76e87e2ba4d6f520b"
+   },
+   "2024": {
+    "file": "2024/train.jsonl",
+    "start": 1270174961,
+    "bytes": 300446,
+    "accession": "0001096056-24-000011",
+    "sha256": "66ba40533cf14c522d9eae637dba59f0c5106e36878dc287fd2863f52faa8a50"
+   },
+   "2025": {
+    "file": "2025/train.jsonl",
+    "start": 93937419,
+    "bytes": 284442,
+    "accession": "0001096056-25-000015",
+    "sha256": "4ef12eff29a7ce40f899701deffc03f01d31acba0596c9bb095fb14a61721f49"
+   }
+  }
+ },
+ {
+  "company": "Progress Software",
+  "cik": "876167",
+  "country": "United States",
+  "part": "test",
+  "reports": {
+   "2023": {
+    "file": "2023/train.jsonl",
+    "start": 694624517,
+    "bytes": 285360,
+    "accession": "0000876167-23-000036",
+    "sha256": "0659253af600a73474aa1d1cfd57dcbf881d1f1bc92a937fdae31e27a5b5ce72"
+   },
+   "2024": {
+    "file": "2024/train.jsonl",
+    "start": 603291334,
+    "bytes": 300663,
+    "accession": "0000876167-24-000031",
+    "sha256": "2662428bf550e6cfa5eb71185fa764e95f388242c771999636d6abaeabb35362"
+   },
+   "2025": {
+    "file": "2025/train.jsonl",
+    "start": 216144284,
+    "bytes": 279065,
+    "accession": "0000876167-25-000010",
+    "sha256": "afbf128c63a576a10588fb0844d8b88258f0ad7fc57d8eaa1d4301524f82c18a"
+   }
+  }
+ },
+ {
+  "company": "U.S. Steel",
+  "cik": "1163302",
+  "country": "United States",
+  "part": "test",
+  "reports": {
+   "2023": {
+    "file": "2023/train.jsonl",
+    "start": 1288867538,
+    "bytes": 489441,
+    "accession": "0001163302-23-000016",
+    "sha256": "9d238e4d31187addf285e6b90f13b0f8fd1131e06f19a8895048f2952ce3bbc7"
+   },
+   "2024": {
+    "file": "2024/train.jsonl",
+    "start": 1541881686,
+    "bytes": 497701,
+    "accession": "0001163302-24-000009",
+    "sha256": "8adb96c6b97807e41f08a0c924987a98a48268ebe5ae28107a9146be6c207a6e"
+   },
+   "2025": {
+    "file": "2025/test.jsonl",
+    "start": 153275751,
+    "bytes": 494503,
+    "accession": "0001163302-25-000018",
+    "sha256": "d651c55cd8cb4eae49cf96246272df51e6a413a0f395c554075a6af52d057f8e"
+   }
+  }
+ },
+ {
+  "company": "Lifeway Foods",
+  "cik": "814586",
+  "country": "United States",
+  "part": "test",
+  "reports": {
+   "2023": {
+    "file": "2023/train.jsonl",
+    "start": 54149004,
+    "bytes": 171874,
+    "accession": "0001683168-23-001804",
+    "sha256": "5905076ac436f9fe07d605cb7c2f6961933706083ed3423ef9f9f4510f206b7f"
+   },
+   "2024": {
+    "file": "2024/test.jsonl",
+    "start": 130292166,
+    "bytes": 162071,
+    "accession": "0001683168-24-001564",
+    "sha256": "a1479092ec0a0a0205de4cd176104ee2f56acea413edd405c7e9c9e225e2beec"
+   },
+   "2025": {
+    "file": "2025/train.jsonl",
+    "start": 1590812978,
+    "bytes": 175812,
+    "accession": "0001683168-25-001592",
+    "sha256": "f9e1ed0f44e2a3ad63d951a86fe5c17aa10b7733c266b82f19f76de9d8f741ec"
+   }
+  }
+ },
+ {
+  "company": "Costco",
+  "cik": "909832",
+  "country": "United States",
+  "part": "test",
+  "reports": {
+   "2023": {
+    "file": "2023/validate.jsonl",
+    "start": 139035303,
+    "bytes": 194383,
+    "accession": "0000909832-23-000042",
+    "sha256": "5649d56c2122a695aff0041d52ef2e3796404dbb87e2b3911f9b1ad8607d2c81"
+   },
+   "2024": {
+    "file": "2024/train.jsonl",
+    "start": 21088543,
+    "bytes": 198354,
+    "accession": "0000909832-24-000049",
+    "sha256": "ff4e24ce11c8a5f2d3117bcae66cbb8c906d38817c626eecb059fc5550f470a7"
+   },
+   "2025": {
+    "file": "2025/train.jsonl",
+    "start": 1641121585,
+    "bytes": 193016,
+    "accession": "0000909832-25-000101",
+    "sha256": "8addedcc690dac89d1e421632e886e6bda783f9bb49917be2b5f26a5edebec40"
+   }
+  }
+ }
+]

@@ -213,9 +213,12 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "fastembed" },
+    { name = "huggingface-hub" },
     { name = "langchain-qdrant" },
     { name = "numpy" },
+    { name = "onnxruntime" },
     { name = "qdrant-client" },
+    { name = "tokenizers" },
 ]
 
 [package.optional-dependencies]
@@ -237,11 +240,14 @@ dev = [
 requires-dist = [
     { name = "anthropic", marker = "extra == 'llm'", specifier = ">=2.25" },
     { name = "fastembed", specifier = ">=0.10" },
+    { name = "huggingface-hub", specifier = ">=1" },
     { name = "langchain-qdrant", specifier = ">=1.2" },
     { name = "numpy", specifier = ">=2.4" },
+    { name = "onnxruntime", specifier = ">=1.23" },
     { name = "openai", marker = "extra == 'llm'", specifier = ">=3.76" },
     { name = "python-dotenv", marker = "extra == 'llm'", specifier = ">=1.1" },
     { name = "qdrant-client", specifier = ">=1.15.1" },
+    { name = "tokenizers", specifier = ">=0.22" },
 ]
 provides-extras = ["llm"]
 

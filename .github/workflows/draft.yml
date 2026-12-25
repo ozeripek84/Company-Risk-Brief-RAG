@@ -1,0 +1,50 @@
+# The briefs that the README measures: written by a small open model, one machine for each company.
+# The files are committed by hand after a look at them. Checks and scores need no model, see ci.yml.
+name: draft
+
+on:
+  workflow_dispatch:
+    inputs:
+      companies:
+        description: Names from src/riskbrief/reports.json
+        default: '["Expro", "Pentair", "Titan Machinery", "Superior Industries"]'
+
+permissions:
+  contents: read
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        company: ${{ fromJSON(inputs.companies) }}
+    env:
+      OLLAMA_CONTEXT_LENGTH: 65536 # the setup "whole" reads up to 55,000 tokens at once
+      OLLAMA_NUM_PARALLEL: 1
+    services:
+      qdrant:
+        image: qdrant/qdrant:v1.15.5
+        ports: ["6333:6333"]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - run: uv sync --locked --extra llm
+      - name: Install Ollama and start it with a long context
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          sudo systemctl stop ollama || true
+          nohup ollama serve > ollama.log 2>&1 &
+          curl -fsS --retry 60 --retry-delay 1 --retry-connrefused http://127.0.0.1:11434/api/version
+          ollama pull qwen3.5:4b
+      - run: uv run brief draft "${{ matrix.company }}"
+        env:
+          QDRANT_URL: http://127.0.0.1:6333
+      - if: always()
+        run: tail -n 40 ollama.log; free -m
+      - uses: actions/upload-artifact@v7
+        with:
+          name: draft-${{ matrix.company }}
+          path: evals/results/drafts/
