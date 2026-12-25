@@ -170,7 +170,13 @@ def checkers(found: dict) -> str:
             ]
         )
     head = ["", "Sentences: AUC", "False ones let through", "True ones rejected", "Checklist: AUC"]
-    return table(head, rows)
+    claim(all(0.4 < c["auc"] < 0.65 for c in points_["checkers"].values()))
+    return f"""{table(head, rows)}
+
+Measured on {chosen["size"]} sentences and {points_["size"]} points of the checklist, all from the four companies for tuning. AUC
+is how often a true sentence gets a higher score than a false one: 1 is perfect, 0.5 is a guess. The threshold of each
+small model is the best one for these same sentences, so on new ones expect less. On the points of the checklist all of
+them were close to guessing. The checklist therefore only uses the lookup in code."""
 
 
 def controls(found: dict) -> str:

@@ -68,7 +68,7 @@ uv run brief write NXP            # the brief, with Ollama and qwen3.5:4b
 | `brief draft`, `brief score` | Write the briefs of the measurement, then score them |
 | `brief report`, `brief check` | Write the tables of this file from `evals/results`, or fail if they do not match |
 
-The first run downloads the reports of the company (about 0.4 MB each) and two small models (170 MB). By default Qdrant
+The first run downloads the reports of the company (about 0.4 MB each) and two small models (300 MB). By default Qdrant
 runs inside the program. Set `QDRANT_URL` to use a server. `brief --help` lists the 14 companies.
 
 ## Bring your own model
@@ -174,7 +174,7 @@ pytest, GitHub Actions, and [rag-evalkit](https://github.com/ozeripek84/Evaluati
   Apache-2.0. That licence is the one of the dataset, the texts are the public statements of the companies. This
   repository holds no report, only a download script, short quotes and passage numbers. The links in a brief lead to the
   original filing.
-- Checker models: see the links in "Choosing the checker".
+- Checker models: linked in "Choosing the checker", all three Apache-2.0.
 - Code: MIT.
 
 This is an independent portfolio project. It contains no system or data of any employer.
