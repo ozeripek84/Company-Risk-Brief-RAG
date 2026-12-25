@@ -53,6 +53,19 @@ def test_the_model_words_the_changes_and_code_labels_them(server, acme):
     assert "Our largest customer" not in prompt  # only its numbers changed
 
 
+def test_every_sentence_is_a_claim_of_its_own():
+    rows = [
+        {"text": "Acme grew. Acme borrowed $5 million.", "question": "From whom?"},
+        {"text": "Acme grew. "},
+        {"text": ""},
+    ]
+    out = brief.claims("growth", rows, [])
+    assert [(c.text, c.question) for c in out] == [
+        ("Acme grew.", ""),
+        ("Acme borrowed $5 million.", "From whom?"),
+    ]
+
+
 def test_the_whole_reports_go_in_without_a_search(server, acme):
     server.output = {
         "changes": [{"text": "Tariffs are new.", "kind": "new"}],
@@ -92,6 +105,13 @@ class Never:
 class Always:
     def supports(self, source, sentence):
         return True
+
+
+def test_a_report_of_another_company_is_no_source(acme):
+    source = passages(acme, 2025, "1A")[0]
+    claims = [brief.Claim("risks", "Other Corp depends on a few customers.", [source])]
+    assert brief.check(claims, Always(), "Other Corp")[0].problem == "the source is about another company"
+    assert brief.check(claims, Always(), acme)[0].problem == ""
 
 
 def test_a_point_needs_the_exact_words_and_a_passage_that_states_it(server, acme, index):

@@ -72,6 +72,7 @@ def sets(company: str, index) -> dict[str, list[brief.Claim]]:
     claims = [c for c in measure.stored_claims(company, "search") if c.sources]
     return {
         "other company": measure.stored_claims(company, "other"),
+        "other company, guard on": measure.stored_claims(company, "other"),
         "sources shuffled": shuffled(claims, dice),
         "number changed": [
             brief.Claim(c.part, t, c.sources) for c in claims if (t := number_changed(c.text, dice))

@@ -31,7 +31,7 @@ def write(company: str, stored: bool) -> None:
         from .llm import connect
 
         claims = brief.write(connect(), index(company), company)
-    print(page.brief(company, brief.check(claims, Checker())))
+    print(page.brief(company, brief.check(claims, Checker(), company)))
 
 
 def fill(company: str) -> None:

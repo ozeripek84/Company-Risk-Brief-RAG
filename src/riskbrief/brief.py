@@ -59,10 +59,10 @@ products, investments. Give the numbers that the passages give.""",
 management about. For each, give one sentence about the company that says what is uncertain, then the question.""",
 }
 RULES = """You write a short brief about a company from numbered passages of its annual reports, and from nothing
-else. Every sentence states one thing that a passage says, in at most 30 words, and names the company or "it", never
-"we". Write about the company, not about passages or reports. Copy numbers exactly as the passage gives them, and
-never compute new ones. Give the number of the passage that says it as the source. Give two only if the sentence
-needs both. If the passages do not say enough, write fewer sentences."""
+else. Every sentence states one thing that a passage says, in at most 30 words. Start from the company and call it by
+its name in every sentence, never "it", "we" or "the company". Do not write about passages or reports. Copy numbers
+exactly as the passage gives them, and never compute new ones. Give the number of the passage that says it as the
+source. Give two only if the sentence needs both. If the passages do not say enough, write fewer sentences."""
 SHOWN = 900  # characters of a passage in the prompt
 
 
@@ -101,12 +101,15 @@ def listed(*names: str, most: int = MOST) -> dict:
 
 
 def claims(part: str, rows: list[dict], shown: list[Passage]) -> list[Claim]:
-    out = []
+    """One claim for each sentence, also if the model put several into one row. Repetitions are dropped."""
+    out: dict[str, Claim] = {}
     for row in rows:
         cited = [shown[n - 1] for n in dict.fromkeys(row.get("sources", [])) if 1 <= n <= len(shown)]
-        extra = {name: row.get(name, "").strip() for name in ("kind", "question")}
-        out.append(Claim(part, " ".join(row["text"].split()), cited, **extra))
-    return out
+        for text in sentences(" ".join(row["text"].split())):
+            out.setdefault(text, Claim(part, text, cited, row.get("kind", "")))
+        if row["text"].strip() and row.get("question"):
+            out[text].question = row["question"].strip()
+    return list(out.values())
 
 
 def main_changes(company: str, before: int, year: int) -> list[changes.Change]:
@@ -182,9 +185,10 @@ GUESS = """These passages come from the risk factors of {company} in its report 
 filed in {year}. Write up to {n} sentences about what changed: risks that are new in {year}, risks that were removed, and
 risks that both reports have but that changed. For each, give the kind."""
 WHOLE = """You write a short brief about a company from its annual reports, and from nothing else. Every sentence
-states one thing that a report says, in at most 30 words, and names the company or "it", never "we". Write about the
-company, not about reports. Copy numbers exactly as the report gives them, and never compute new ones. If the
-reports do not say enough, write fewer sentences."""
+states one thing that a report says, in at most 30 words. Start from the company and call it by its name in every
+sentence, never "it", "we" or "the company". Do not write about reports. Copy numbers exactly as the report gives them,
+and never compute new ones. If the reports do not say enough, write fewer sentences. Put one sentence into each entry
+of a list, and do not repeat one."""
 
 
 def whole_text(company: str) -> str:
@@ -231,9 +235,11 @@ def write_whole(model, company: str) -> list[Claim]:
     return [claim for part in PARTS for claim in claims(part, reply[part], [])]
 
 
-def check(claims: list[Claim], checker: Checker) -> list[Claim]:
-    """Every sentence of a claim needs the support of its sources. A question may not bring in numbers."""
+def check(claims: list[Claim], checker: Checker, company: str = "") -> list[Claim]:
+    """Every sentence needs the support of its sources, and they must be reports of the company of the brief."""
     for claim in claims:
-        reasons = [problem(s, claim.sources, checker) for s in sentences(claim.text)] or ["empty"]
-        claim.problem = next(filter(None, reasons), "")
+        if company and any(p.company != company for p in claim.sources):
+            claim.problem = "the source is about another company"
+        else:
+            claim.problem = problem(claim.text, claim.sources, checker)
     return claims

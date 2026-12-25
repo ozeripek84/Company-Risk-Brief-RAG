@@ -10,7 +10,7 @@ import random
 
 from . import measure
 from .check import MODELS, Checker, Judge, named, unknown_numbers
-from .data import ROOT, companies, sentences, years
+from .data import ROOT, companies, years
 from .search import Encoder, Index, indexed, only
 
 SIZE = 60
@@ -47,16 +47,13 @@ def sources(row: dict) -> list:
 
 
 def run(names: list[str]) -> None:
-    """Scores of the sample: the worst sentence counts, as in a brief."""
+    """Scores of the sample."""
     out = json.loads(SCORES.read_text()) if SCORES.exists() else {}
     rows = [json.loads(line) for line in SAMPLE.read_text(encoding="utf-8").splitlines()]
     out["numbers"] = [float(not unknown_numbers(r["text"], sources(r))) for r in rows]
     for name in names or [*MODELS, "judge"]:
         checker = Judge() if name == "judge" else Checker(name)
-        out[name] = [
-            round(min(checker.score("\n".join(map(named, sources(r))), s) for s in sentences(r["text"])), 4)
-            for r in rows
-        ]
+        out[name] = [round(checker.score("\n".join(map(named, sources(r))), r["text"]), 4) for r in rows]
         print(name, out[name], flush=True)
     SCORES.parent.mkdir(parents=True, exist_ok=True)
     SCORES.write_text(json.dumps(out, indent=1) + "\n")

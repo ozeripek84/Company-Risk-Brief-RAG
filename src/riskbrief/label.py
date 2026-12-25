@@ -77,3 +77,12 @@ def sheet(keys: list[tuple], start: int = 0) -> None:
         for i in near:
             print(f"  CLOSE {others[i].title[:130]}")
         print(f"  DIFFERENCE TO THE FIRST\n    {difference(text(risk), text(others[near[0]]))[:1300]}")
+
+
+def sentence_sheet(rows: list[dict], known: dict[str, data.Passage], near) -> None:
+    """Sentences next to what they cite. Without a citation: next to the passages that `near` finds."""
+    for n, r in enumerate(rows):
+        cited = [known[i] for i in r["sources"]]
+        print(f"\n#{n} [{r['part']}{' ' + r['kind'] if r.get('kind') else ''}] {r['text']}")
+        for p in cited or near(r):
+            print(f"  {'CITED' if cited else 'NEAR'} {p.id} {p.title[:120]} // {p.text}")

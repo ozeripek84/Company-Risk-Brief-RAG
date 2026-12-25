@@ -22,7 +22,8 @@ METHODS = {
     "titles": "Same title or not",
 }
 CONTROLS = {
-    "other company": "Reports of another company",
+    "other company": "Reports of another company, only the text is checked",
+    "other company, guard on": "Reports of another company, as in the program",
     "sources shuffled": "Sources swapped between sentences",
     "number changed": "One number changed",
     "meaning turned": "One word turned into its opposite",

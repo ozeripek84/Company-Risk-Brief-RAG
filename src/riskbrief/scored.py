@@ -35,7 +35,7 @@ def sentences(company: str, checker: Checker, labels: dict) -> tuple[list[dict],
         claims = measure.stored_claims(company, setup)
         started = time.perf_counter()
         if setup != "whole":  # it cites nothing, so nothing can be checked
-            brief.check(claims, checker)
+            brief.check(claims, checker, company)
         seconds += (time.perf_counter() - started) * (setup == "search")
         for i, c in enumerate(claims):
             row = {"company": company, "setup": setup, "row": i, "part": c.part}
@@ -144,7 +144,7 @@ def score() -> None:
         items += points(company, checker, truth, proofs)
         risks += coverage(company, told)
         for kind, claims in controls.sets(company, index).items():
-            brief.check(claims, checker)
+            brief.check(claims, checker, company if kind == "other company, guard on" else "")
             control += [
                 {"company": company, "control": kind, "text": c.text, "problem": c.problem} for c in claims
             ]
@@ -161,7 +161,7 @@ def score() -> None:
             "main changes": risks,
             "spent": spent,
             "check seconds": {k: round(v, 1) for k, v in seconds.items()},
-            "example": page.brief(first, brief.check(measure.stored_claims(first, "search"), checker)),
+            "example": page.brief(first, brief.check(measure.stored_claims(first, "search"), checker, first)),
         },
     )
     cited = [r for r in rows if r["setup"] == "search"]
