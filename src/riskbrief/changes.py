@@ -2,7 +2,8 @@
 
 Every sentence of one year looks for its best counterpart anywhere in the risk section of the other year, by
 the share of words that both have; rare words weigh more, and numbers count as one word. A risk of which most
-words have no counterpart is new. A risk that is not new but has sentences without a counterpart has changed.
+words have no counterpart is new, unless its title has one. A risk that is not new but has sentences without a
+counterpart has changed.
 Risks that disappeared are found by the same rule with the years swapped, so swapping the years swaps "new"
 and "removed" and nothing else.
 """
@@ -87,37 +88,51 @@ def similarity(a: list[frozenset[str]], b: list[frozenset[str]]) -> np.ndarray:
 def compare(old: list[Risk], new: list[Risk]) -> list[Change]:
     sides = [[(s, p, i) for i, risk in enumerate(risks_) for s, p in risk.said] for risks_ in (old, new)]
     alike = similarity(*([words(s) for s, _, _ in side] for side in sides))
-    gone, partner_of_old = lonely(old, sides[0], sides[1], alike)
-    fresh, partner_of_new = lonely(new, sides[1], sides[0], alike.T)
-    out = [Change("removed", old[i], None, [], gone[i]) for i, p in enumerate(partner_of_old) if p is None]
-    out += [Change("new", None, new[i], fresh[i], []) for i, p in enumerate(partner_of_new) if p is None]
+    gone, after = lonely(old, sides[0], sides[1], alike)
+    fresh, before = lonely(new, sides[1], sides[0], alike.T)
+    # A risk that grew or shrank a lot is found from one side only.
+    after, before = completed(after, before), completed(before, after)
+    out = [Change("removed", old[i], None, [], gone[i]) for i, j in enumerate(after) if j is None]
+    out += [Change("new", None, new[j], fresh[j], []) for j, i in enumerate(before) if i is None]
     pairs: dict[tuple[int, int], Change] = {}
-    for i, p in enumerate(partner_of_old):
-        if p is not None and gone[i]:
-            pairs[i, p] = Change("changed", old[i], new[p], [], gone[i])
-    for i, p in enumerate(partner_of_new):
-        if p is not None and fresh[i]:
-            pairs.setdefault((p, i), Change("changed", old[p], new[i], [], [])).added = fresh[i]
+    for i, j in enumerate(after):
+        if j is not None and gone[i]:
+            pairs[i, j] = Change("changed", old[i], new[j], [], gone[i])
+    for j, i in enumerate(before):
+        if i is not None and fresh[j]:
+            pairs.setdefault((i, j), Change("changed", old[i], new[j], [], [])).added = fresh[j]
     return sorted([*out, *pairs.values()], key=lambda c: -c.size)
+
+
+def completed(mine: list[int | None], others: list[int | None]) -> list[int | None]:
+    return [others.index(i) if j is None and i in others else j for i, j in enumerate(mine)]
 
 
 def lonely(
     risks_: list[Risk], mine: list, others: list, alike: np.ndarray
 ) -> tuple[list[Said], list[int | None]]:
     """For every risk: its sentences without a counterpart, and its partner in the other year if any."""
-    best, where = alike.max(1), alike.argmax(1)
+    best, where = alike.max(1, initial=0), alike.argmax(1) if alike.size else []
     alone: list[Said] = [[] for _ in risks_]
     shared = [Counter() for _ in risks_]  # words in common, for each risk of the other year
     total = [0] * len(risks_)
+    named: list[int | None] = [None] * len(risks_)  # the risk with a similar title
+    titles = {n for n, (_, _, i) in enumerate(others) if not n or others[n - 1][2] != i}
     for row, (sentence, passage, i) in enumerate(mine):
         size = len(sentence.split())
+        first = not total[i]
         total[i] += size
         if best[row] >= ALIKE:
-            shared[i][others[where[row]][2]] += size
+            partner = others[where[row]][2]
+            shared[i][partner] += size
+            if first and risks_[i].title and where[row] in titles:
+                named[i] = partner
         elif len(words(sentence) - PHRASES - {"#"}) >= TELLING:
             alone[i].append((sentence, passage))
     partners = [
-        max(sorted(shared[i]), key=shared[i].get) if sum(shared[i].values()) > (1 - NEW) * total[i] else None
+        max(sorted(shared[i]), key=shared[i].get)
+        if sum(shared[i].values()) > (1 - NEW) * total[i]
+        else named[i]
         for i in range(len(risks_))
     ]
     return alone, partners
