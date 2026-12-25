@@ -4,6 +4,11 @@ Labels of a sentence (`evals/labels/sentences.jsonl`), given without seeing what
 cited    the cited passage says it
 report   the cited passage does not say it, or none is cited, but the reports do
 none     the reports do not say it
+question the model wrote a question in place of a sentence; it is not counted
+
+A sentence about a change also makes a claim by the heading it stands under: new, removed or changed. Where
+the reports contradict that heading, `whole` has the label none and `search`, whose label is about the cited
+passage, has `"heading": false`.
 """
 
 import json
@@ -29,7 +34,10 @@ def lines(name: str) -> list[dict]:
 
 
 def sentences(company: str, checker: Checker, labels: dict) -> tuple[list[dict], float]:
-    """The verdict on every sentence of the setups, next to its label, and the seconds of the check."""
+    """The verdict on every sentence of the setups, next to its label, and the seconds of the check.
+
+    `labels`: by company, setup and row the label, and if the heading is right.
+    """
     out, seconds = [], 0.0
     for setup in WRITTEN:
         claims = measure.stored_claims(company, setup)
@@ -39,7 +47,9 @@ def sentences(company: str, checker: Checker, labels: dict) -> tuple[list[dict],
         seconds += (time.perf_counter() - started) * (setup == "search")
         for i, c in enumerate(claims):
             row = {"company": company, "setup": setup, "row": i, "part": c.part}
-            out.append(row | {"label": labels[company, setup, i], "problem": c.problem})
+            label, heading = labels[company, setup, i]
+            if label != "question":
+                out.append(row | {"label": label, "heading": heading, "problem": c.problem})
     return out, seconds
 
 
@@ -132,7 +142,9 @@ def score() -> None:
     save("changes", compared.score())
     save("checkers-chosen", checkers.score())
     checker, encoder = Checker(), Encoder()
-    labels = {(r["company"], r["setup"], r["row"]): r["label"] for r in lines("sentences")}
+    labels = {
+        (r["company"], r["setup"], r["row"]): (r["label"], r.get("heading", True)) for r in lines("sentences")
+    }
     truth = {(r["company"], r["item"]): {k: r[k] for k in ("stated", "evidence")} for r in lines("checklist")}
     told = {(r["company"], r["side"], r["place"]): r["told in"] for r in lines("covered")}
     proofs = {(r["company"], r["item"]): r["proves"] for r in lines("evidence")}

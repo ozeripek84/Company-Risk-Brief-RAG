@@ -1,0 +1,535 @@
+{
+ "company": "U.S. Steel",
+ "model": "qwen3.5:4b",
+ "search": {
+  "spent": {
+   "calls": 4,
+   "read": 5847,
+   "written": 878,
+   "seconds": 155
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "U.S. Steel faces a risk that the President of the United States issued an order prohibiting its Merger.",
+    "sources": [
+     "2025/1A/1",
+     "2025/1A/2"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "U.S. Steel faces a risk that it must pay Purchaser a termination fee of $565 million if the Merger is not consummated.",
+    "sources": [
+     "2024/1A/11",
+     "2024/1A/4"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "U.S. Steel faces a risk that its ability to consider alternative transaction proposals is eliminated by the Merger Agreement.",
+    "sources": [
+     "2025/1A/14",
+     "2024/1A/11"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "U.S. Steel faces a risk that successful commercialization of its strategic investments is subject to changing market conditions and demand.",
+    "sources": [
+     "2025/1A/36",
+     "2024/1A/31"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "U.S. Steel faces a risk that anti-ESG sentiment could result in additional compliance obligations or reputational harm.",
+    "sources": [
+     "2025/1A/85",
+     "2025/1A/28"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "U.S. Steel faces a risk that USTR revised certain Section 301 tariffs on U.S. imports from China in September 2024.",
+    "sources": [
+     "2025/1A/28",
+     "2024/1A/4"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "U.S. Steel faces cyclical demand from its customer industries that may adversely affect its financial position.",
+    "sources": [
+     "2025/1A/24"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Unsuccessful commercialization of new technologies could lead to underperformance and limited market acceptance.",
+    "sources": [
+     "2025/1A/36"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Operational disruptions from extreme weather or unforeseen events could cause idle facility costs or impairment charges.",
+    "sources": [
+     "2025/1A/43",
+     "2025/1A/41"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Insufficient capital resources to fund debt service may force asset sales or delays in strategic investments.",
+    "sources": [
+     "2025/1A/55",
+     "2025/1A/57"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "U.S. Steel reported net sales in 2024 were lower than in the fourth quarter of 2023.",
+    "sources": [
+     "2025/7/113"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Income tax expense for U.S. Steel was $54 million in 2024 compared to $152 million in 2023.",
+    "sources": [
+     "2025/7/105"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "U.S. Steel invested in advanced steel production capabilities supported by the Section 232 action.",
+    "sources": [
+     "2025/1/104"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "U.S. Steel temporarily idled Blast Furnace #3 at USSE until demand improves in early 2025.",
+    "sources": [
+     "2025/7/57"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "U. S. Steel states its estimates are based on assumptions that may differ materially from actual results.",
+    "sources": [
+     "2025/7/9"
+    ],
+    "question": "What specific assumptions did management use to calculate these carrying values?"
+   },
+   {
+    "part": "questions",
+    "text": "U. S. Steel cannot currently estimate the outcome of pending environmental matters due to their unresolved nature.",
+    "sources": [
+     "2025/7/159"
+    ],
+    "question": "How will U. S. Steel quantify future increases in environmental capital and operating expenditures?"
+   },
+   {
+    "part": "questions",
+    "text": "U. S. Steel periodically tests assets for impairment but results depend on uncertain global market conditions.",
+    "sources": [
+     "2025/1A/64"
+    ],
+    "question": "What specific market dynamics could cause a non-cash impairment loss this year?"
+   },
+   {
+    "part": "questions",
+    "text": "U. S. Steel warns that debt defaults could lead to bankruptcy if scheduled payments are missed.",
+    "sources": [
+     "2025/1A/58"
+    ],
+    "question": "Under what exact conditions would lenders declare all outstanding principal and interest due immediately?"
+   }
+  ]
+ },
+ "guess": {
+  "spent": {
+   "calls": 1,
+   "read": 3844,
+   "written": 253,
+   "seconds": 81
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "U.S. Steel now specifies a December 2025 expiration for European Union tariff quotas.",
+    "sources": [
+     "2025/1A/27"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "The 2024 report mentions Ukraine's tariff exemption ending June 1, 2024.",
+    "sources": [
+     "2024/1A/23"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "U.S. Steel now lists Ukraine as a country exempt from tariffs until June 1, 2025.",
+    "sources": [
+     "2025/1A/27"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "The 2025 report explicitly states U.S. Steel has approximately $4.1 billion in long-term debt.",
+    "sources": [
+     "2025/1A/55"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "Both reports warn that cyberattacks could lead to production downtime and data theft.",
+    "sources": [
+     "2024/1A/46",
+     "2025/1A/49"
+    ],
+    "kind": "changed"
+   }
+  ]
+ },
+ "checklist": {
+  "spent": {
+   "calls": 12,
+   "read": 9898,
+   "written": 462,
+   "seconds": 181
+  },
+  "rows": [
+   {
+    "item": "customer",
+    "source": "2025/1/17",
+    "quote": "During 2024, sales to one customer of the Flat-Rolled segment were approximately $2.0 billion which exceeded 10 percent of U. S. Steel's total consolidated net sales."
+   },
+   {
+    "item": "supplier",
+    "source": "2025/1/84",
+    "quote": "All of USSE's iron ore requirements are purchased from outside sources, primarily Ukrainian mining companies."
+   },
+   {
+    "item": "lawsuit",
+    "source": "2025/8/492",
+    "quote": "Asbestos matters - As of December 31, 2024, U. S. Steel was a defendant in approximately 990 active cases involving approximately 2,575 plaintiffs."
+   },
+   {
+    "item": "debt",
+    "source": "2025/8/312",
+    "quote": "2024 2023 | 2037 Senior Notes U. S. Steel 6.650 2037 $ 274 $ 274"
+   },
+   {
+    "item": "covenant",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "concern",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "auditor",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "weakness",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "impairment",
+    "source": "2025/1A/64",
+    "quote": "We have incurred asset impairment charges in recent years, including during the year ended December 31, 2024"
+   },
+   {
+    "item": "breach",
+    "source": "2025/1A/49",
+    "quote": "We have experienced cybersecurity attacks that have resulted in unauthorized persons gaining access to our information technology systems and networks"
+   },
+   {
+    "item": "restructuring",
+    "source": "2025/8/483",
+    "quote": "During 2023, the Company recorded restructuring and other charges of $36 million, which relate primarily to Company-wide headcount reductions."
+   },
+   {
+    "item": "deal",
+    "source": "2025/8/455",
+    "quote": "On December 18, 2023, the Company entered into the Merger Agreement... Merger Sub will merge with and into the Company..."
+   }
+  ]
+ },
+ "whole": {
+  "spent": {
+   "calls": 1,
+   "read": 37075,
+   "written": 1122,
+   "seconds": 1512
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "U.S. Steel's report filed in 2025 states the President of the United States issued an order prohibiting the Merger on January 3, 2025.",
+    "sources": [],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "The 2025 report notes CFIUS granted an extension of the deadline to abandon the Merger Agreement to June 18, 2025.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "U.S. Steel's 2024 risk factors mentioned a potential termination fee of $565 million if the Merger is not completed.",
+    "sources": [],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "The 2025 report specifies a premium of 142% to the Company's unaffected closing stock price of $22.72 on August 11, 2023.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "U.S. Steel's 2025 report lists 69 U.S. AD and CVD or anti-subsidy duty orders compared to 61 in the 2024 report.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "The 2025 report states CO2 emission allowances were 71 euro per metric ton as of December 31, 2024, versus 77 in 2024.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "The President's order prohibiting the Merger on January 3, 2025, requires parties to abandon the agreement within thirty days unless extended to June 18, 2025, which would negatively impact U.S. Steel's business and financial condition if not consummated.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "U.S. Steel faces significant expenses from pending litigation and Merger-related activities that will adversely affect its operating results and divert management attention.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Global economic conditions, including inflation, elevated interest rates, geopolitical conflicts like the war in Ukraine, and unfair trade practices could reduce U.S. Steel's sales, profitability, and cash flows.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "U.S. Steel's reliance on skilled labor, cyclical industry demand, and potential equipment outages or environmental remediation costs creates risks that could disrupt operations and increase costs.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "U.S. Steel's net sales decreased to $15,640 million in 2024 from $18,053 million in 2023 due to lower volumes and prices across all segments.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "The Flat-Rolled segment saw a decrease in shipments of 861 thousand tons and an average realized price of $17 per ton compared to the prior year.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "U.S. Steel completed its second mini mill facility in Osceola, Arkansas, which produced its first coil in October 2024 as part of its Best for All strategy.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Capital expenditures were $2,287 million in 2024, including $1,641 million for the Mini Mill segment and $495 million for Flat-Rolled projects.",
+    "sources": []
+   },
+   {
+    "part": "questions",
+    "text": "U.S. Steel's ability to complete the Merger by the extended deadline of June 18, 2025, remains uncertain due to ongoing legal challenges and regulatory reviews.",
+    "sources": [],
+    "question": "Will U.S. Steel successfully challenge the President's order or obtain necessary approvals before the deadline expires?"
+   },
+   {
+    "part": "questions",
+    "text": "The Company's net earnings decreased to $384 million in 2024 from $895 million in 2023, primarily due to lower sales volumes and prices.",
+    "sources": [],
+    "question": "How will U.S. Steel's profitability improve if the Merger is completed or if market conditions recover?"
+   },
+   {
+    "part": "questions",
+    "text": "U.S. Steel has approximately $4.1 billion of long-term debt and expects capital expenditures to total approximately $1.0 billion in 2025.",
+    "sources": [],
+    "question": "Can U.S. Steel maintain its liquidity position given the high debt levels and upcoming capital spending requirements?"
+   },
+   {
+    "part": "questions",
+    "text": "U.S. Steel's environmental remediation accruals were $108 million as of December 31, 2024, with potential future costs difficult to predict.",
+    "sources": [],
+    "question": "What is the likely impact of unresolved environmental liabilities on U.S. Steel's future cash flows and results of operations?"
+   }
+  ]
+ },
+ "other": {
+  "spent": {
+   "calls": 4,
+   "read": 5864,
+   "written": 806,
+   "seconds": 148
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "U.S. Steel's 2025 report states its shareholder rights plan includes terms that could discourage favorable takeovers.",
+    "sources": [
+     "2025/1A/39"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "The 2025 report notes Rights become exercisable only if a person acquires 20% or more of outstanding shares.",
+    "sources": [
+     "2025/1A/40"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "U.S. Steel's 2025 report mentions adverse economic conditions in the U.S. or other countries could negatively affect its business.",
+    "sources": [
+     "2025/1A/43"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "The 2025 report adds that continued inflationary pressures may materially impact U.S. Steel and its consumers.",
+    "sources": [
+     "2025/1A/44"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "U.S. Steel's 2024 report states general economic or geopolitical conditions could disrupt its business and supply chain.",
+    "sources": [
+     "2024/1A/47"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "The 2024 report notes disease outbreaks like COVID-19 could materially and adversely affect U.S. Steel's operations.",
+    "sources": [
+     "2024/1A/48"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "risks",
+    "text": "U.S. Steel faces customer consolidation that increases negotiating power and reduces sales.",
+    "sources": [
+     "2025/1A/47"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "U.S. Steel competes with lower-cost producers, risking lower prices or lost market share.",
+    "sources": [
+     "2025/1A/4"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "U.S. Steel risks supply chain disruptions from single-source suppliers or external events.",
+    "sources": [
+     "2025/1A/11"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "U.S. Steel faces cybersecurity and manufacturing disruption threats that could impair operations.",
+    "sources": [
+     "2025/1A/12"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Lifeway reported net sales of $186,820 for the year ended December 31, 2024.",
+    "sources": [
+     "2025/7/15"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Selling expenses increased to $14,743 during the year ended December 31, 2024.",
+    "sources": [
+     "2025/7/17"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Net cash used in investing activities was $6,682 in 2024 compared to $4,410 in 2023.",
+    "sources": [
+     "2025/7/32"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Lifeway is committed to maintaining its positions as the leading producer of kefir.",
+    "sources": [
+     "2025/1/6"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "U.S. Steel states litigation results cannot be predicted with certainty.",
+    "sources": [
+     "2025/3/1"
+    ],
+    "question": "What specific litigation outcomes are uncertain?"
+   },
+   {
+    "part": "questions",
+    "text": "U.S. Steel warns actual results may differ from forward-looking statements.",
+    "sources": [
+     "2025/7/2"
+    ],
+    "question": "How might actual results differ from discussed expectations?"
+   },
+   {
+    "part": "questions",
+    "text": "U.S. Steel admits judgment is required for certain accounting estimates.",
+    "sources": [
+     "2025/7/39"
+    ],
+    "question": "Which specific accounting estimates require management judgment?"
+   },
+   {
+    "part": "questions",
+    "text": "U.S. Steel notes loan covenants could harm business strategy execution.",
+    "sources": [
+     "2025/1A/23"
+    ],
+    "question": "How do loan agreement restrictions impact business strategy?"
+   }
+  ]
+ }
+}

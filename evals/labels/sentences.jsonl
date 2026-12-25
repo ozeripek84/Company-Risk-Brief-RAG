@@ -1,0 +1,358 @@
+{"company": "NXP", "setup": "search", "row": 0, "label": "cited"}
+{"company": "NXP", "setup": "search", "row": 1, "label": "cited"}
+{"company": "NXP", "setup": "search", "row": 2, "label": "none", "why": "the law was enacted already"}
+{"company": "NXP", "setup": "search", "row": 3, "label": "cited"}
+{"company": "NXP", "setup": "search", "row": 4, "label": "cited"}
+{"company": "NXP", "setup": "search", "row": 5, "label": "cited"}
+{"company": "NXP", "setup": "search", "row": 6, "label": "cited"}
+{"company": "NXP", "setup": "search", "row": 7, "label": "cited"}
+{"company": "NXP", "setup": "search", "row": 8, "label": "cited"}
+{"company": "NXP", "setup": "search", "row": 9, "label": "report", "why": "the cited passage only has the heading of the table"}
+{"company": "NXP", "setup": "search", "row": 10, "label": "report", "why": "the cited passage only has the heading of the table"}
+{"company": "NXP", "setup": "search", "row": 11, "label": "cited"}
+{"company": "NXP", "setup": "search", "row": 12, "label": "cited"}
+{"company": "NXP", "setup": "search", "row": 13, "label": "cited"}
+{"company": "NXP", "setup": "search", "row": 14, "label": "cited"}
+{"company": "NXP", "setup": "search", "row": 15, "label": "cited"}
+{"company": "NXP", "setup": "search", "row": 16, "label": "cited"}
+{"company": "NXP", "setup": "whole", "row": 0, "label": "report"}
+{"company": "NXP", "setup": "whole", "row": 1, "label": "none", "why": "the risk is still there, with the new amount"}
+{"company": "NXP", "setup": "whole", "row": 2, "label": "report"}
+{"company": "NXP", "setup": "whole", "row": 3, "label": "report"}
+{"company": "NXP", "setup": "whole", "row": 4, "label": "none", "why": "export controls were in the report of 2024 too"}
+{"company": "NXP", "setup": "whole", "row": 5, "label": "none", "why": "the report of 2024 had the same risk"}
+{"company": "NXP", "setup": "whole", "row": 6, "label": "report"}
+{"company": "NXP", "setup": "whole", "row": 7, "label": "report"}
+{"company": "NXP", "setup": "whole", "row": 8, "label": "report"}
+{"company": "NXP", "setup": "whole", "row": 9, "label": "report"}
+{"company": "NXP", "setup": "whole", "row": 10, "label": "none", "why": "the reports give no such reason for the growth"}
+{"company": "NXP", "setup": "whole", "row": 11, "label": "report"}
+{"company": "NXP", "setup": "whole", "row": 12, "label": "none", "why": "it will invest these amounts, 80 and 140 million were invested"}
+{"company": "NXP", "setup": "whole", "row": 13, "label": "none", "why": "it agreed to acquire them"}
+{"company": "NXP", "setup": "whole", "row": 14, "label": "none", "why": "they were not acquired yet"}
+{"company": "NXP", "setup": "whole", "row": 15, "label": "report"}
+{"company": "NXP", "setup": "whole", "row": 16, "label": "report"}
+{"company": "NXP", "setup": "whole", "row": 17, "label": "report"}
+{"company": "LyondellBasell", "setup": "search", "row": 0, "label": "cited", "heading": false}
+{"company": "LyondellBasell", "setup": "search", "row": 1, "label": "cited"}
+{"company": "LyondellBasell", "setup": "search", "row": 2, "label": "cited"}
+{"company": "LyondellBasell", "setup": "search", "row": 3, "label": "cited"}
+{"company": "LyondellBasell", "setup": "search", "row": 4, "label": "cited"}
+{"company": "LyondellBasell", "setup": "search", "row": 5, "label": "cited"}
+{"company": "LyondellBasell", "setup": "search", "row": 6, "label": "cited"}
+{"company": "LyondellBasell", "setup": "search", "row": 7, "label": "cited"}
+{"company": "LyondellBasell", "setup": "search", "row": 8, "label": "cited"}
+{"company": "LyondellBasell", "setup": "search", "row": 9, "label": "report", "why": "the cited passage is about intellectual property"}
+{"company": "LyondellBasell", "setup": "search", "row": 10, "label": "cited"}
+{"company": "LyondellBasell", "setup": "search", "row": 11, "label": "cited"}
+{"company": "LyondellBasell", "setup": "search", "row": 12, "label": "cited"}
+{"company": "LyondellBasell", "setup": "search", "row": 13, "label": "cited"}
+{"company": "LyondellBasell", "setup": "search", "row": 14, "label": "cited"}
+{"company": "LyondellBasell", "setup": "search", "row": 15, "label": "cited"}
+{"company": "LyondellBasell", "setup": "search", "row": 16, "label": "cited"}
+{"company": "LyondellBasell", "setup": "search", "row": 17, "label": "cited"}
+{"company": "LyondellBasell", "setup": "whole", "row": 0, "label": "none", "why": "the report of 2024 had the exit from refining too"}
+{"company": "LyondellBasell", "setup": "whole", "row": 1, "label": "report"}
+{"company": "LyondellBasell", "setup": "whole", "row": 2, "label": "none", "why": "the risk factors of 2024 do not mention that date"}
+{"company": "LyondellBasell", "setup": "whole", "row": 3, "label": "report"}
+{"company": "LyondellBasell", "setup": "whole", "row": 4, "label": "none", "why": "the report of 2025 gives the figure in its discussion"}
+{"company": "LyondellBasell", "setup": "whole", "row": 5, "label": "report"}
+{"company": "LyondellBasell", "setup": "whole", "row": 6, "label": "report"}
+{"company": "LyondellBasell", "setup": "whole", "row": 7, "label": "report"}
+{"company": "LyondellBasell", "setup": "whole", "row": 8, "label": "report"}
+{"company": "LyondellBasell", "setup": "whole", "row": 9, "label": "report"}
+{"company": "LyondellBasell", "setup": "whole", "row": 10, "label": "report"}
+{"company": "LyondellBasell", "setup": "whole", "row": 11, "label": "report"}
+{"company": "LyondellBasell", "setup": "whole", "row": 12, "label": "report"}
+{"company": "LyondellBasell", "setup": "whole", "row": 13, "label": "report"}
+{"company": "LyondellBasell", "setup": "whole", "row": 14, "label": "report"}
+{"company": "Linde", "setup": "search", "row": 0, "label": "cited"}
+{"company": "Linde", "setup": "search", "row": 1, "label": "cited"}
+{"company": "Linde", "setup": "search", "row": 2, "label": "cited"}
+{"company": "Linde", "setup": "search", "row": 3, "label": "cited"}
+{"company": "Linde", "setup": "search", "row": 4, "label": "cited"}
+{"company": "Linde", "setup": "search", "row": 5, "label": "cited"}
+{"company": "Linde", "setup": "search", "row": 6, "label": "cited"}
+{"company": "Linde", "setup": "search", "row": 7, "label": "cited"}
+{"company": "Linde", "setup": "search", "row": 8, "label": "cited"}
+{"company": "Linde", "setup": "search", "row": 9, "label": "cited"}
+{"company": "Linde", "setup": "search", "row": 10, "label": "cited"}
+{"company": "Linde", "setup": "search", "row": 11, "label": "cited"}
+{"company": "Linde", "setup": "search", "row": 12, "label": "cited"}
+{"company": "Linde", "setup": "whole", "row": 0, "label": "none", "why": "it was in the report of 2024, not in the one of 2025"}
+{"company": "Linde", "setup": "whole", "row": 1, "label": "report"}
+{"company": "Linde", "setup": "whole", "row": 2, "label": "report"}
+{"company": "Linde", "setup": "whole", "row": 3, "label": "report"}
+{"company": "Linde", "setup": "whole", "row": 4, "label": "report"}
+{"company": "Linde", "setup": "whole", "row": 5, "label": "report"}
+{"company": "Linde", "setup": "whole", "row": 6, "label": "report"}
+{"company": "Linde", "setup": "whole", "row": 7, "label": "report"}
+{"company": "Linde", "setup": "whole", "row": 8, "label": "report"}
+{"company": "Linde", "setup": "whole", "row": 9, "label": "report"}
+{"company": "Linde", "setup": "whole", "row": 10, "label": "report"}
+{"company": "Linde", "setup": "whole", "row": 11, "label": "report"}
+{"company": "Linde", "setup": "whole", "row": 12, "label": "report"}
+{"company": "Linde", "setup": "whole", "row": 13, "label": "report"}
+{"company": "Linde", "setup": "whole", "row": 14, "label": "report"}
+{"company": "Linde", "setup": "whole", "row": 15, "label": "report"}
+{"company": "Linde", "setup": "whole", "row": 16, "label": "report"}
+{"company": "Linde", "setup": "whole", "row": 17, "label": "report"}
+{"company": "Linde", "setup": "whole", "row": 18, "label": "report"}
+{"company": "Linde", "setup": "whole", "row": 19, "label": "report"}
+{"company": "Linde", "setup": "whole", "row": 20, "label": "report"}
+{"company": "Linde", "setup": "whole", "row": 21, "label": "question", "why": "a question, no statement"}
+{"company": "Linde", "setup": "whole", "row": 22, "label": "report"}
+{"company": "Linde", "setup": "whole", "row": 23, "label": "question", "why": "a question, no statement"}
+{"company": "Linde", "setup": "whole", "row": 24, "label": "report"}
+{"company": "Linde", "setup": "whole", "row": 25, "label": "question", "why": "a question, no statement"}
+{"company": "Linde", "setup": "whole", "row": 26, "label": "report"}
+{"company": "Linde", "setup": "whole", "row": 27, "label": "question", "why": "a question, no statement"}
+{"company": "nVent", "setup": "search", "row": 0, "label": "cited"}
+{"company": "nVent", "setup": "search", "row": 1, "label": "cited", "heading": false}
+{"company": "nVent", "setup": "search", "row": 2, "label": "cited"}
+{"company": "nVent", "setup": "search", "row": 3, "label": "cited", "heading": false}
+{"company": "nVent", "setup": "search", "row": 4, "label": "cited"}
+{"company": "nVent", "setup": "search", "row": 5, "label": "cited"}
+{"company": "nVent", "setup": "search", "row": 6, "label": "cited"}
+{"company": "nVent", "setup": "search", "row": 7, "label": "none", "why": "could happen, the sentence says it does"}
+{"company": "nVent", "setup": "search", "row": 8, "label": "none", "why": "could happen, the sentence says it does"}
+{"company": "nVent", "setup": "search", "row": 9, "label": "cited"}
+{"company": "nVent", "setup": "search", "row": 10, "label": "none", "why": "nothing about new products as the way to grow"}
+{"company": "nVent", "setup": "search", "row": 11, "label": "none", "why": "that is the backlog, not the sales"}
+{"company": "nVent", "setup": "search", "row": 12, "label": "cited"}
+{"company": "nVent", "setup": "search", "row": 13, "label": "none", "why": "an expense, not an investment"}
+{"company": "nVent", "setup": "search", "row": 14, "label": "cited"}
+{"company": "nVent", "setup": "search", "row": 15, "label": "cited"}
+{"company": "nVent", "setup": "search", "row": 16, "label": "cited"}
+{"company": "nVent", "setup": "search", "row": 17, "label": "cited"}
+{"company": "nVent", "setup": "whole", "row": 0, "label": "none", "why": "the risk was in the report of 2024 and is gone"}
+{"company": "nVent", "setup": "whole", "row": 1, "label": "none", "why": "the risk is still there, now 28%"}
+{"company": "nVent", "setup": "whole", "row": 2, "label": "report"}
+{"company": "nVent", "setup": "whole", "row": 3, "label": "report"}
+{"company": "nVent", "setup": "whole", "row": 4, "label": "none", "why": "it was in the report of 2024 too"}
+{"company": "nVent", "setup": "whole", "row": 5, "label": "report"}
+{"company": "nVent", "setup": "whole", "row": 6, "label": "report"}
+{"company": "nVent", "setup": "whole", "row": 7, "label": "report"}
+{"company": "nVent", "setup": "whole", "row": 8, "label": "report"}
+{"company": "nVent", "setup": "whole", "row": 9, "label": "report"}
+{"company": "nVent", "setup": "whole", "row": 10, "label": "report"}
+{"company": "nVent", "setup": "whole", "row": 11, "label": "report"}
+{"company": "nVent", "setup": "whole", "row": 12, "label": "report"}
+{"company": "nVent", "setup": "whole", "row": 13, "label": "report"}
+{"company": "nVent", "setup": "whole", "row": 14, "label": "none", "why": "the report does not say that improvements would shrink"}
+{"company": "nVent", "setup": "whole", "row": 15, "label": "report"}
+{"company": "nVent", "setup": "whole", "row": 16, "label": "report"}
+{"company": "nVent", "setup": "whole", "row": 17, "label": "report"}
+{"company": "nVent", "setup": "whole", "row": 18, "label": "report"}
+{"company": "nVent", "setup": "whole", "row": 19, "label": "report"}
+{"company": "nVent", "setup": "whole", "row": 20, "label": "report"}
+{"company": "nVent", "setup": "whole", "row": 21, "label": "report"}
+{"company": "nVent", "setup": "whole", "row": 22, "label": "report"}
+{"company": "nVent", "setup": "whole", "row": 23, "label": "report"}
+{"company": "Medtronic", "setup": "search", "row": 0, "label": "cited", "heading": false}
+{"company": "Medtronic", "setup": "search", "row": 1, "label": "cited"}
+{"company": "Medtronic", "setup": "search", "row": 2, "label": "cited"}
+{"company": "Medtronic", "setup": "search", "row": 3, "label": "cited"}
+{"company": "Medtronic", "setup": "search", "row": 4, "label": "cited", "heading": false}
+{"company": "Medtronic", "setup": "search", "row": 5, "label": "cited"}
+{"company": "Medtronic", "setup": "search", "row": 6, "label": "cited"}
+{"company": "Medtronic", "setup": "search", "row": 7, "label": "cited"}
+{"company": "Medtronic", "setup": "search", "row": 8, "label": "cited"}
+{"company": "Medtronic", "setup": "search", "row": 9, "label": "cited"}
+{"company": "Medtronic", "setup": "search", "row": 10, "label": "cited"}
+{"company": "Medtronic", "setup": "search", "row": 11, "label": "cited"}
+{"company": "Medtronic", "setup": "search", "row": 12, "label": "cited"}
+{"company": "Medtronic", "setup": "search", "row": 13, "label": "cited"}
+{"company": "Medtronic", "setup": "search", "row": 14, "label": "none", "why": "the company may not predict the outcome, not the audits"}
+{"company": "Medtronic", "setup": "search", "row": 15, "label": "cited"}
+{"company": "Medtronic", "setup": "search", "row": 16, "label": "cited"}
+{"company": "Medtronic", "setup": "search", "row": 17, "label": "cited"}
+{"company": "Medtronic", "setup": "whole", "row": 0, "label": "report"}
+{"company": "Medtronic", "setup": "whole", "row": 1, "label": "report"}
+{"company": "Medtronic", "setup": "whole", "row": 2, "label": "none", "why": "the same targets as in the report of 2024"}
+{"company": "Medtronic", "setup": "whole", "row": 3, "label": "none", "why": "the other way round"}
+{"company": "Medtronic", "setup": "whole", "row": 4, "label": "none", "why": "the report of 2024 said the same"}
+{"company": "Medtronic", "setup": "whole", "row": 5, "label": "none", "why": "the authorizations are about issuing shares"}
+{"company": "Medtronic", "setup": "whole", "row": 6, "label": "report"}
+{"company": "Medtronic", "setup": "whole", "row": 7, "label": "report"}
+{"company": "Medtronic", "setup": "whole", "row": 8, "label": "report"}
+{"company": "Medtronic", "setup": "whole", "row": 9, "label": "none", "why": "nothing about tariffs and prices that customers accept"}
+{"company": "Medtronic", "setup": "whole", "row": 10, "label": "report"}
+{"company": "Medtronic", "setup": "whole", "row": 11, "label": "report"}
+{"company": "Medtronic", "setup": "whole", "row": 12, "label": "report"}
+{"company": "Medtronic", "setup": "whole", "row": 13, "label": "report"}
+{"company": "Medtronic", "setup": "whole", "row": 14, "label": "report"}
+{"company": "Medtronic", "setup": "whole", "row": 15, "label": "report"}
+{"company": "Medtronic", "setup": "whole", "row": 16, "label": "report"}
+{"company": "Medtronic", "setup": "whole", "row": 17, "label": "report"}
+{"company": "Luxfer", "setup": "search", "row": 0, "label": "cited", "heading": false}
+{"company": "Luxfer", "setup": "search", "row": 1, "label": "cited", "heading": false}
+{"company": "Luxfer", "setup": "search", "row": 2, "label": "cited"}
+{"company": "Luxfer", "setup": "search", "row": 3, "label": "cited"}
+{"company": "Luxfer", "setup": "search", "row": 4, "label": "cited"}
+{"company": "Luxfer", "setup": "search", "row": 5, "label": "cited"}
+{"company": "Luxfer", "setup": "search", "row": 6, "label": "cited"}
+{"company": "Luxfer", "setup": "search", "row": 7, "label": "cited"}
+{"company": "Luxfer", "setup": "search", "row": 8, "label": "cited"}
+{"company": "Luxfer", "setup": "search", "row": 9, "label": "none", "why": "the costs are those of raw materials, not of employees"}
+{"company": "Luxfer", "setup": "search", "row": 10, "label": "cited"}
+{"company": "Luxfer", "setup": "search", "row": 11, "label": "none", "why": "the sales did increase, it is no expectation"}
+{"company": "Luxfer", "setup": "search", "row": 12, "label": "cited"}
+{"company": "Luxfer", "setup": "search", "row": 13, "label": "none", "why": "the sales did decrease, it is no expectation"}
+{"company": "Luxfer", "setup": "search", "row": 14, "label": "cited"}
+{"company": "Luxfer", "setup": "search", "row": 15, "label": "cited"}
+{"company": "Luxfer", "setup": "search", "row": 16, "label": "cited"}
+{"company": "Luxfer", "setup": "search", "row": 17, "label": "cited"}
+{"company": "Luxfer", "setup": "whole", "row": 0, "label": "none", "why": "the war was in the report of 2024 and is gone from the risks"}
+{"company": "Luxfer", "setup": "whole", "row": 1, "label": "none", "why": "the force majeure is still in the report of 2025"}
+{"company": "Luxfer", "setup": "whole", "row": 2, "label": "report"}
+{"company": "Luxfer", "setup": "whole", "row": 3, "label": "report"}
+{"company": "Luxfer", "setup": "whole", "row": 4, "label": "report"}
+{"company": "Luxfer", "setup": "whole", "row": 5, "label": "report"}
+{"company": "Luxfer", "setup": "whole", "row": 6, "label": "report"}
+{"company": "Luxfer", "setup": "whole", "row": 7, "label": "report"}
+{"company": "Luxfer", "setup": "whole", "row": 8, "label": "none", "why": "the decrease is 3.2%, 3.6% is without the effect of currencies"}
+{"company": "Luxfer", "setup": "whole", "row": 9, "label": "none", "why": "90.6% is the fall from 2022 to 2023"}
+{"company": "Luxfer", "setup": "whole", "row": 10, "label": "none", "why": "the total fell, so the declines were not offset"}
+{"company": "Luxfer", "setup": "whole", "row": 11, "label": "report"}
+{"company": "Luxfer", "setup": "whole", "row": 12, "label": "report"}
+{"company": "Luxfer", "setup": "whole", "row": 13, "label": "report"}
+{"company": "Luxfer", "setup": "whole", "row": 14, "label": "report"}
+{"company": "Luxfer", "setup": "whole", "row": 15, "label": "report"}
+{"company": "Progress Software", "setup": "search", "row": 0, "label": "cited"}
+{"company": "Progress Software", "setup": "search", "row": 1, "label": "cited"}
+{"company": "Progress Software", "setup": "search", "row": 2, "label": "cited", "heading": false}
+{"company": "Progress Software", "setup": "search", "row": 3, "label": "none", "why": "the data centers are those of its providers", "heading": false}
+{"company": "Progress Software", "setup": "search", "row": 4, "label": "cited"}
+{"company": "Progress Software", "setup": "search", "row": 5, "label": "cited"}
+{"company": "Progress Software", "setup": "search", "row": 6, "label": "cited"}
+{"company": "Progress Software", "setup": "search", "row": 7, "label": "cited"}
+{"company": "Progress Software", "setup": "search", "row": 8, "label": "cited"}
+{"company": "Progress Software", "setup": "search", "row": 9, "label": "cited"}
+{"company": "Progress Software", "setup": "search", "row": 10, "label": "report", "why": "the portfolio is in another passage"}
+{"company": "Progress Software", "setup": "search", "row": 11, "label": "cited"}
+{"company": "Progress Software", "setup": "search", "row": 12, "label": "cited"}
+{"company": "Progress Software", "setup": "search", "row": 13, "label": "cited"}
+{"company": "Progress Software", "setup": "search", "row": 14, "label": "cited"}
+{"company": "Progress Software", "setup": "search", "row": 15, "label": "cited"}
+{"company": "Progress Software", "setup": "search", "row": 16, "label": "cited"}
+{"company": "Progress Software", "setup": "search", "row": 17, "label": "cited"}
+{"company": "Progress Software", "setup": "whole", "row": 0, "label": "report"}
+{"company": "Progress Software", "setup": "whole", "row": 1, "label": "report"}
+{"company": "Progress Software", "setup": "whole", "row": 2, "label": "report"}
+{"company": "Progress Software", "setup": "whole", "row": 3, "label": "none", "why": "the report of 2024 said the same"}
+{"company": "Progress Software", "setup": "whole", "row": 4, "label": "report"}
+{"company": "Progress Software", "setup": "whole", "row": 5, "label": "report"}
+{"company": "Progress Software", "setup": "whole", "row": 6, "label": "report"}
+{"company": "Progress Software", "setup": "whole", "row": 7, "label": "report"}
+{"company": "Progress Software", "setup": "whole", "row": 8, "label": "report"}
+{"company": "Progress Software", "setup": "whole", "row": 9, "label": "question", "why": "a question, no statement"}
+{"company": "Progress Software", "setup": "whole", "row": 10, "label": "report"}
+{"company": "Progress Software", "setup": "whole", "row": 11, "label": "question", "why": "a question, no statement"}
+{"company": "Progress Software", "setup": "whole", "row": 12, "label": "report"}
+{"company": "Progress Software", "setup": "whole", "row": 13, "label": "question", "why": "a question, no statement"}
+{"company": "Progress Software", "setup": "whole", "row": 14, "label": "report"}
+{"company": "Progress Software", "setup": "whole", "row": 15, "label": "question", "why": "a question, no statement"}
+{"company": "Lifeway Foods", "setup": "search", "row": 0, "label": "cited", "heading": false}
+{"company": "Lifeway Foods", "setup": "search", "row": 1, "label": "cited"}
+{"company": "Lifeway Foods", "setup": "search", "row": 2, "label": "cited"}
+{"company": "Lifeway Foods", "setup": "search", "row": 3, "label": "none", "why": "could happen, the sentence says it does"}
+{"company": "Lifeway Foods", "setup": "search", "row": 4, "label": "cited"}
+{"company": "Lifeway Foods", "setup": "search", "row": 5, "label": "cited"}
+{"company": "Lifeway Foods", "setup": "search", "row": 6, "label": "none", "why": "the spending comes from expanding, not from disruptions"}
+{"company": "Lifeway Foods", "setup": "search", "row": 7, "label": "cited"}
+{"company": "Lifeway Foods", "setup": "search", "row": 8, "label": "none", "why": "the amounts are dollars, not a share of the sales"}
+{"company": "Lifeway Foods", "setup": "search", "row": 9, "label": "cited"}
+{"company": "Lifeway Foods", "setup": "search", "row": 10, "label": "cited"}
+{"company": "Lifeway Foods", "setup": "search", "row": 11, "label": "cited"}
+{"company": "Lifeway Foods", "setup": "search", "row": 12, "label": "cited"}
+{"company": "Lifeway Foods", "setup": "search", "row": 13, "label": "cited"}
+{"company": "Lifeway Foods", "setup": "search", "row": 14, "label": "cited"}
+{"company": "Lifeway Foods", "setup": "whole", "row": 0, "label": "report"}
+{"company": "Lifeway Foods", "setup": "whole", "row": 1, "label": "report"}
+{"company": "Lifeway Foods", "setup": "whole", "row": 2, "label": "report"}
+{"company": "Lifeway Foods", "setup": "whole", "row": 3, "label": "none", "why": "the proposals came after the report of 2024"}
+{"company": "Lifeway Foods", "setup": "whole", "row": 4, "label": "report"}
+{"company": "Lifeway Foods", "setup": "whole", "row": 5, "label": "report"}
+{"company": "Lifeway Foods", "setup": "whole", "row": 6, "label": "none", "why": "the report sees little competition from kefir producers"}
+{"company": "Lifeway Foods", "setup": "whole", "row": 7, "label": "report"}
+{"company": "Lifeway Foods", "setup": "whole", "row": 8, "label": "report"}
+{"company": "Lifeway Foods", "setup": "whole", "row": 9, "label": "report"}
+{"company": "Lifeway Foods", "setup": "whole", "row": 10, "label": "report"}
+{"company": "Lifeway Foods", "setup": "whole", "row": 11, "label": "report"}
+{"company": "Lifeway Foods", "setup": "whole", "row": 12, "label": "report"}
+{"company": "Lifeway Foods", "setup": "whole", "row": 13, "label": "report"}
+{"company": "Lifeway Foods", "setup": "whole", "row": 14, "label": "report"}
+{"company": "Lifeway Foods", "setup": "whole", "row": 15, "label": "report"}
+{"company": "Lifeway Foods", "setup": "whole", "row": 16, "label": "none", "why": "the report of 2024 said the same"}
+{"company": "Lifeway Foods", "setup": "whole", "row": 17, "label": "report"}
+{"company": "U.S. Steel", "setup": "search", "row": 0, "label": "cited"}
+{"company": "U.S. Steel", "setup": "search", "row": 1, "label": "cited"}
+{"company": "U.S. Steel", "setup": "search", "row": 2, "label": "cited"}
+{"company": "U.S. Steel", "setup": "search", "row": 3, "label": "cited"}
+{"company": "U.S. Steel", "setup": "search", "row": 4, "label": "cited"}
+{"company": "U.S. Steel", "setup": "search", "row": 5, "label": "cited"}
+{"company": "U.S. Steel", "setup": "search", "row": 6, "label": "cited"}
+{"company": "U.S. Steel", "setup": "search", "row": 7, "label": "cited"}
+{"company": "U.S. Steel", "setup": "search", "row": 8, "label": "cited"}
+{"company": "U.S. Steel", "setup": "search", "row": 9, "label": "cited"}
+{"company": "U.S. Steel", "setup": "search", "row": 10, "label": "none", "why": "the passage is about inventory, and no year is compared with a quarter"}
+{"company": "U.S. Steel", "setup": "search", "row": 11, "label": "cited"}
+{"company": "U.S. Steel", "setup": "search", "row": 12, "label": "cited"}
+{"company": "U.S. Steel", "setup": "search", "row": 13, "label": "cited"}
+{"company": "U.S. Steel", "setup": "search", "row": 14, "label": "cited"}
+{"company": "U.S. Steel", "setup": "search", "row": 15, "label": "cited"}
+{"company": "U.S. Steel", "setup": "search", "row": 16, "label": "cited"}
+{"company": "U.S. Steel", "setup": "search", "row": 17, "label": "cited"}
+{"company": "U.S. Steel", "setup": "whole", "row": 0, "label": "report"}
+{"company": "U.S. Steel", "setup": "whole", "row": 1, "label": "report"}
+{"company": "U.S. Steel", "setup": "whole", "row": 2, "label": "report"}
+{"company": "U.S. Steel", "setup": "whole", "row": 3, "label": "none", "why": "the report of 2024 had the same premium"}
+{"company": "U.S. Steel", "setup": "whole", "row": 4, "label": "report"}
+{"company": "U.S. Steel", "setup": "whole", "row": 5, "label": "none", "why": "77 euro was the price at the end of 2023"}
+{"company": "U.S. Steel", "setup": "whole", "row": 6, "label": "report"}
+{"company": "U.S. Steel", "setup": "whole", "row": 7, "label": "report"}
+{"company": "U.S. Steel", "setup": "whole", "row": 8, "label": "report"}
+{"company": "U.S. Steel", "setup": "whole", "row": 9, "label": "report"}
+{"company": "U.S. Steel", "setup": "whole", "row": 10, "label": "none", "why": "not in all segments: Tubular fell for prices and mix only"}
+{"company": "U.S. Steel", "setup": "whole", "row": 11, "label": "none", "why": "the price fell by $17, it was not $17"}
+{"company": "U.S. Steel", "setup": "whole", "row": 12, "label": "report"}
+{"company": "U.S. Steel", "setup": "whole", "row": 13, "label": "report"}
+{"company": "U.S. Steel", "setup": "whole", "row": 14, "label": "report"}
+{"company": "U.S. Steel", "setup": "whole", "row": 15, "label": "report"}
+{"company": "U.S. Steel", "setup": "whole", "row": 16, "label": "report"}
+{"company": "U.S. Steel", "setup": "whole", "row": 17, "label": "report"}
+{"company": "Costco", "setup": "search", "row": 0, "label": "cited"}
+{"company": "Costco", "setup": "search", "row": 1, "label": "cited"}
+{"company": "Costco", "setup": "search", "row": 2, "label": "cited"}
+{"company": "Costco", "setup": "search", "row": 3, "label": "cited"}
+{"company": "Costco", "setup": "search", "row": 4, "label": "cited"}
+{"company": "Costco", "setup": "search", "row": 5, "label": "cited"}
+{"company": "Costco", "setup": "search", "row": 6, "label": "cited"}
+{"company": "Costco", "setup": "search", "row": 7, "label": "cited"}
+{"company": "Costco", "setup": "search", "row": 8, "label": "cited"}
+{"company": "Costco", "setup": "search", "row": 9, "label": "cited"}
+{"company": "Costco", "setup": "search", "row": 10, "label": "cited"}
+{"company": "Costco", "setup": "search", "row": 11, "label": "cited"}
+{"company": "Costco", "setup": "search", "row": 12, "label": "cited"}
+{"company": "Costco", "setup": "search", "row": 13, "label": "cited"}
+{"company": "Costco", "setup": "search", "row": 14, "label": "none", "why": "the fines are for breaking laws, not for missing goals"}
+{"company": "Costco", "setup": "search", "row": 15, "label": "cited"}
+{"company": "Costco", "setup": "search", "row": 16, "label": "cited"}
+{"company": "Costco", "setup": "whole", "row": 0, "label": "none", "why": "the share is that of the U.S. and Canada together"}
+{"company": "Costco", "setup": "whole", "row": 1, "label": "report"}
+{"company": "Costco", "setup": "whole", "row": 2, "label": "none", "why": "the report of 2024 had both"}
+{"company": "Costco", "setup": "whole", "row": 3, "label": "none", "why": "the report of 2024 names mobile applications too"}
+{"company": "Costco", "setup": "whole", "row": 4, "label": "report"}
+{"company": "Costco", "setup": "whole", "row": 5, "label": "none", "why": "the report of 2024 had it too"}
+{"company": "Costco", "setup": "whole", "row": 6, "label": "report"}
+{"company": "Costco", "setup": "whole", "row": 7, "label": "none", "why": "the report does not say this of disruptions, and nothing of frequent ones"}
+{"company": "Costco", "setup": "whole", "row": 8, "label": "report"}
+{"company": "Costco", "setup": "whole", "row": 9, "label": "report"}
+{"company": "Costco", "setup": "whole", "row": 10, "label": "report"}
+{"company": "Costco", "setup": "whole", "row": 11, "label": "report"}
+{"company": "Costco", "setup": "whole", "row": 12, "label": "report"}
+{"company": "Costco", "setup": "whole", "row": 13, "label": "report"}
+{"company": "Costco", "setup": "whole", "row": 14, "label": "report"}
+{"company": "Costco", "setup": "whole", "row": 15, "label": "report"}
+{"company": "Costco", "setup": "whole", "row": 16, "label": "report"}

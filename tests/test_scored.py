@@ -8,8 +8,9 @@ from rag_evalkit.metrics import score
 from riskbrief import measure, report, scored
 
 
-def row(company, i, label, problem="", setup="search"):
-    return {"company": company, "setup": setup, "row": i, "part": "risks", "label": label, "problem": problem}
+def row(company, i, label, problem="", setup="search", heading=True):
+    place = {"company": company, "setup": setup, "row": i, "part": "risks"}
+    return place | {"label": label, "heading": heading, "problem": problem}
 
 
 SENTENCES = [
@@ -47,6 +48,12 @@ def test_a_checked_brief_has_only_the_sentences_that_passed():
     assert "| 4 | 2 of 4" in search and search.endswith("2 of 2 |")
     # One rejected sentence was the only one about the first risk.
     assert "| 2 | 1 of 2" in checked and "| 2 of 2" in checked and checked.endswith("1 of 2 |")
+
+
+def test_a_sentence_under_a_wrong_heading_is_in_its_source_but_not_true():
+    rows = [row("A", 0, "cited"), row("A", 1, "cited", heading=False), row("A", 2, "report")]
+    assert report.share_of(rows, "cited") == 2
+    assert report.share_of(rows, "cited", "report") == 2
 
 
 def test_the_checklist_counts_evidence_and_silence():

@@ -84,7 +84,9 @@ def told(found: dict, setup: str) -> list[bool]:
 
 
 def share_of(rows: list[dict], *labels: str) -> int:
-    return sum(r["label"] in labels for r in rows)
+    """How many have one of these labels. "cited" and "report" together: the reports say it, heading included."""
+    whole = len(labels) > 1
+    return sum(r["label"] in labels and (r["heading"] or not whole) for r in rows)
 
 
 def difference(found: dict, a: str, b: str, *labels: str) -> float:

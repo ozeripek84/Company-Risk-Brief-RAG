@@ -1,0 +1,67 @@
+{"company": "NXP", "item": "customer", "proves": true}
+{"company": "NXP", "item": "supplier", "proves": true}
+{"company": "NXP", "item": "lawsuit", "proves": true}
+{"company": "NXP", "item": "debt", "proves": true}
+{"company": "NXP", "item": "impairment", "proves": false}
+{"company": "NXP", "item": "breach", "proves": false}
+{"company": "NXP", "item": "restructuring", "proves": false}
+{"company": "NXP", "item": "deal", "proves": false}
+{"company": "LyondellBasell", "item": "customer", "proves": false}
+{"company": "LyondellBasell", "item": "supplier", "proves": true}
+{"company": "LyondellBasell", "item": "lawsuit", "proves": true}
+{"company": "LyondellBasell", "item": "debt", "proves": true}
+{"company": "LyondellBasell", "item": "weakness", "proves": false}
+{"company": "LyondellBasell", "item": "impairment", "proves": false}
+{"company": "LyondellBasell", "item": "restructuring", "proves": true}
+{"company": "LyondellBasell", "item": "deal", "proves": true}
+{"company": "Linde", "item": "supplier", "proves": false}
+{"company": "Linde", "item": "lawsuit", "proves": true}
+{"company": "Linde", "item": "debt", "proves": false}
+{"company": "Linde", "item": "impairment", "proves": false}
+{"company": "Linde", "item": "restructuring", "proves": true}
+{"company": "Linde", "item": "deal", "proves": true}
+{"company": "nVent", "item": "customer", "proves": false}
+{"company": "nVent", "item": "debt", "proves": true}
+{"company": "nVent", "item": "covenant", "proves": false}
+{"company": "nVent", "item": "restructuring", "proves": false}
+{"company": "nVent", "item": "deal", "proves": true}
+{"company": "Medtronic", "item": "supplier", "proves": true}
+{"company": "Medtronic", "item": "lawsuit", "proves": true}
+{"company": "Medtronic", "item": "debt", "proves": false}
+{"company": "Medtronic", "item": "weakness", "proves": false}
+{"company": "Medtronic", "item": "impairment", "proves": false}
+{"company": "Medtronic", "item": "restructuring", "proves": true}
+{"company": "Medtronic", "item": "deal", "proves": false}
+{"company": "Luxfer", "item": "customer", "proves": false}
+{"company": "Luxfer", "item": "supplier", "proves": false}
+{"company": "Luxfer", "item": "lawsuit", "proves": true}
+{"company": "Luxfer", "item": "debt", "proves": true}
+{"company": "Luxfer", "item": "concern", "proves": false}
+{"company": "Luxfer", "item": "auditor", "proves": false}
+{"company": "Luxfer", "item": "weakness", "proves": true}
+{"company": "Luxfer", "item": "restructuring", "proves": true}
+{"company": "Luxfer", "item": "deal", "proves": true}
+{"company": "Progress Software", "item": "customer", "proves": false}
+{"company": "Progress Software", "item": "supplier", "proves": false}
+{"company": "Progress Software", "item": "lawsuit", "proves": true}
+{"company": "Progress Software", "item": "debt", "proves": true}
+{"company": "Progress Software", "item": "breach", "proves": true}
+{"company": "Progress Software", "item": "restructuring", "proves": true}
+{"company": "Progress Software", "item": "deal", "proves": false}
+{"company": "Lifeway Foods", "item": "customer", "proves": true}
+{"company": "Lifeway Foods", "item": "supplier", "proves": true}
+{"company": "Lifeway Foods", "item": "lawsuit", "proves": true}
+{"company": "Lifeway Foods", "item": "debt", "proves": false}
+{"company": "Lifeway Foods", "item": "covenant", "proves": false}
+{"company": "Lifeway Foods", "item": "concern", "proves": false}
+{"company": "U.S. Steel", "item": "customer", "proves": true}
+{"company": "U.S. Steel", "item": "supplier", "proves": false}
+{"company": "U.S. Steel", "item": "lawsuit", "proves": true}
+{"company": "U.S. Steel", "item": "debt", "proves": true}
+{"company": "U.S. Steel", "item": "impairment", "proves": false}
+{"company": "U.S. Steel", "item": "breach", "proves": true}
+{"company": "U.S. Steel", "item": "restructuring", "proves": true}
+{"company": "U.S. Steel", "item": "deal", "proves": true}
+{"company": "Costco", "item": "supplier", "proves": false}
+{"company": "Costco", "item": "lawsuit", "proves": true}
+{"company": "Costco", "item": "debt", "proves": false}

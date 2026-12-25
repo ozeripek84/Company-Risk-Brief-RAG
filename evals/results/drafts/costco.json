@@ -1,0 +1,476 @@
+{
+ "company": "Costco",
+ "model": "qwen3.5:4b",
+ "search": {
+  "spent": {
+   "calls": 4,
+   "read": 4916,
+   "written": 712,
+   "seconds": 325
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Costco faces risks from extended producer responsibility laws increasing expenses and potential fines.",
+    "sources": [
+     "2025/1A/52"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Costco faces risks from regulatory challenges alleging failed ESG efforts causing reputational harm.",
+    "sources": [
+     "2025/1A/53"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Costco faces risks from a wide array of global laws relating to product safety and privacy.",
+    "sources": [
+     "2024/1A/48",
+     "2025/1A/44"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Costco faces risks from unpredictable law changes requiring system updates or increasing business costs.",
+    "sources": [
+     "2025/1A/45"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Costco faces risks from difficulty securing long-term utility contracts due to global demand growth.",
+    "sources": [
+     "2025/1A/4"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "Costco may fail to get quality merchandise from suppliers on time or at good prices.",
+    "sources": [
+     "2025/1A/36"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Costco might not predict sales trends well, leading to excess inventory or out-of-stock items.",
+    "sources": [
+     "2025/1A/13"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Costco could struggle with its growth strategy and supply chain investments.",
+    "sources": [
+     "2025/1A/8"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Disruptions in distribution or facilities could hurt sales and member satisfaction.",
+    "sources": [
+     "2025/1A/11"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Costco opened 27 new warehouses in 2025, including three relocations.",
+    "sources": [
+     "2025/7/15"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Net sales increased 8% to $269,912 in 2025 compared to the prior year.",
+    "sources": [
+     "2025/7/15",
+     "2025/7/23"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Costco's net income rose 10% to $8,099 in 2025.",
+    "sources": [
+     "2025/7/15"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Gross margin percentage increased 20 basis points in 2025.",
+    "sources": [
+     "2025/7/15"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "Costco states it cannot predict with certainty the outcomes of its legal proceedings and audits.",
+    "sources": [
+     "2025/1A/57"
+    ],
+    "question": "What are the specific financial outcomes of these ongoing legal cases?"
+   },
+   {
+    "part": "questions",
+    "text": "Costco warns that failing to meet ESG goals could result in reputational harm or fines.",
+    "sources": [
+     "2025/1A/53"
+    ],
+    "question": "How will Costco manage potential regulatory challenges regarding its environmental approach?"
+   },
+   {
+    "part": "questions",
+    "text": "Costco notes that changes in accounting standards could significantly affect its financial condition.",
+    "sources": [
+     "2025/1A/48"
+    ],
+    "question": "What specific accounting estimates require the most management judgment this year?"
+   },
+   {
+    "part": "questions",
+    "text": "Costco admits it may be unsuccessful in implementing its growth strategy and acquisitions.",
+    "sources": [
+     "2025/1A/8"
+    ],
+    "question": "What is the projected rate of return if Costco's supply chain investments fail?"
+   }
+  ]
+ },
+ "guess": {
+  "spent": {
+   "calls": 1,
+   "read": 3389,
+   "written": 58,
+   "seconds": 163
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Costco added specific mentions of trade-related actions in China and the United States affecting merchandise costs.",
+    "sources": [
+     "2025/1A/32"
+    ],
+    "kind": "new"
+   }
+  ]
+ },
+ "checklist": {
+  "spent": {
+   "calls": 12,
+   "read": 10274,
+   "written": 227,
+   "seconds": 479
+  },
+  "rows": [
+   {
+    "item": "customer",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "supplier",
+    "source": "2025/1/12",
+    "quote": "We do not obtain a significant portion of merchandise from any one supplier."
+   },
+   {
+    "item": "lawsuit",
+    "source": "2025/1A/57",
+    "quote": "We are involved in a number of legal proceedings and audits..."
+   },
+   {
+    "item": "debt",
+    "source": "2025/8/139",
+    "quote": "In 2024, the Company repaid the $1,000 outstanding principal balance on its 2.750% Senior Notes."
+   },
+   {
+    "item": "covenant",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "concern",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "auditor",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "weakness",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "impairment",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "breach",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "restructuring",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "deal",
+    "source": null,
+    "quote": ""
+   }
+  ]
+ },
+ "whole": {
+  "spent": {
+   "calls": 1,
+   "read": 20383,
+   "written": 853,
+   "seconds": 1650
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Costco's Canadian operations comprised 84% of operating income in 2025 compared to 85% in 2024.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "The report filed in 2025 mentions a specific 12% increase in the quarterly cash dividend approved in April.",
+    "sources": [],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "Costco's risk factors for 2025 explicitly mention 'digital resiliency' and 'IT transformation projects'.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "The 2024 report refers to an omnichannel experience while the 2025 report specifies mobile applications.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Costco's international operations generated 34% of operating income in 2025 versus 33% in 2024.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "The 2025 report details a global minimum corporate tax framework (Pillar 2) effective for fiscal 2025.",
+    "sources": [],
+    "kind": "new"
+   },
+   {
+    "part": "risks",
+    "text": "Costco faces risks from disruptions in merchandise distribution or processing that could adversely affect sales and member satisfaction.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "The company would suffer reduced revenue and lower customer trust if these disruptions occur frequently.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Failure to maintain membership growth, loyalty, and brand recognition could materially influence profitability and negatively impact net sales.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Costco opened 27 new warehouses in 2025, including three relocations for a total of 24 net new warehouses.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Net sales increased 8% to $269,912 during the fiscal year ended August 31, 2025.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Membership fee revenue increased 10% to $5,323 driven by new member sign-ups and membership fee increases.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Costco spent $5,498 on capital expenditures in 2025 with an intention to spend between $6,000 and $6,500 in 2026.",
+    "sources": []
+   },
+   {
+    "part": "questions",
+    "text": "Costco relies heavily on self-insurance for claims but actual costs could differ significantly from recorded liabilities.",
+    "sources": [],
+    "question": "How does Costco manage the risk of underestimating future claim costs or inflation rates affecting its self-insured liabilities?"
+   },
+   {
+    "part": "questions",
+    "text": "Costco's effective tax rate was 25.1% in 2025, but it is subject to various taxes and potential audits.",
+    "sources": [],
+    "question": "What specific uncertainties exist regarding the final impact of Pillar 2 or other tax legislation on Costco's overall tax provision?"
+   },
+   {
+    "part": "questions",
+    "text": "Costco operates 285 warehouses outside the U.S. in 2025, yet future international results could be negatively affected.",
+    "sources": [],
+    "question": "How does Costco plan to mitigate risks associated with political instability or currency fluctuations in its expanding international markets?"
+   },
+   {
+    "part": "questions",
+    "text": "Costco's share repurchase program had $1,962 remaining at the end of 2025, but plans are subject to change.",
+    "sources": [],
+    "question": "Under what conditions might Costco alter its capital expenditure plans or pause its share repurchase program in the future?"
+   }
+  ]
+ },
+ "other": {
+  "spent": {
+   "calls": 4,
+   "read": 5370,
+   "written": 752,
+   "seconds": 351
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Costco faces risks from acquisitions and investments that may fail to deliver anticipated benefits.",
+    "sources": [
+     "2025/1A/43",
+     "2025/1A/44"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "Costco's operations could be disrupted by Russia's invasion of Ukraine and related global sanctions.",
+    "sources": [
+     "2024/1A/20"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Costco may face additional tax payments on share repurchases due to new Dutch legislation.",
+    "sources": [
+     "2024/1A/88"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Costco faces export restrictions and potential further controls on technology to Chinese companies.",
+    "sources": [
+     "2024/1A/46"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Costco risks cyber attacks using AI to develop malicious code or sophisticated phishing attempts.",
+    "sources": [
+     "2025/1A/59"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "Costco's demand depends on its customers' end products, risking cancellation fees or inability to resell.",
+    "sources": [
+     "2025/1A/12"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Costco faces price erosion in the semiconductor industry, forcing cost reductions to maintain profit margins.",
+    "sources": [
+     "2025/1A/14"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Costco suffers from complex manufacturing problems that could reduce yields and interrupt production timelines.",
+    "sources": [
+     "2025/1A/30"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Costco risks supply disruptions if suppliers fail to deliver equipment or materials on a just-in-time basis.",
+    "sources": [
+     "2025/1A/33"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "NXP's revenue decreased by $417 million or 19.7% in the Communication Infrastructure & Other end market.",
+    "sources": [
+     "2025/7/27"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Revenue through direct OEM and EMS customers fell by $672 million or 11.3% versus the year ago period.",
+    "sources": [
+     "2025/7/27"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "NXP allocated $2,347 million to research and development in 2024.",
+    "sources": [
+     "2025/7/17"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "NXP's gross profit decreased by $434 million from 2023 to 2024.",
+    "sources": [
+     "2025/7/17"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "Costco states that legal proceedings covering a range of matters are pending in various jurisdictions.",
+    "sources": [
+     "2025/1A/52"
+    ],
+    "question": "What is the final outcome of these pending legal proceedings?"
+   },
+   {
+    "part": "questions",
+    "text": "Costco admits that failure to win selection processes could adversely affect its business in those market segments.",
+    "sources": [
+     "2025/1A/16"
+    ],
+    "question": "How likely is it that Costco will fail to win upcoming competitive bid selection processes?"
+   },
+   {
+    "part": "questions",
+    "text": "Costco warns that actual results may differ from its estimates under different assumptions or conditions.",
+    "sources": [
+     "2025/7/102"
+    ],
+    "question": "What specific factors might cause Costco's financial estimates to differ from actual results?"
+   },
+   {
+    "part": "questions",
+    "text": "Costco states it cannot guarantee that it will be able to obtain enough capital to service its debt.",
+    "sources": [
+     "2025/1A/79"
+    ],
+    "question": "Can Costco guarantee that it will successfully restructure or refinance its indebtedness in the future?"
+   }
+  ]
+ }
+}

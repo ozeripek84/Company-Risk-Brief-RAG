@@ -1,0 +1,499 @@
+{
+ "company": "Medtronic",
+ "model": "qwen3.5:4b",
+ "search": {
+  "spent": {
+   "calls": 4,
+   "read": 4775,
+   "written": 819,
+   "seconds": 203
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Medtronic faces currency exchange rate fluctuations and healthcare reform legislation risks.",
+    "sources": [
+     "2025/1A/82"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Medtronic faces risks from U.S. trade policy changes, tariffs on Mexico, Canada, the E.U., and other countries.",
+    "sources": [
+     "2025/1A/84"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Medtronic faces risks from additional tariffs and shifting policies for tariff exclusions.",
+    "sources": [
+     "2024/1A/79"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Medtronic faces income tax and non-income-based tax risks in the U.S., Ireland, and other jurisdictions.",
+    "sources": [
+     "2025/1A/64"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Medtronic faces risks from Pillar Two legislation impacts.",
+    "sources": [
+     "2024/1A/61"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Medtronic faces risks from the extended EU MDR implementation dates of 2027 and 2028.",
+    "sources": [
+     "2025/1A/30"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "Medtronic faces quality problems that could lead to recalls, safety alerts, or costly settlements harming its reputation and financial results.",
+    "sources": [
+     "2025/1A/33"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Medtronic risks penalties and reduced demand if it fails to comply with healthcare reimbursement laws and regulations.",
+    "sources": [
+     "2025/1A/37"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Supply interruptions or manufacturing difficulties could disrupt operations, cause lost sales, and negatively impact Medtronic's financial condition.",
+    "sources": [
+     "2025/1A/10"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Cyber-attacks or data breaches on Medtronic's IT systems could materially harm its business, cash flows, and competitive position.",
+    "sources": [
+     "2025/1A/45"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Cranial & Spinal Technologies (CST) net sales increased by 5 percent in fiscal year 2025.",
+    "sources": [
+     "2025/7/41"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Medtronic reported a net loss of $3 million from currency remeasurement in fiscal year 2025.",
+    "sources": [
+     "2025/7/70"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Medtronic expects continued global adoption of its Micra transcatheter pacing portfolio.",
+    "sources": [
+     "2025/7/36"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Medtronic plans to improve existing products and develop new therapies through research and development.",
+    "sources": [
+     "2025/1/43"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "Medtronic states there can be no assurance that tax audits will accurately predict their outcomes.",
+    "sources": [
+     "2025/1A/66"
+    ],
+    "question": "What specific tax audit results might materially impact Medtronic's future cash flows?"
+   },
+   {
+    "part": "questions",
+    "text": "Medtronic admits there is no guarantee it will maintain its credit rating in the future.",
+    "sources": [
+     "2025/1A/18"
+    ],
+    "question": "How does Medtronic plan to secure financing if its credit rating declines?"
+   },
+   {
+    "part": "questions",
+    "text": "Medtronic warns that expected strategic benefits from its Diabetes business separation may not be realized.",
+    "sources": [
+     "2025/1A/23"
+    ],
+    "question": "What concrete evidence will Medtronic provide to prove the success of its divestiture strategy?"
+   },
+   {
+    "part": "questions",
+    "text": "Medtronic claims there can be no assurance that disputes will not arise under its third-party funding arrangements.",
+    "sources": [
+     "2025/1A/23"
+    ],
+    "question": "What legal protections does Medtronic have against potential disputes in its funding agreements?"
+   }
+  ]
+ },
+ "guess": {
+  "spent": {
+   "calls": 1,
+   "read": 3342,
+   "written": 60,
+   "seconds": 69
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Medtronic now explicitly lists tariffs, oil price fluctuations, and global economic instability as supply chain risks.",
+    "sources": [
+     "2025/1A/10"
+    ],
+    "kind": "new"
+   }
+  ]
+ },
+ "checklist": {
+  "spent": {
+   "calls": 12,
+   "read": 10106,
+   "written": 444,
+   "seconds": 227
+  },
+  "rows": [
+   {
+    "item": "customer",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "supplier",
+    "source": "2025/1A/8",
+    "quote": "In addition, for reasons of quality assurance, cost effectiveness, or availability, certain components, raw materials and services needed to manufacture our products are obtained from sole suppliers."
+   },
+   {
+    "item": "lawsuit",
+    "source": "2025/8/430",
+    "quote": "As of June 11, 2025, the Company and certain of its subsidiaries have been named as defendants in lawsuits filed on behalf of approximately 9,325 individual plaintiffs"
+   },
+   {
+    "item": "debt",
+    "source": "2025/8/173",
+    "quote": "4.625 percent thirty-year 2015 senior notes | 1.750 percent thirty-year 2019 senior notes | 1.625 percent thirty-year 2020 senior notes | 4.150 percent twenty-nine-year 2024 senior notes"
+   },
+   {
+    "item": "covenant",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "concern",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "auditor",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "weakness",
+    "source": "2025/9A/3",
+    "quote": ""
+   },
+   {
+    "item": "impairment",
+    "source": "2025/8/228",
+    "quote": "the Company recognized $61 million of goodwill impairment charges during fiscal year 2023."
+   },
+   {
+    "item": "breach",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "restructuring",
+    "source": "2025/8/121",
+    "quote": "In fiscal years 2025 and 2024, the Company incurred $303 million and $389 million, respectively, of restructuring and associated costs primarily related to cost reduction initiatives, which predominantly included employee termination benefits, facility consolidations..."
+   },
+   {
+    "item": "deal",
+    "source": "2025/8/228",
+    "quote": "Upon allocation, a goodwill impairment test was performed for the RCS business, and the Company recognized $61 million of goodwill impairment charges during fiscal year 2023."
+   }
+  ]
+ },
+ "whole": {
+  "spent": {
+   "calls": 1,
+   "read": 41286,
+   "written": 912,
+   "seconds": 2318
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Medtronic now explicitly estimates a net tariff impact of $200 million to $350 million for fiscal year 2026.",
+    "sources": [],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "The report filed in 2025 mentions the pending separation of the Diabetes business, which was not detailed as a current risk in the 2024 filing.",
+    "sources": [],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "Medtronic updated its carbon neutrality target to be achieved by 2030 and net zero emissions by 2045, replacing previous goals.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "The tax-free threshold for children inheriting shares in Ireland changed from €400,000 to €335,000.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Medtronic clarified that its business in Russia and Belarus represented less than 1% of consolidated revenues and assets.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "The expiration date for share repurchase authorizations changed from April 19, 2025 to April 17, 2026.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "Manufacturing disruptions from supply chain shortages or facility closures could lead to lost sales and damaged reputation for Medtronic.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Regulatory actions by the U.S. FDA or other agencies could result in fines, product recalls, and restrictions on marketing for Medtronic.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Litigation related to intellectual property disputes or product liability claims could force Medtronic to pay significant damages or royalties.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Changes in healthcare reimbursement policies or international trade tariffs could reduce the prices customers are willing to pay for Medtronic products.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Medtronic reported net sales of $33.5 billion for fiscal year 2025, representing a 4% increase compared to $32.4 billion in 2024.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "The Diabetes segment achieved an 11% growth in net sales, reaching $2.8 billion due to strong adoption of the MiniMed 780G system.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Neuroscience net sales increased by 5% to $9.8 billion, driven primarily by growth in Neuromodulation and Spine divisions.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Medtronic invested approximately $2.7 billion in research and development expenses during fiscal year 2025.",
+    "sources": []
+   },
+   {
+    "part": "questions",
+    "text": "Uncertainty remains regarding whether Medtronic will successfully complete the separation of its Diabetes business within the expected 18 months.",
+    "sources": [],
+    "question": "Will the company meet its timeline for separating the Diabetes operating unit?"
+   },
+   {
+    "part": "questions",
+    "text": "It is unclear if Medtronic will be able to maintain its credit rating or secure financing with similar terms as it refines its debt structure.",
+    "sources": [],
+    "question": "Can Medtronic obtain capital market financing on favorable terms given current economic conditions?"
+   },
+   {
+    "part": "questions",
+    "text": "The company cannot guarantee that its self-insured risk program will adequately cover future losses without material adverse impact.",
+    "sources": [],
+    "question": "Is Medtronic's self-insurance program sufficient to handle potential catastrophic claims?"
+   },
+   {
+    "part": "questions",
+    "text": "Medtronic faces uncertainty about whether it can achieve its carbon neutrality target by 2030 without incurring excessive operational costs.",
+    "sources": [],
+    "question": "Will Medtronic meet its 2030 net carbon neutral goal within budget constraints?"
+   }
+  ]
+ },
+ "other": {
+  "spent": {
+   "calls": 4,
+   "read": 6094,
+   "written": 835,
+   "seconds": 235
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Medtronic states it may be unable to accurately report financial results if internal controls are not remediated.",
+    "sources": [
+     "2024/1A/89",
+     "2025/1A/87"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Medtronic notes that unreported deficiencies in internal controls could emerge and have a material adverse impact on operations.",
+    "sources": [
+     "2024/1A/90",
+     "2025/1A/88"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Medtronic warns that tariffs on Canadian, Mexican, Chinese, and European products could rise costs and affect results.",
+    "sources": [
+     "2025/1A/5"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Medtronic calculates its total exposure to tariff risks is a combined $47.7 million or 12.2% of sales.",
+    "sources": [
+     "2025/1A/6"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Medtronic explains the Russian invasion of Ukraine caused massive displacement and economic disruption in that region.",
+    "sources": [
+     "2024/1A/5"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Medtronic states its sales to Russia and Ukraine combined typically represent less than one percent of total revenue.",
+    "sources": [
+     "2024/1A/6"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "Luxfer Holdings PLC relies on large customers whose loss or reduced demand could materially reduce its sales.",
+    "sources": [
+     "2025/1A/9"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Luxfer Holdings PLC faces risks from regulatory rules that could subject its operations to penalties or production issues.",
+    "sources": [
+     "2025/1A/37",
+     "2025/1A/35"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Luxfer Holdings PLC relies on major suppliers for raw materials whose supply interruptions or price increases could affect its ability to provide products.",
+    "sources": [
+     "2025/1A/12",
+     "2025/1A/16"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Luxfer Holdings PLC's indebtedness could require it to dedicate cash flows to debt payments, reducing funds for working capital and other purposes.",
+    "sources": [
+     "2025/1A/80",
+     "2025/1A/79"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Luxfer expects to execute capital investment projects to support profitable growth in 2025.",
+    "sources": [
+     "2025/7/10"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Luxfer believes its commitment to research and new product development forms the core of its growth potential.",
+    "sources": [
+     "2025/1/35"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Luxfer sees signs of recovery within the industrial and defense end markets of its Elektron segment.",
+    "sources": [
+     "2025/7/9"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Luxfer's sales in Defense, First Response and Healthcare end markets increased by 2.7%.",
+    "sources": [
+     "2025/7/15"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "Medtronic cannot predict future environmental liabilities or assure investors management knows every fact.",
+    "sources": [
+     "2025/1A/32"
+    ],
+    "question": "What specific environmental facts does management currently know that could cause future costs?"
+   },
+   {
+    "part": "questions",
+    "text": "Medtronic considers an accounting estimate critical if it requires assumptions about matters uncertain at the time of estimation.",
+    "sources": [
+     "2025/7/100"
+    ],
+    "question": "Which specific accounting estimates require the most judgment and uncertainty from management?"
+   },
+   {
+    "part": "questions",
+    "text": "The accuracy and completeness of Medtronic's forward-looking statements are not warranted or guaranteed.",
+    "sources": [
+     "2025/7/1"
+    ],
+    "question": "What risks could cause Medtronic's actual results to differ materially from its projections?"
+   },
+   {
+    "part": "questions",
+    "text": "Medtronic recognizes changes in the fair value of plan assets and net actuarial gains or losses annually.",
+    "sources": [
+     "2025/7/104"
+    ],
+    "question": "How does Medtronic determine if assumptions used to value pension plans need to be changed?"
+   }
+  ]
+ }
+}

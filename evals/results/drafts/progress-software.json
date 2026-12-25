@@ -1,0 +1,525 @@
+{
+ "company": "Progress Software",
+ "model": "qwen3.5:4b",
+ "search": {
+  "spent": {
+   "calls": 4,
+   "read": 5905,
+   "written": 762,
+   "seconds": 162
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Progress Software states its realignment initiatives may disrupt operations and reduce productivity.",
+    "sources": [
+     "2024/1A/20"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Progress Software notes these efforts could divert management focus from core business activities.",
+    "sources": [
+     "2024/1A/21"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Progress Software warns third-party service disruptions could harm product performance and user content.",
+    "sources": [
+     "2025/1A/45"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "Progress Software explains its data centers are vulnerable to human error, breaches, or catastrophic events.",
+    "sources": [
+     "2025/1A/46"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "Progress Software states it may be required to repay the Credit Agreement before January 25, 2027 if conditions trigger springing maturity.",
+    "sources": [
+     "2024/1A/90"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Progress Software notes relationships with third parties for applications and software licenses could harm its business.",
+    "sources": [
+     "2025/1A/52"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "risks",
+    "text": "Progress Software's revenue fluctuates due to demand changes, product cycles, and order timing.",
+    "sources": [
+     "2025/1A/73"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Failure to develop new products quickly could harm Progress Software's business and financial condition.",
+    "sources": [
+     "2025/1A/4"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Regional or global health crises could disrupt supply chains and reduce demand for Progress Software.",
+    "sources": [
+     "2025/1A/19"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Cyber incidents or IT system failures could cause revenue loss and customer dissatisfaction for Progress Software.",
+    "sources": [
+     "2025/1A/38"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Progress Software acquired ShareFile in October 2024 to expand its product portfolio.",
+    "sources": [
+     "2025/1/3"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Progress Software's income from operations increased by $13.5 million year over year.",
+    "sources": [
+     "2025/7/53"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Progress Software generated $37.6 million more in gross accounts receivable than the prior year.",
+    "sources": [
+     "2025/7/74"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Progress Software's net deferred revenue increased by $109.4 million due to the ShareFile acquisition.",
+    "sources": [
+     "2025/7/74"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "Progress Software states it cannot estimate losses from MOVEit claims due to inherent uncertainties.",
+    "sources": [
+     "2025/7/90"
+    ],
+    "question": "How will Progress Software quantify potential damages when no reasonable estimate exists?"
+   },
+   {
+    "part": "questions",
+    "text": "Progress Software warns that actual results could differ materially from its critical accounting estimates.",
+    "sources": [
+     "2025/7/83"
+    ],
+    "question": "What specific factors might cause Progress Software's financial estimates to change significantly?"
+   },
+   {
+    "part": "questions",
+    "text": "Progress Software notes that acquisition risks include potential impairment of recorded intangible assets.",
+    "sources": [
+     "2025/1A/11"
+    ],
+    "question": "How will Progress Software assess the value of goodwill if an acquired company underperforms?"
+   },
+   {
+    "part": "questions",
+    "text": "Progress Software admits failure to complete an acquisition could cause stock price declines.",
+    "sources": [
+     "2025/1A/13"
+    ],
+    "question": "What triggers a drop in Progress Software's market price when an acquisition is not completed?"
+   }
+  ]
+ },
+ "guess": {
+  "spent": {
+   "calls": 1,
+   "read": 3770,
+   "written": 273,
+   "seconds": 89
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Progress Software now explicitly cites ongoing military conflicts in Ukraine and the Middle East as a risk.",
+    "sources": [
+     "2025/1A/67"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "The 2025 report adds specific risks regarding geopolitical tensions between the U.S. and China.",
+    "sources": [
+     "2025/1A/67"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "Progress Software now details cooperation with a Federal Trade Commission preservation notice received on December 21, 2023.",
+    "sources": [
+     "2025/1A/28"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "Both reports state that revenue and quarterly results may fluctuate due to many factors.",
+    "sources": [
+     "2024/1A/81",
+     "2025/1A/73"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Both reports warn that technology infrastructure failures could cause material adverse effects on the business.",
+    "sources": [
+     "2024/1A/49",
+     "2025/1A/38"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Both reports indicate that regional or global health crises could adversely affect supply chains and financial markets.",
+    "sources": [
+     "2024/1A/25",
+     "2025/1A/19"
+    ],
+    "kind": "changed"
+   }
+  ]
+ },
+ "checklist": {
+  "spent": {
+   "calls": 12,
+   "read": 10249,
+   "written": 391,
+   "seconds": 197
+  },
+  "rows": [
+   {
+    "item": "customer",
+    "source": "2025/8/69",
+    "quote": "No single customer represented more than 10% of consolidated accounts receivable or revenue in fiscal years 2024, 2023 or 2022."
+   },
+   {
+    "item": "supplier",
+    "source": "2025/1A/5",
+    "quote": "We are substantially dependent on our OpenEdge products."
+   },
+   {
+    "item": "lawsuit",
+    "source": "2025/1A/28",
+    "quote": "We have also been cooperating with inquires and investigations from: (i) several domestic and foreign data privacy regulators... (ii) several state attorneys general... (iii) a U.S. federal law enforcement agency..."
+   },
+   {
+    "item": "debt",
+    "source": "2025/8/171",
+    "quote": "On March 1, 2024, the Company issued, in a private placement, convertible senior notes with an aggregate principal amount of $450 million, due March 1, 2030"
+   },
+   {
+    "item": "covenant",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "concern",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "auditor",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "weakness",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "impairment",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "breach",
+    "source": "2025/1A/21",
+    "quote": "we have experienced cybersecurity incidents in which such actors have gained unauthorized access to our IT systems and data"
+   },
+   {
+    "item": "restructuring",
+    "source": "2025/8/269",
+    "quote": "These workforce reductions occurred within all functions and across most geographies in which we operate."
+   },
+   {
+    "item": "deal",
+    "source": "2025/7/9",
+    "quote": "On October 31, 2024, we acquired certain assets and liabilities that comprise the ShareFile Business ("
+   }
+  ]
+ },
+ "whole": {
+  "spent": {
+   "calls": 1,
+   "read": 34075,
+   "written": 727,
+   "seconds": 1327
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Progress Software now reports approximately $1.5 billion of consolidated indebtedness as of November 30, 2024.",
+    "sources": [],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "The report filed in 2025 mentions the acquisition of ShareFile in October 2024, whereas the 2024 report does not.",
+    "sources": [],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "Progress Software states that approximately 34% of its fiscal 2024 revenue came from OpenEdge products.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "The 2025 report notes that the MOVEit Vulnerability resulted in three formal government investigations and private litigation.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "Progress Software's substantial dependence on OpenEdge products, which accounted for approximately 34% of revenue in fiscal 2024, exposes the company to material adverse effects if demand declines or superior technologies emerge.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "This risk could harm the company's business, financial condition, and future results if it cannot maintain OpenEdge's competitive position.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Progress Software reported total revenue of $753,409 thousand in fiscal year 2024 compared to $694,439 thousand in the prior year, representing an 8% increase.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "The company acquired ShareFile for an aggregate purchase price of $875.0 million in cash during October 2024.",
+    "sources": []
+   },
+   {
+    "part": "questions",
+    "text": "Progress Software states it cannot estimate the quantitative impact of its financial liability arising from the MOVEit Vulnerability with any reasonable degree of certainty.",
+    "sources": []
+   },
+   {
+    "part": "questions",
+    "text": "How much will Progress Software ultimately pay in settlements or fines related to this vulnerability?",
+    "sources": [],
+    "question": "What is the total estimated cost of the MOVEit Vulnerability litigation and investigations?"
+   },
+   {
+    "part": "questions",
+    "text": "Progress Software intends to repurchase shares to offset dilution from equity plans but has suspended quarterly dividends as of October 31, 2024.",
+    "sources": []
+   },
+   {
+    "part": "questions",
+    "text": "When will Progress Software resume paying dividends to stockholders?",
+    "sources": [],
+    "question": "When does Progress Software plan to restart its dividend payments?"
+   },
+   {
+    "part": "questions",
+    "text": "Progress Software's convertible senior notes include a conditional conversion feature that may require cash repayment upon a fundamental change.",
+    "sources": []
+   },
+   {
+    "part": "questions",
+    "text": "Does Progress Software have sufficient cash reserves to repurchase these notes if the trigger occurs?",
+    "sources": [],
+    "question": "Is Progress Software financially capable of meeting cash redemption obligations for its convertible notes?"
+   },
+   {
+    "part": "questions",
+    "text": "Progress Software relies on third-party service providers for data centers and infrastructure, which increases vulnerability to disruption.",
+    "sources": []
+   },
+   {
+    "part": "questions",
+    "text": "How does Progress Software mitigate risks associated with failures in these third-party facilities?",
+    "sources": [],
+    "question": "What contingency plans does Progress Software have for third-party infrastructure outages?"
+   }
+  ]
+ },
+ "other": {
+  "spent": {
+   "calls": 4,
+   "read": 5767,
+   "written": 815,
+   "seconds": 161
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Progress Software faces a risk that its merger was blocked by the President of the United States on January 3, 2025.",
+    "sources": [
+     "2025/1A/1"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Progress Software filed a lawsuit in the District of Columbia Circuit challenging the President's order as politically motivated.",
+    "sources": [
+     "2025/1A/2"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Progress Software faces a risk that its merger agreement eliminates its ability to consider alternative transaction proposals.",
+    "sources": [
+     "2025/1A/14"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Progress Software faces a risk that its strategic investments and strategy execution depend on changing market conditions and demand.",
+    "sources": [
+     "2025/1A/36"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Progress Software faces a risk that anti-ESG sentiment in the U.S. could result in additional compliance obligations or reputational harm.",
+    "sources": [
+     "2025/1A/85"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Progress Software faces a risk that revised Section 301 tariffs on U.S. imports from China increased steel tariffs to 25 percent.",
+    "sources": [
+     "2025/1A/28"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "Progress Software may face increased competition from alternative materials and rising demand for lower-carbon products.",
+    "sources": [
+     "2025/1A/46"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Cybersecurity threats could lead to data theft, production downtime, and damage to the company's reputation.",
+    "sources": [
+     "2025/1A/49"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Failure to adopt digital technologies may put Progress Software at a long-term competitive disadvantage.",
+    "sources": [
+     "2025/1A/46"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Unsuccessful commercialization of new products could result in limited market acceptance and reduced demand.",
+    "sources": [
+     "2025/1A/36"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Progress Software reported net sales of $10.5 billion for the year ended December 31, 2024.",
+    "sources": [
+     "2025/7/42"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "The company invested $2.1 billion in research and development during 2024.",
+    "sources": [
+     "2025/7/113"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Progress Software received new orders totaling $8.9 billion in the fourth quarter of 2024.",
+    "sources": [
+     "2025/1/31"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Gross margin remained unchanged at 58 percent for the year ended December 31, 2024.",
+    "sources": [
+     "2025/7/78"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "U. S. Steel's environmental capital expenditures could materially increase due to pending matters.",
+    "sources": [
+     "2025/7/159"
+    ],
+    "question": "What specific pending environmental matters might cause these expenditures to rise?"
+   },
+   {
+    "part": "questions",
+    "text": "The accounting treatment of goodwill and other long-lived assets could result in future impairments.",
+    "sources": [
+     "2025/1A/64"
+    ],
+    "question": "How do uncertain market conditions for the global steel industry affect impairment testing?"
+   },
+   {
+    "part": "questions",
+    "text": "Lenders under various credit agreements could terminate commitments if scheduled debt payments are missed.",
+    "sources": [
+     "2025/1A/58"
+    ],
+    "question": "What happens to outstanding principal and interest if U. S. Steel defaults on debt payments?"
+   },
+   {
+    "part": "questions",
+    "text": "The success of strategic acquisitions depends on the ability to integrate assets and personnel.",
+    "sources": [
+     "2025/1A/37"
+    ],
+    "question": "How will U. S. Steel manage difficulties in integrating new acquisitions with its operations?"
+   }
+  ]
+ }
+}

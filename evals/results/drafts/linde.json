@@ -1,0 +1,552 @@
+{
+ "company": "Linde",
+ "model": "qwen3.5:4b",
+ "search": {
+  "spent": {
+   "calls": 4,
+   "read": 4215,
+   "written": 634,
+   "seconds": 267
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Linde monitors OECD Pillar Two legislation which could increase its effective tax rate.",
+    "sources": [
+     "2024/1A/35"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "Linde faces product defects that may cause injuries, damages, or reputation loss.",
+    "sources": [
+     "2025/1A/30"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Weak economic conditions in cyclical industries could hurt Linde's cash flows and asset values.",
+    "sources": [
+     "2025/1A/3"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Failed integration of acquisitions might create operating difficulties for Linde.",
+    "sources": [
+     "2025/1A/18",
+     "2025/1A/21"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "IT failures or security breaches could disrupt operations and harm Linde's reputation.",
+    "sources": [
+     "2025/1A/17",
+     "2025/1A/16"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Linde's EBITDA increased to $12,585 million in 2024 from $12,007 million in 2023.",
+    "sources": [
+     "2025/7/40"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Adjusted EBITDA increased to $12,819 million for 2024 as compared to $12,133 million in 2023.",
+    "sources": [
+     "2025/7/40"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Linde anticipates continued growth in hydrogen sales due to increased focus on decarbonization projects.",
+    "sources": [
+     "2025/7/47"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "At December 31, 2024, Linde's sale of gas backlog was approximately $7.1 billion.",
+    "sources": [
+     "2025/7/107"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "Linde relies on actuarial models with significant assumptions to calculate pension liabilities.",
+    "sources": [
+     "2025/1A/13"
+    ],
+    "question": "What specific changes in investment returns or discount rates could materially affect future pension expenses?"
+   },
+   {
+    "part": "questions",
+    "text": "Linde faces unpredictable legal risks from product liability proceedings in countries like the United States.",
+    "sources": [
+     "2025/1A/28"
+    ],
+    "question": "How might the outcome of pending class actions or regulatory investigations impact Linde's financial results?"
+   },
+   {
+    "part": "questions",
+    "text": "Linde's insurance estimates for retained liabilities are subject to inherent variability and historical trends.",
+    "sources": [
+     "2025/7/59"
+    ],
+    "question": "If actual claims differ significantly from Linde's statistical estimates, how will financial results be adjusted?"
+   },
+   {
+    "part": "questions",
+    "text": "Linde expects a 2025 pension benefit of approximately $145 million based on specific asset return assumptions.",
+    "sources": [
+     "2025/7/56"
+    ],
+    "question": "What happens to Linde's expected pension benefit if actual investment returns fall below the 7.00% or 6.02% projections?"
+   }
+  ]
+ },
+ "guess": {
+  "spent": {
+   "calls": 1,
+   "read": 3292,
+   "written": 311,
+   "seconds": 192
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Linde faces risks from product defects or inadequate customer care in both 2024 and 2025 reports.",
+    "sources": [
+     "2024/1A/30",
+     "2025/1A/30"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Linde faces risks from weakening economic conditions in cyclical industries in both 2024 and 2025 reports.",
+    "sources": [
+     "2024/1A/3",
+     "2025/1A/3"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Linde faces risks from IT system failures and data security breaches in both 2024 and 2025 reports.",
+    "sources": [
+     "2024/1A/17",
+     "2025/1A/17"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Linde faces risks from the inability to integrate acquisitions or collaborate with joint ventures in both 2024 and 2025 reports.",
+    "sources": [
+     "2024/1A/18",
+     "2025/1A/18"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Linde faces risks from macroeconomic factors impacting financing ability in both 2024 and 2025 reports.",
+    "sources": [
+     "2024/1A/8",
+     "2025/1A/8"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Linde faces risks from international laws and government regulations in both 2024 and 2025 reports.",
+    "sources": [
+     "2024/1A/22",
+     "2025/1A/22"
+    ],
+    "kind": "changed"
+   }
+  ]
+ },
+ "checklist": {
+  "spent": {
+   "calls": 12,
+   "read": 9094,
+   "written": 428,
+   "seconds": 443
+  },
+  "rows": [
+   {
+    "item": "customer",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "supplier",
+    "source": "2025/1A/5",
+    "quote": "For hydrogen, helium, carbon dioxide, carbon monoxide, and specialty gases, raw materials are largely purchased from outside sources."
+   },
+   {
+    "item": "lawsuit",
+    "source": "2025/1A/26",
+    "quote": "Linde's subsidiaries are party to various lawsuits and governmental investigations arising in the ordinary course of business."
+   },
+   {
+    "item": "debt",
+    "source": "2025/8/215",
+    "quote": "The 364-Day Credit Agreement expires on December 3, 2025 with the option to elect to have the entire principal balances outstanding under the Credit Agreement converted into non-revolving term loans, which will be due and payable one year after the commitment termination date."
+   },
+   {
+    "item": "covenant",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "concern",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "auditor",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "weakness",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "impairment",
+    "source": "2025/7/133",
+    "quote": ""
+   },
+   {
+    "item": "breach",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "restructuring",
+    "source": "2025/7/26",
+    "quote": "Cost reduction program and other charges were $145 million and $40 million for 2024 and 2023, respectively. 2024 includes severance charges of $165 million..."
+   },
+   {
+    "item": "deal",
+    "source": "2025/8/112",
+    "quote": "Merger-related costs and other charges were $139 million ($93 million, after tax) for the year ended December 31, 2022, primarily related to severance actions within the Engineering segment recorded during the fourth quarter, the impairment of an equity method investment in the EMEA segment, and the sale of the GIST business completed on September 30, 2022 (see Note 2)."
+   }
+  ]
+ },
+ "whole": {
+  "spent": {
+   "calls": 1,
+   "read": 26716,
+   "written": 1181,
+   "seconds": 2362
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Linde added a specific risk regarding the Organization for Economic Cooperation & Development's 15% global minimum tax rate in its 2025 report.",
+    "sources": [],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "The net carrying value of goodwill reported as $26 billion in 2024 was $27 billion in the 2024 risk factors section.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Linde removed the specific mention of the Organization for Economic Cooperation & Development's Pillar Two framework from its 2025 risk factors.",
+    "sources": [],
+    "kind": "removed"
+   },
+   {
+    "part": "risks",
+    "text": "Weakening economic conditions in markets where Linde operates could adversely impact its financial results and cash flows by reducing customer demand and ability to pay obligations.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "The company serves a diverse group of industries across more than 80 countries, which generally leads to financial stability through various business cycles.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Increases in the cost of energy and raw materials could result in lost sales or reduced profitability because energy is the single largest cost item in production and distribution.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Linde attempts to minimize the financial impact of variability in these costs through the management of customer contracts and reducing demand through operational productivity and energy efficiency.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Linde's international operations are subject to risks including devaluations in currency exchange rates, transportation delays, and political instability that could reduce revenue or decrease selling prices.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "An impairment of goodwill or intangible assets could negatively impact the company's financial results as the net carrying value of these assets was approximately $26 billion and $2 billion, respectively, at December 31, 2024.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Linde reported sales of $33,005 million for the year ended December 31, 2024, which were flat versus 2023 sales of $32,854 million.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Sales increased 2% from higher price attainment primarily in the Americas and EMEA segments.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Volume was flat as growth from new project start-ups was offset by base volume declines.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Cost pass-through decreased sales by 1% with minimal impact on operating profit.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Reported operating profit of $8,635 million was 8% above 2023 reported operating profit of $8,024 million.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Adjusted operating profit of $9,720 million was 7% above 2023 adjusted operating profit of $9,070 million.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "The increase in the reported and adjusted operating profit was primarily driven by higher pricing and savings from productivity initiatives in 2024.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Net income - Linde plc of $6,565 million and diluted earnings per share of $13.62 increased from $6,199 million and $12.59, respectively in 2023.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Adjusted net income - Linde plc of $7,475 million and adjusted diluted earnings per share of $15.51 were 7% above 2023 adjusted amounts.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Linde's sale of gas backlog of large projects under construction was approximately $7.1 billion at December 31, 2024.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Capital expenditures were $4,497 million in 2024, which related primarily to investments in new plant and production equipment for backlog growth requirements.",
+    "sources": []
+   },
+   {
+    "part": "questions",
+    "text": "Linde's debt ratings as reported by Standard & Poor's and Moody's were A-1 and P-1 for short-term debt, respectively, and A and A2 for long-term debt, respectively.",
+    "sources": []
+   },
+   {
+    "part": "questions",
+    "text": "What is the impact of a decrease in these debt ratings on the cost of borrowing or ability to obtain financing?",
+    "sources": [],
+    "question": "What is the impact of a decrease in these debt ratings on the cost of borrowing or ability to obtain financing?"
+   },
+   {
+    "part": "questions",
+    "text": "Linde's total net debt outstanding at December 31, 2024 was $16,773 million, which includes $21,140 million in public securities and $483 million representing primarily worldwide bank borrowings.",
+    "sources": []
+   },
+   {
+    "part": "questions",
+    "text": "What is the impact of higher outstanding borrowings on the cost of obtaining financing?",
+    "sources": [],
+    "question": "What is the impact of higher outstanding borrowings on the cost of obtaining financing?"
+   },
+   {
+    "part": "questions",
+    "text": "Linde anticipates continued growth in hydrogen sales due to increased focus on decarbonization projects, but legislation that limits GHG emissions may impact growth by increasing capital, compliance, operating and maintenance costs.",
+    "sources": []
+   },
+   {
+    "part": "questions",
+    "text": "What is the impact of legislation that limits GHG emissions on growth?",
+    "sources": [],
+    "question": "What is the impact of legislation that limits GHG emissions on growth?"
+   },
+   {
+    "part": "questions",
+    "text": "Linde's expected long-term rates of return on pension plan assets were 7.00% for U.S. plans and 6.02% for non-U.S. plans at December 31, 2024.",
+    "sources": []
+   },
+   {
+    "part": "questions",
+    "text": "What is the impact of significant changes in actual investment returns on pension assets on future results of operations?",
+    "sources": [],
+    "question": "What is the impact of significant changes in actual investment returns on pension assets on future results of operations?"
+   }
+  ]
+ },
+ "other": {
+  "spent": {
+   "calls": 4,
+   "read": 5127,
+   "written": 771,
+   "seconds": 322
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Linde may not realize anticipated benefits from the ECM Industries acquisition within the expected time frame.",
+    "sources": [
+     "2024/1A/25"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Linde faces risks from changes in U.S. and foreign government administrative policy regarding tariffs and trade agreements.",
+    "sources": [
+     "2025/1A/25"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Linde faces risks from U.S. government sanctions restricting business with specified Russian and Ukrainian individuals and companies.",
+    "sources": [
+     "2024/1A/26"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Linde faces risks from the Organization for Economic Co-operation and Development's international tax framework including a global minimum tax of 15%.",
+    "sources": [
+     "2025/1A/55"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Linde faces risks from several countries enacting legislation to implement the Organization for Economic Co-operation and Development's international tax framework.",
+    "sources": [
+     "2024/1A/58"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Linde faces increased risks of cybersecurity attacks as artificial intelligence capabilities improve and are increasingly used to identify vulnerabilities.",
+    "sources": [
+     "2025/1A/40"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "General global economic conditions affect demand for Linde products.",
+    "sources": [
+     "2025/1A/3"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Disruptions in product availability or material prices could harm Linde's results of operations.",
+    "sources": [
+     "2025/1A/12"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Catastrophic events beyond Linde's control may disrupt its manufacturing facilities and supply chains.",
+    "sources": [
+     "2025/1A/71"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Violations of anti-corruption laws could cause sanctions that adversely affect Linde's reputation and financial condition.",
+    "sources": [
+     "2025/1A/28"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Linde reported net sales increased by $292.8 million in 2024 compared to 2023.",
+    "sources": [
+     "2025/7/31",
+     "2025/1/22"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Linde's backlog grew by $286.5 million from 2023 to 2024 due to the acquisition of Trachte, LLC.",
+    "sources": [
+     "2025/1/23"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Linde generated net income from continuing operations of $472.0 million in 2024.",
+    "sources": [
+     "2025/7/75"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Linde invested $3.6 million to amortize debt issuance costs related to the acquisition of ECM Industries.",
+    "sources": [
+     "2025/7/31"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "Linde states it cannot predict legislative outcomes regarding tax treaties or residency rules.",
+    "sources": [
+     "2025/1A/56"
+    ],
+    "question": "What specific laws might change our effective tax rate?"
+   },
+   {
+    "part": "questions",
+    "text": "Linde admits management judgments on intangible asset fair values involve future uncertainties.",
+    "sources": [
+     "2025/7/113",
+     "2025/7/114"
+    ],
+    "question": "How accurate are our estimates of future cash flows and discount rates?"
+   },
+   {
+    "part": "questions",
+    "text": "Linde warns that restructuring plans may fail to deliver anticipated cost reductions.",
+    "sources": [
+     "2025/1A/10"
+    ],
+    "question": "Will we actually achieve the operating efficiencies from workforce reductions?"
+   },
+   {
+    "part": "questions",
+    "text": "Linde notes financing for acquisitions might not be available on favorable terms.",
+    "sources": [
+     "2025/1A/8",
+     "2025/1A/47"
+    ],
+    "question": "Can we secure enough debt or equity to complete suitable investments?"
+   }
+  ]
+ }
+}

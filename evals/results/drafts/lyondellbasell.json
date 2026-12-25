@@ -1,0 +1,499 @@
+{
+ "company": "LyondellBasell",
+ "model": "qwen3.5:4b",
+ "search": {
+  "spent": {
+   "calls": 4,
+   "read": 5968,
+   "written": 817,
+   "seconds": 352
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "LyondellBasell states its cybersecurity defenses may fail to prevent unauthorized access or future breaches.",
+    "sources": [
+     "2025/1A/65",
+     "2025/1A/66"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "LyondellBasell notes that ransomware or espionage could compromise data and disrupt operations.",
+    "sources": [
+     "2024/1A/62"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "LyondellBasell mentions state laws in Vermont and New York impose strict liability for hydrocarbon emissions.",
+    "sources": [
+     "2025/1A/52"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "LyondellBasell cites a Dutch court ruling requiring Shell to take measures against climate change.",
+    "sources": [
+     "2025/1A/53"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "LyondellBasell reports EU reforms including the Carbon Border Adjustment Mechanism are being implemented.",
+    "sources": [
+     "2024/1A/49"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "LyondellBasell states President Biden recommitted to the Paris Agreement in February 2021.",
+    "sources": [
+     "2024/1A/50"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "LyondellBasell faces regulatory risks that could decrease demand for its products or cause reputational harm.",
+    "sources": [
+     "2025/1A/57"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "LyondellBasell's operations are subject to hazards like leaks, fires, and cyber-attacks that could increase liabilities.",
+    "sources": [
+     "2025/1A/21"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "LyondellBasell may incur increased operating expenses due to limited suppliers for raw materials and energy.",
+    "sources": [
+     "2025/1A/8"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "LyondellBasell faces cybersecurity threats and AI-related risks that could disrupt its systems and increase costs.",
+    "sources": [
+     "2025/1A/69"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "LyondellBasell Technology segment revenues increased by $8 million in 2024.",
+    "sources": [
+     "2025/7/61"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "LyondellBasell O&P-EAI segment revenues increased by $388 million in 2024.",
+    "sources": [
+     "2025/7/46"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "LyondellBasell operating income decreased by $1,236 million in 2024.",
+    "sources": [
+     "2025/7/10"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "LyondellBasell plans to invest approximately $1.9 billion in capital expenditures in 2025.",
+    "sources": [
+     "2025/7/88"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "LyondellBasell cannot predict with certainty the extent of future costs under environmental, health and safety laws.",
+    "sources": [
+     "2025/1A/49",
+     "2025/1A/47"
+    ],
+    "question": "How much will these uncertain future costs actually amount to?"
+   },
+   {
+    "part": "questions",
+    "text": "LyondellBasell cannot guarantee that permits and licenses it must obtain will not contain conditions limiting operations.",
+    "sources": [
+     "2025/1A/49"
+    ],
+    "question": "What specific operational limitations might hidden permit conditions impose?"
+   },
+   {
+    "part": "questions",
+    "text": "LyondellBasell faces potential liability from claims related to exposure to chemicals at its current or former facilities.",
+    "sources": [
+     "2025/1A/47"
+    ],
+    "question": "How large could a substantial increase in such chemical exposure claims become?"
+   },
+   {
+    "part": "questions",
+    "text": "LyondellBasell cannot assure that it will successfully integrate any businesses, products, or technologies it acquires.",
+    "sources": [
+     "2025/1A/34"
+    ],
+    "question": "What specific risks prevent LyondellBasell from realizing anticipated synergies from acquisitions?"
+   }
+  ]
+ },
+ "guess": {
+  "spent": {
+   "calls": 1,
+   "read": 3696,
+   "written": 249,
+   "seconds": 176
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "LyondellBasell now faces specific risks from artificial intelligence regulations and generative AI vulnerabilities.",
+    "sources": [
+     "2025/1A/68"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "The company added explicit mention of unauthorized third-party data usage in its AI training models.",
+    "sources": [
+     "2025/1A/68"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "LyondellBasell now faces risks from 'anti-ESG' sentiment and potential market access restrictions.",
+    "sources": [
+     "2025/1A/58"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "The company added specific mention of diversity, equity, and inclusion goals in its ESG obligations.",
+    "sources": [
+     "2025/1A/58"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "LyondellBasell now faces litigation risks from a November 2024 ruling regarding climate change measures.",
+    "sources": [
+     "2025/1A/53"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "The company now cites a specific 2024 court case involving Royal Dutch Shell and emission obligations.",
+    "sources": [
+     "2025/1A/53"
+    ],
+    "kind": "changed"
+   }
+  ]
+ },
+ "checklist": {
+  "spent": {
+   "calls": 12,
+   "read": 8672,
+   "written": 420,
+   "seconds": 345
+  },
+  "rows": [
+   {
+    "item": "customer",
+    "source": "2025/1/10",
+    "quote": "No single customer accounted for 10% or more of our total revenues in 2024, 2023 or 2022."
+   },
+   {
+    "item": "supplier",
+    "source": "2025/1A/8",
+    "quote": "For some of our raw materials and utilities there are a limited number of suppliers... Having a sole or limited number of suppliers may limit our negotiating power..."
+   },
+   {
+    "item": "lawsuit",
+    "source": "2025/1A/73",
+    "quote": "We are subject to and may in the future be subject to a variety of legal proceedings..."
+   },
+   {
+    "item": "debt",
+    "source": "2025/8/231",
+    "quote": "Aggregate maturities of debt during the next five years are $617 million in 2025, which includes $492 million that remains outstanding under our 1.25% Guaranteed Notes due 2025"
+   },
+   {
+    "item": "covenant",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "concern",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "auditor",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "weakness",
+    "source": "2025/9A/3",
+    "quote": ""
+   },
+   {
+    "item": "impairment",
+    "source": "2025/8/555",
+    "quote": "In 2024, we recorded impairments totaling $949 million."
+   },
+   {
+    "item": "breach",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "restructuring",
+    "source": "2025/1A/32",
+    "quote": "For example, in April 2022, the Finance Committee of the Board of Directors of the Company approved a plan to exit the refining business"
+   },
+   {
+    "item": "deal",
+    "source": "2025/7/11",
+    "quote": "In the second quarter of 2024, we completed the sale of our Ethylene Oxide & Derivatives (“EO&D”) business and associated production facilities located in Bayport, Texas"
+   }
+  ]
+ },
+ "whole": {
+  "spent": {
+   "calls": 1,
+   "read": 32611,
+   "written": 901,
+   "seconds": 2366
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "LyondellBasell's 2025 risk factors mention exiting its refining business in Q1 2025, whereas the 2024 report only noted a temporary shutdown of the Houston refinery.",
+    "sources": [],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "The 2025 report states LyondellBasell has no borrowings under its $3,750 million revolving credit facility as of December 31, 2024.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "LyondellBasell's 2024 risk factors included a specific mention of the Houston refinery shutdown in Q1 2025, which is now treated as an ongoing exit strategy in 2025.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "The 2025 report references the U.S. withdrawing from the Paris Agreement in January 2025, a detail absent from the 2024 filing.",
+    "sources": [],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "LyondellBasell's 2024 risk factors cited a $192 million impairment charge for its European PO joint venture in Q4 2023, while the 2025 report omits this specific figure.",
+    "sources": [],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "The 2025 report lists a $815 million aggregate pension deficit as of December 31, 2024, whereas the 2024 report stated $853 million as of December 31, 2023.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "LyondellBasell faces significant volatility in the chemical industry's supply-demand balance that causes fluctuations in operating results and profit margins.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "This risk could lead to periods of oversupply, declining capacity utilization rates, and reduced profitability for LyondellBasell.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "LyondellBasell generated $3,819 million in cash from operating activities in 2024 compared to $4,942 million in 2023.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "LyondellBasell invested $1,839 million in capital expenditures during 2024 to support sustaining maintenance and profit-generating growth projects.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "The company sold its Ethylene Oxide & Derivatives business for $689 million in the second quarter of 2024.",
+    "sources": []
+   },
+   {
+    "part": "questions",
+    "text": "LyondellBasell states it cannot predict with certainty if sustained price declines will result in LCM inventory valuation charges.",
+    "sources": [],
+    "question": "Will LyondellBasell recognize additional lower of cost or market charges in the future?"
+   },
+   {
+    "part": "questions",
+    "text": "LyondellBasell notes that its fair value estimates for impaired assets are sensitive to changes in underlying assumptions like commodity prices and margins.",
+    "sources": [],
+    "question": "How would a 10% increase in future commodity prices affect LyondellBasell's impairment calculations?"
+   },
+   {
+    "part": "questions",
+    "text": "LyondellBasell mentions that its pension plans have projected benefit obligations exceeding the fair value of plan assets with an aggregate deficit.",
+    "sources": [],
+    "question": "What specific actions will LyondellBasell take to address its $815 million aggregate pension deficit?"
+   },
+   {
+    "part": "questions",
+    "text": "LyondellBasell states it cannot assure you that it will be successful in managing risks related to acquiring or divesting businesses.",
+    "sources": [],
+    "question": "What is the probability that LyondellBasell will successfully integrate its acquired businesses without significant disruption?"
+   }
+  ]
+ },
+ "other": {
+  "spent": {
+   "calls": 4,
+   "read": 4227,
+   "written": 714,
+   "seconds": 269
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "LyondellBasell faces risks from OECD Pillar Two's 15% global minimum tax rate.",
+    "sources": [
+     "2024/1A/35"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "The U.K. and most EU member states implemented this tax on January 1, 2024.",
+    "sources": [
+     "2024/1A/35"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "LyondellBasell monitors legislation in its operating jurisdictions for potential tax rate increases.",
+    "sources": [
+     "2024/1A/35"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "LyondellBasell faces risks from product defects or inadequate customer care that could cause injuries, damages, or reputation loss.",
+    "sources": [
+     "2025/1A/30"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "LyondellBasell may suffer financial impacts if weakening economic conditions in its cyclical industries reduce demand and asset utilization.",
+    "sources": [
+     "2025/1A/3"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "LyondellBasell risks adverse effects from failed integration of acquisitions or collaboration with joint venture partners.",
+    "sources": [
+     "2025/1A/18",
+     "2025/1A/21"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "LyondellBasell could face operational disruptions and financial harm from information technology system failures or data security breaches.",
+    "sources": [
+     "2025/1A/17",
+     "2025/1A/16"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "LyondellBasell anticipates continued growth in hydrogen sales due to increased focus on decarbonization projects.",
+    "sources": [
+     "2025/7/47"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "LyondellBasell's sale of gas backlog of large projects under construction was approximately $7.1 billion at December 31, 2024.",
+    "sources": [
+     "2025/7/107"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "LyondellBasell expects legislation limiting GHG emissions may impact growth by increasing capital and operating costs.",
+    "sources": [
+     "2025/7/47"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "LyondellBasell believes it will be able to mitigate regulation costs through the terms of its product supply contracts.",
+    "sources": [
+     "2025/7/47"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "Linde's pension expense calculations rely on significant estimates regarding future investment returns and discount rates.",
+    "sources": [
+     "2025/1A/13"
+    ],
+    "question": "How will changes in legislative or regulatory environments affect these actuarial models?"
+   },
+   {
+    "part": "questions",
+    "text": "The company cannot predict the outcome of pending product liability proceedings or investigations.",
+    "sources": [
+     "2025/1A/28"
+    ],
+    "question": "What specific legal risks does Linde face in countries like the United States?"
+   },
+   {
+    "part": "questions",
+    "text": "Linde's financial position could be materially affected if actual results differ from its critical accounting estimates.",
+    "sources": [
+     "2025/7/119"
+    ],
+    "question": "How often does management review these critical policies with the Audit Committee?"
+   },
+   {
+    "part": "questions",
+    "text": "The estimated liability for insurance claims is subject to significant inherent variability and trends in loss severity.",
+    "sources": [
+     "2025/7/59"
+    ],
+    "question": "When exactly will Linde adjust its financial results if actual claims differ from estimates?"
+   }
+  ]
+ }
+}

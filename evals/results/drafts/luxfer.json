@@ -1,0 +1,495 @@
+{
+ "company": "Luxfer",
+ "model": "qwen3.5:4b",
+ "search": {
+  "spent": {
+   "calls": 4,
+   "read": 6192,
+   "written": 847,
+   "seconds": 389
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Luxfer states it may be unable to accurately report financial results if internal controls are not remediated.",
+    "sources": [
+     "2024/1A/89",
+     "2025/1A/87"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Luxfer notes that unidentified deficiencies in internal controls could have a material adverse impact on operations.",
+    "sources": [
+     "2024/1A/90",
+     "2025/1A/88"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Luxfer mentions potential tariff impacts on costs and trade movement with Canada, Mexico, China, Europe, the U.K., and the U.S.",
+    "sources": [
+     "2025/1A/5"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Luxfer states that total exposure to tariffs is a combined $47.7 million or 12.2% of sales.",
+    "sources": [
+     "2025/1A/6"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Luxfer describes the Russian invasion of Ukraine and sanctions impacting Russia's economy and international businesses.",
+    "sources": [
+     "2024/1A/5"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Luxfer explains that sales to Russia and Ukraine combined typically represent less than one percent of total revenue.",
+    "sources": [
+     "2024/1A/6"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "Luxfer relies on large customers whose loss or reduced demand could materially reduce its sales.",
+    "sources": [
+     "2025/1A/9"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Luxfer faces risks from regulatory compliance failures that could subject its operations to penalties.",
+    "sources": [
+     "2025/1A/37",
+     "2025/1A/35"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Luxfer's ability to provide products is threatened by raw material supply interruptions or price spikes.",
+    "sources": [
+     "2025/1A/12",
+     "2025/1A/16"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Luxfer may incur unexpected costs and reduced margins if it cannot attract and retain qualified employees.",
+    "sources": [
+     "2025/1A/72"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Luxfer expects to launch new products in 2025 to stimulate top line growth.",
+    "sources": [
+     "2025/7/10"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Luxfer anticipates sales increases of 2.7% in its Defense, First Response and Healthcare end markets in 2024.",
+    "sources": [
+     "2025/7/15"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Luxfer plans to execute capital investment projects in 2025 to support profitable growth.",
+    "sources": [
+     "2025/7/10"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Luxfer expects consolidated net sales to decrease by 3.6% in 2024 due to volume and mix impacts.",
+    "sources": [
+     "2025/7/14"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "Luxfer cannot predict future environmental liabilities or assure investors management knows every fact.",
+    "sources": [
+     "2025/1A/32"
+    ],
+    "question": "What specific environmental costs or regulatory changes might Luxfer face in the future?"
+   },
+   {
+    "part": "questions",
+    "text": "Luxfer considers accounting estimates critical if they require assumptions about matters uncertain at the time of estimation.",
+    "sources": [
+     "2025/7/100"
+    ],
+    "question": "Which specific accounting assumptions does Luxfer find most difficult to justify or verify?"
+   },
+   {
+    "part": "questions",
+    "text": "Luxfer warns that forward-looking statements regarding future financial position are not warranted or guaranteed.",
+    "sources": [
+     "2025/7/1"
+    ],
+    "question": "What risks could cause Luxfer's actual performance to differ materially from its projections?"
+   },
+   {
+    "part": "questions",
+    "text": "Luxfer cannot guarantee it will be able to refinance debt, sell assets, or incur further indebtedness if cash flows are insufficient.",
+    "sources": [
+     "2025/1A/80"
+    ],
+    "question": "How might a failure to access new capital sources impact Luxfer's ability to service its existing obligations?"
+   }
+  ]
+ },
+ "guess": {
+  "spent": {
+   "calls": 1,
+   "read": 3679,
+   "written": 90,
+   "seconds": 180
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Luxfer Holdings PLC now faces potential tariffs on imports from Canada, Mexico, China, and Europe.",
+    "sources": [
+     "2025/1A/5"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "Luxfer Holdings PLC now operates a joint venture in Japan alongside wholly-owned entities.",
+    "sources": [
+     "2025/1A/5"
+    ],
+    "kind": "new"
+   }
+  ]
+ },
+ "checklist": {
+  "spent": {
+   "calls": 12,
+   "read": 9693,
+   "written": 439,
+   "seconds": 475
+  },
+  "rows": [
+   {
+    "item": "customer",
+    "source": "2025/1A/9",
+    "quote": "Our top 10 customers accounted for approximately 39% of our net sales in 2024."
+   },
+   {
+    "item": "supplier",
+    "source": "2025/1A/13",
+    "quote": "We rely, to varying degrees, on major suppliers for some of the principal raw materials of our engineered products, including aluminum, zirconium and carbon fiber."
+   },
+   {
+    "item": "lawsuit",
+    "source": "2025/3/1",
+    "quote": "The Company is a defendant in various lawsuits and is subject to various claims that arise in the normal course of business"
+   },
+   {
+    "item": "debt",
+    "source": "2025/1A/78",
+    "quote": "As of December 31, 2024, we had $25.0 million of indebtedness under our senior notes (the \"Loan Notes\") due in 2026."
+   },
+   {
+    "item": "covenant",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "concern",
+    "source": "2025/1A/89",
+    "quote": "There is doubt as to the enforceability in England and Wales, in original actions or in actions for enforcement of judgments of U.S. courts, of civil liabilities solely based on the U.S. federal securities laws."
+   },
+   {
+    "item": "auditor",
+    "source": "2025/8/13",
+    "quote": ""
+   },
+   {
+    "item": "weakness",
+    "source": "2025/9A/2",
+    "quote": "we identified a material weakness in internal control over financial reporting"
+   },
+   {
+    "item": "impairment",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "breach",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "restructuring",
+    "source": "2025/7/20",
+    "quote": "$1.8 million asset relocation, restructuring and other costs in relation to the rationalization of our North American Gas Cylinders businesses"
+   },
+   {
+    "item": "deal",
+    "source": "2025/8/137",
+    "quote": "In 2024, the Company initiated a sale process for its Graphic Arts business with the intention of divesting this business within the next twelve months."
+   }
+  ]
+ },
+ "whole": {
+  "spent": {
+   "calls": 1,
+   "read": 36322,
+   "written": 706,
+   "seconds": 3045
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Luxfer added specific risk exposure to the Russian invasion of Ukraine and ongoing military conflict in its 2025 report.",
+    "sources": [],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "The 2024 report mentioned a force majeure declaration by U.S. Magnesium LLC that ceased deliveries in late 2022.",
+    "sources": [],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Luxfer updated its pension plan surplus figures from $40.3 million in 2023 to $49.3 million in 2024.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "The company revised its research and development expenditure figures from $4.6 million in 2023 to $4.4 million in 2024.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "Dependence on cyclical end-markets like automotive and defense could reduce sales and profit margins during economic downturns or regulatory changes, materially adversely affecting financial results and cash flows.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Global operations expose Luxfer to political risks, tax costs, and potential tariffs that could increase costs and negatively impact operating results across multiple jurisdictions.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Loss of major customers who account for approximately 39% of net sales or supply interruptions from key suppliers could significantly reduce revenue and disrupt production capabilities.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Fluctuations in foreign exchange rates and raw material costs can decrease reported sales, increase unexpected expenses, and reduce profit margins on international operations.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Luxfer reported a 3.6% decrease in consolidated net sales to $391.9 million in 2024 compared to $405.0 million in 2023.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Operating income dropped sharply by 90.6% to $30.1 million in 2024 from $44.8 million in 2022 due to restructuring and impairment charges.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Sales in the Defense, First Response and Healthcare end market increased by 2.7%, offsetting declines in General Industrial and Transportation sectors.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "The company spent $4.4 million on research and development activities in 2024 to support new product launches and maintain market position.",
+    "sources": []
+   },
+   {
+    "part": "questions",
+    "text": "Uncertainty remains regarding whether Luxfer will successfully replace lost customers or secure alternative suppliers for magnesium and aluminum.",
+    "sources": [],
+    "question": "Can Luxfer guarantee it will not face supply chain disruptions from key material shortages?"
+   },
+   {
+    "part": "questions",
+    "text": "It is unclear if the pension plan surplus of $49.3 million will be maintained against potential regulatory contributions or market losses.",
+    "sources": [],
+    "question": "Will the U.K. Pensions Regulator issue a contribution notice requiring additional funding for the Luxfer Group Pension Plan?"
+   },
+   {
+    "part": "questions",
+    "text": "The company's ability to service its $25.0 million debt and maintain covenants depends on future cash flow generation from subsidiaries.",
+    "sources": [],
+    "question": "Does Luxfer have sufficient liquidity to meet its interest coverage ratio of 4.0:1 if operating profits decline further?"
+   },
+   {
+    "part": "questions",
+    "text": "Future environmental liabilities and carbon regulation costs could increase significantly as climate change regulations intensify globally.",
+    "sources": [],
+    "question": "How will increased compliance costs under the EU Emissions Trading Scheme impact Luxfer's gross profit margins in the coming years?"
+   }
+  ]
+ },
+ "other": {
+  "spent": {
+   "calls": 4,
+   "read": 5905,
+   "written": 812,
+   "seconds": 370
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Luxfer states its realignment initiatives may disrupt operations and reduce productivity.",
+    "sources": [
+     "2024/1A/20"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Luxfer notes these efforts could divert management focus and cause unintended consequences.",
+    "sources": [
+     "2024/1A/21"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Luxfer warns it may need to repay its Credit Agreement before January 25, 2027.",
+    "sources": [
+     "2024/1A/90"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Luxfer explains the springing maturity feature could force repayment 181 days prior to maturity.",
+    "sources": [
+     "2024/1A/90"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "Luxfer states it depends on third-party providers for data centers and infrastructure.",
+    "sources": [
+     "2025/1A/45"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "Luxfer notes its third-party service providers are vulnerable to security breaches and catastrophic events.",
+    "sources": [
+     "2025/1A/46"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "risks",
+    "text": "Luxfer's revenue and quarterly results may fluctuate due to factors like demand changes or order timing.",
+    "sources": [
+     "2025/1A/73"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Rapid technology evolution requires Luxfer to continuously develop new products or face business harm.",
+    "sources": [
+     "2025/1A/4"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "A failure of Luxfer's information technology systems could cause material adverse effects on its business.",
+    "sources": [
+     "2025/1A/38",
+     "2025/1A/37"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Regional or global health crises could adversely affect Luxfer's supply chains and financial results.",
+    "sources": [
+     "2025/1A/19"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Luxfer's income from operations increased to $124,003 thousand in fiscal year 2024.",
+    "sources": [
+     "2025/7/53"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Luxfer's revenue grew as a percentage of total income from operations rose to 16%.",
+    "sources": [
+     "2025/7/53"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Luxfer acquired ShareFile in October 2024 as part of its growth strategy.",
+    "sources": [
+     "2025/1/3"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Luxfer's gross accounts receivable increased by $37.6 million from the end of fiscal year 2023.",
+    "sources": [
+     "2025/7/74"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "Luxfer cannot currently estimate the total losses from the MOVEit Vulnerability due to inherent uncertainties.",
+    "sources": [
+     "2025/7/90"
+    ],
+    "question": "How will Luxfer determine when it can reasonably estimate the potential damages from this vulnerability?"
+   },
+   {
+    "part": "questions",
+    "text": "Luxfer states that the outcome of its legal proceedings may not be known for prolonged periods of time.",
+    "sources": [
+     "2025/7/90"
+    ],
+    "question": "What specific timeline should investors expect for a resolution of these ongoing legal matters?"
+   },
+   {
+    "part": "questions",
+    "text": "Luxfer has not recorded a loss contingency liability because it cannot specify the ultimate size of any class.",
+    "sources": [
+     "2025/7/90"
+    ],
+    "question": "Under what conditions will Luxfer be required to record a financial liability for these claims?"
+   },
+   {
+    "part": "questions",
+    "text": "Luxfer warns that acquisitions could lead to significant restructuring charges and post-integration cybersecurity risks.",
+    "sources": [
+     "2025/1A/11"
+    ],
+    "question": "What specific steps is Luxfer taking to mitigate the risk of acquired company cybersecurity failures?"
+   }
+  ]
+ }
+}

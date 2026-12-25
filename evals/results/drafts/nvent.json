@@ -1,0 +1,516 @@
+{
+ "company": "nVent",
+ "model": "qwen3.5:4b",
+ "search": {
+  "spent": {
+   "calls": 4,
+   "read": 5200,
+   "written": 798,
+   "seconds": 211
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "nVent may not realize anticipated benefits from its ECM Industries acquisition within the expected timeframe.",
+    "sources": [
+     "2024/1A/25"
+    ],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "nVent faces risks from changes in U.S. and foreign government administrative policies regarding tariffs and trade agreements.",
+    "sources": [
+     "2025/1A/25"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "nVent faces risks from U.S. government sanctions restricting business with specified Russian and Ukrainian individuals and companies.",
+    "sources": [
+     "2024/1A/26"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "nVent faces risks from the Organization for Economic Co-operation and Development's international tax framework including a global minimum tax of 15%.",
+    "sources": [
+     "2025/1A/55"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "nVent faces risks from several countries enacting legislation to implement the Organization for Economic Co-operation and Development's international tax framework.",
+    "sources": [
+     "2024/1A/58"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "nVent faces increased risks of cybersecurity attacks as artificial intelligence capabilities improve and are used to identify vulnerabilities.",
+    "sources": [
+     "2025/1A/40"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "nVent faces economic downturns that reduce demand for its products and harm its financial condition.",
+    "sources": [
+     "2025/1A/3"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "nVent suffers supply chain disruptions from material shortages or price increases that raise operating costs.",
+    "sources": [
+     "2025/1A/12"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "nVent experiences operational interruptions from events like fires or cyberattacks that lower customer spending.",
+    "sources": [
+     "2025/1A/71"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "nVent risks fines and reputational damage from environmental law violations or cybersecurity breaches.",
+    "sources": [
+     "2025/1A/30",
+     "2025/1A/39"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "nVent acquired ECM Industries and Trachte, LLC to drive growth through new products.",
+    "sources": [
+     "2025/7/31",
+     "2025/1/23"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "nVent's Enclosures segment sales increased by $292.8 million in 2024 compared to 2023.",
+    "sources": [
+     "2025/1/22"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "nVent expects the majority of its 2024 backlog will be shipped in 2025.",
+    "sources": [
+     "2025/1/23"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "nVent invested $3.6 million to amortize debt issuance costs for a bridge loan facility.",
+    "sources": [
+     "2025/7/31"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "nVent states its accounting estimates require significant judgment based on historical experience and industry trends.",
+    "sources": [
+     "2025/7/113"
+    ],
+    "question": "What specific assumptions did management use to calculate these critical financial estimates?"
+   },
+   {
+    "part": "questions",
+    "text": "nVent warns that legislative action in the U.K. or Ireland could override tax treaties it relies upon.",
+    "sources": [
+     "2025/1A/56"
+    ],
+    "question": "How would a change in Irish incorporation status affect nVent's ability to maintain its effective tax rate?"
+   },
+   {
+    "part": "questions",
+    "text": "nVent notes that goodwill is recorded when purchase price exceeds the fair value of acquired assets.",
+    "sources": [
+     "2025/7/114"
+    ],
+    "question": "What future cash flow assumptions did management use to estimate the fair value of intangible assets?"
+   },
+   {
+    "part": "questions",
+    "text": "nVent admits it cannot predict if restructuring initiatives will achieve anticipated cost reductions or operational efficiencies.",
+    "sources": [
+     "2025/1A/10"
+    ],
+    "question": "If nVent fails to execute its workforce reduction and plant closure plans, what material adverse effects could occur?"
+   }
+  ]
+ },
+ "guess": {
+  "spent": {
+   "calls": 1,
+   "read": 3308,
+   "written": 158,
+   "seconds": 85
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "nVent now explicitly cites artificial intelligence as a growing source of cybersecurity vulnerabilities.",
+    "sources": [
+     "2025/1A/40"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "nVent added military conflicts and international hostilities to its list of operational disruptions.",
+    "sources": [
+     "2025/1A/71"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "nVent updated its raw material list to include aluminum in addition to steel and copper.",
+    "sources": [
+     "2025/1A/12"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "nVent now specifies that artificial intelligence use by stakeholders may introduce new vulnerabilities.",
+    "sources": [
+     "2025/1A/40"
+    ],
+    "kind": "new"
+   }
+  ]
+ },
+ "checklist": {
+  "spent": {
+   "calls": 12,
+   "read": 10029,
+   "written": 309,
+   "seconds": 206
+  },
+  "rows": [
+   {
+    "item": "customer",
+    "source": "2025/8/288",
+    "quote": "No customer accounted for more than 10% of net sales in 2024, 2023 or 2022."
+   },
+   {
+    "item": "supplier",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "lawsuit",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "debt",
+    "source": "2025/8/185",
+    "quote": "2028 Term loan facility 5.725% 2028 277.5 292.5"
+   },
+   {
+    "item": "covenant",
+    "source": "2025/8/199",
+    "quote": "As of December 31, 2024, we were in compliance with all financial covenants in our debt agreements"
+   },
+   {
+    "item": "concern",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "auditor",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "weakness",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "impairment",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "breach",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "restructuring",
+    "source": "2025/1A/10",
+    "quote": "which may include workforce reductions, global plant closures and consolidations"
+   },
+   {
+    "item": "deal",
+    "source": "2025/8/155",
+    "quote": "On July 31, 2024, we entered into a definitive agreement to sell our Thermal Management business..."
+   }
+  ]
+ },
+ "whole": {
+  "spent": {
+   "calls": 1,
+   "read": 35221,
+   "written": 1087,
+   "seconds": 1867
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "nVent added a specific risk regarding the anticipated benefits of its ECM Industries acquisition in its 2025 report.",
+    "sources": [],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "nVent removed the risk factor stating that sales outside the U.S. accounted for approximately 34% of net sales in 2024.",
+    "sources": [],
+    "kind": "removed"
+   },
+   {
+    "part": "changes",
+    "text": "nVent changed its description of inflationary increases from occurring in 2023 and 2022 to 2024 and 2023 in the 2025 report.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "nVent updated its backlog value from $639.1 million as of December 31, 2023 to $749.3 million as of December 31, 2024.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "nVent added a risk regarding the strengthening of the U.S. dollar impacting results of operations in its 2025 report.",
+    "sources": [],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "nVent removed the specific mention of energy industry capital expenditure volatility as a key business factor in 2025.",
+    "sources": [],
+    "kind": "removed"
+   },
+   {
+    "part": "risks",
+    "text": "General global economic and business conditions could negatively affect revenues, financial performance, and the ability to grow or sustain the business due to recessions or inflation.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "This would result in future restructuring charges and adversely impact cash flows.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "The company competes in highly competitive markets where pressure on profit margins may limit market share growth.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Macroeconomic and political instability caused by global supply chain disruptions, inflation, or military conflicts could adversely impact results of operations.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "This would reduce demand for products and services and have a material adverse effect on business and cash flows.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "nVent may not be able to identify, finance, and complete suitable acquisitions, which could consume significant resources or result in unsuccessful investments.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Any completed acquisitions might fail to deliver expected benefits or incur impairment charges that harm financial condition.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "nVent may experience material cost and other inflation from increases in raw materials, logistics, labor, and energy costs.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "This would reduce productivity improvements and increase operating costs unless selling prices are successfully increased.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Continued cost inflation could have a material adverse effect on the business and results of operations.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "nVent reported net sales of $3,006.1 million in 2024, representing a 12.6% increase from 2023 driven by acquisitions and organic growth.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "The Enclosures segment generated $1,823.3 million in net sales in 2024, while the Electrical & Fastening Solutions segment generated $1,182.8 million.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "nVent completed the acquisition of Trachte for approximately $687.5 million in cash during the third quarter of 2024.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "The company expects continued investment in new products and innovation to drive sales growth in 2025, particularly in the infrastructure vertical.",
+    "sources": []
+   },
+   {
+    "part": "questions",
+    "text": "nVent cannot assure that it will achieve the operating efficiencies or realize benefits from its ongoing business restructuring initiatives as planned.",
+    "sources": [],
+    "question": "Will nVent successfully reduce costs and realize anticipated benefits from its workforce reductions and plant closures?"
+   },
+   {
+    "part": "questions",
+    "text": "The company's ability to generate sufficient cash flow depends on future performance, which is subject to general economic conditions beyond its control.",
+    "sources": [],
+    "question": "Can nVent service its debt and meet other cash requirements if it cannot generate sufficient cash flow from operations in the future?"
+   },
+   {
+    "part": "questions",
+    "text": "nVent's effective tax rate increased significantly in 2024 due to the Pillar II global minimum tax framework and valuation allowances.",
+    "sources": [],
+    "question": "How will nVent manage its worldwide effective corporate tax rate given changes in tax laws and potential increases in taxation?"
+   },
+   {
+    "part": "questions",
+    "text": "nVent relies on third-party subcontractors and suppliers, and any disruption could impair the ability to complete projects timely or at a profit.",
+    "sources": [],
+    "question": "What steps is nVent taking to mitigate risks associated with its dependence on subcontractors and global supply chain disruptions?"
+   }
+  ]
+ },
+ "other": {
+  "spent": {
+   "calls": 4,
+   "read": 4771,
+   "written": 701,
+   "seconds": 179
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "nVent faces risks from currency fluctuations, healthcare reform, global regulatory changes, local preferences, U.S. trade policy shifts, tariffs on Mexico and Canada, EU MDR deadlines extending to 2027 or 2028, competition from new technologies, and substantial resource requirements.",
+    "sources": [
+     "2025/1A/82",
+     "2025/1A/84",
+     "2024/1A/79",
+     "2025/1A/30",
+     "2025/1A/2",
+     "2025/1A/25"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "nVent faces quality problems that could lead to recalls, safety alerts, or costly settlements harming its reputation and financial results.",
+    "sources": [
+     "2025/1A/33"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "nVent faces regulatory risks from healthcare reimbursement changes that could reduce product demand and lower prices it receives.",
+    "sources": [
+     "2025/1A/37"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "nVent faces supply chain disruptions from material shortages or tariffs that could delay manufacturing and cause lost sales.",
+    "sources": [
+     "2025/1A/10",
+     "2025/1A/83"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "nVent faces cybersecurity risks from data breaches that could disrupt operations and damage its competitive position and reputation.",
+    "sources": [
+     "2025/1A/45"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "nVent net sales increased by 5 percent in fiscal year 2025 compared to fiscal year 2024.",
+    "sources": [
+     "2025/7/41"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Growth in nVent was driven by strong performance in Cardiac Ablation Solutions, Cardiac Pacing Therapies, TAVR, Diabetes, Neuromodulation, Spine, and Advanced Energy.",
+    "sources": [
+     "2025/7/30"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "nVent sales increase was partially offset by a $90 million incremental Italian payback accrual from rulings on prior years since 2015.",
+    "sources": [
+     "2025/7/30"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "nVent other operating (income) expense, net showed a net loss of $3 million in fiscal year 2025 compared to a net gain of $68 million in fiscal year 2024.",
+    "sources": [
+     "2025/7/70"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "nVent states there can be no assurance that tax audits will accurately predict their outcomes.",
+    "sources": [
+     "2025/1A/66"
+    ],
+    "question": "What if the actual audit outcomes differ from your predictions?"
+   },
+   {
+    "part": "questions",
+    "text": "nVent admits there is no guarantee it will maintain its credit rating in the future.",
+    "sources": [
+     "2025/1A/18"
+    ],
+    "question": "Can you assure us we won't lose our credit rating soon?"
+   },
+   {
+    "part": "questions",
+    "text": "nVent warns that strategic benefits from planned divestitures may not be realized as expected.",
+    "sources": [
+     "2025/1A/23"
+    ],
+    "question": "Why should I believe the Diabetes separation will actually work out?"
+   },
+   {
+    "part": "questions",
+    "text": "nVent claims there is no assurance disputes won't arise under its third-party funding arrangements.",
+    "sources": [
+     "2025/1A/23"
+    ],
+    "question": "How can you be sure no legal disputes will happen with your partners?"
+   }
+  ]
+ }
+}

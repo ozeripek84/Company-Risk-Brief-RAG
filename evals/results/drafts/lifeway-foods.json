@@ -1,0 +1,464 @@
+{
+ "company": "Lifeway Foods",
+ "model": "qwen3.5:4b",
+ "search": {
+  "spent": {
+   "calls": 4,
+   "read": 5860,
+   "written": 742,
+   "seconds": 146
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Lifeway Foods now states that adverse economic conditions could negatively affect its business and financial condition.",
+    "sources": [
+     "2025/1A/43"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "Lifeway Foods now states that proposed acquisitions by Danone could interfere with its strategic plans and operations.",
+    "sources": [
+     "2025/1A/31",
+     "2025/1A/32"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "Lifeway Foods now states that litigation regarding the Stockholders' Agreement may be protracted and costly.",
+    "sources": [
+     "2025/1A/38"
+    ],
+    "kind": "new"
+   },
+   {
+    "part": "risks",
+    "text": "Lifeway Foods faces customer consolidation that increases negotiating power and reduces sales.",
+    "sources": [
+     "2025/1A/47"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Lifeway Foods competes with lower-cost producers, risking lower prices or lost market share.",
+    "sources": [
+     "2025/1A/4"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Supply chain interruptions from single-source risks could disrupt manufacturing and increase costs.",
+    "sources": [
+     "2025/1A/11"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Manufacturing or cybersecurity disruptions could impair operations and raise capital expenditures.",
+    "sources": [
+     "2025/1A/12"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Lifeway Foods reported net sales of $186,820 in 2024, an increase of $26,697 or 16.7% versus the prior year.",
+    "sources": [
+     "2025/7/15"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Selling expenses rose to $14,743 in 2024 from $11,776 in 2023 as a percentage of net sales.",
+    "sources": [
+     "2025/7/17"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Lifeway Foods invested $6,682 in capital spending during 2024 to support growth and facility improvements.",
+    "sources": [
+     "2025/7/32"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "The company continues efforts to extend its brand into fresh categories beyond core drinkable kefir products.",
+    "sources": [
+     "2025/1/6"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "Lifeway Foods states litigation results cannot be predicted with certainty.",
+    "sources": [
+     "2025/3/1"
+    ],
+    "question": "What specific litigation matters are currently pending against Lifeway Foods?"
+   },
+   {
+    "part": "questions",
+    "text": "Lifeway Foods warns actual results may differ materially from forward-looking statements.",
+    "sources": [
+     "2025/7/2"
+    ],
+    "question": "Which specific factors in the Risk Factors section could cause these differences?"
+   },
+   {
+    "part": "questions",
+    "text": "Lifeway Foods admits judgment is required for certain critical accounting estimates.",
+    "sources": [
+     "2025/7/39"
+    ],
+    "question": "What are the most difficult or complex judgments Lifeway Foods must make regarding assets and liabilities?"
+   },
+   {
+    "part": "questions",
+    "text": "Lifeway Foods notes loan agreements restrict borrowing, dividends, and asset sales.",
+    "sources": [
+     "2025/1A/23"
+    ],
+    "question": "How do these specific restrictions limit Lifeway Foods' ability to execute its business strategy?"
+   }
+  ]
+ },
+ "guess": {
+  "spent": {
+   "calls": 1,
+   "read": 3688,
+   "written": 59,
+   "seconds": 65
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Lifeway Foods now faces potential impacts from changes in U.S. presidential administration trade and tariff policies.",
+    "sources": [
+     "2025/1A/45"
+    ],
+    "kind": "new"
+   }
+  ]
+ },
+ "checklist": {
+  "spent": {
+   "calls": 12,
+   "read": 9285,
+   "written": 393,
+   "seconds": 169
+  },
+  "rows": [
+   {
+    "item": "customer",
+    "source": "2025/8/177",
+    "quote": "Two major customers accounted for a total of 25% and 24% of net sales for the years ended December 31, 2024 and 2023, respectively."
+   },
+   {
+    "item": "supplier",
+    "source": "2025/1A/11",
+    "quote": "For certain items, we rely on a single supplier or co-packer as our sole source for the item."
+   },
+   {
+    "item": "lawsuit",
+    "source": "2025/8/123",
+    "quote": "Lifeway is involved in various legal proceedings, claims, disputes, regulatory matters, audits, and proceedings arising in the ordinary course of, or incidental, to the Company's business"
+   },
+   {
+    "item": "debt",
+    "source": "2025/7/34",
+    "quote": "The termination date of the term loan is August 18, 2026, unless earlier terminated."
+   },
+   {
+    "item": "covenant",
+    "source": "2025/8/113",
+    "quote": "Lifeway was in compliance with the fixed charge coverage ratio and minimum working capital covenants at December 31, 2024."
+   },
+   {
+    "item": "concern",
+    "source": "2025/7/24",
+    "quote": "the Company believes that its cash flow from operations, revolving credit facility, and cash and cash equivalents will continue to provide sufficient liquidity for its working capital needs, capital resource requirements, and growth initiatives and to ensure the continuation of the Company as a going concern."
+   },
+   {
+    "item": "auditor",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "weakness",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "impairment",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "breach",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "restructuring",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "item": "deal",
+    "source": null,
+    "quote": ""
+   }
+  ]
+ },
+ "whole": {
+  "spent": {
+   "calls": 1,
+   "read": 22063,
+   "written": 1106,
+   "seconds": 776
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Lifeway Foods reported $25.00 and $27.00 per share in its September and November 2024 Danone proposals, respectively.",
+    "sources": [],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "The 2025 report states Lifeway has no outstanding indebtedness as of December 31, 2024, whereas the 2024 report noted $2.73 million in note payables.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Lifeway Foods announced a Shareholder Rights Agreement with an exercise price of $130.00 per Right in November 2024.",
+    "sources": [],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "The 2025 report mentions Danone revised its acquisition offer to $27.00 per share, while the 2024 report only noted the initial $25.00 proposal.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Lifeway Foods began rolling out 100% lactose-free labeled products in October 2024, a specific initiative not detailed in the 2024 risk factors.",
+    "sources": [],
+    "kind": "new"
+   },
+   {
+    "part": "changes",
+    "text": "The 2025 report lists Danone as holding 23% of outstanding stock, whereas the 2024 report stated less than 25% without specific percentages.",
+    "sources": [],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "High competition from domestic kefir producers and non-dairy alternatives could cause Lifeway Foods to lose sales and profitability due to price wars or shelf space limitations.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Failure to implement its business strategy of leveraging brands and acquiring new ones could prevent Lifeway Foods from maintaining market position and driving increased sales.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Interruption of the supply chain for single-source ingredients or finished goods could impair Lifeway Foods' ability to manufacture, distribute products, and increase operating costs.",
+    "sources": []
+   },
+   {
+    "part": "risks",
+    "text": "Litigation regarding the validity of the Stockholders' Agreement with Danone could be protracted, costly, and force Lifeway Foods to reimburse legal fees or limit financing options.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Lifeway Foods reported net sales of $186,820 thousand for the year ended December 31, 2024, representing an increase of $26,697 thousand or 16.7% versus the prior year.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Net income was $9,025 thousand in 2024 compared to $11,367 thousand in 2023, indicating a decrease in profitability despite higher sales volumes.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "Lifeway Foods expanded its distribution strategy by entering the South African market in September 2024 and expanding within Dubai and the UAE in November 2024.",
+    "sources": []
+   },
+   {
+    "part": "growth",
+    "text": "The company invested $6,682 thousand in capital spending during 2024 to support growth initiatives such as increased production capacity and new product innovation.",
+    "sources": []
+   },
+   {
+    "part": "questions",
+    "text": "Lifeway Foods stated it has no outstanding indebtedness as of December 31, 2024, but the 2025 report mentions a $25,000 thousand revolving credit facility commitment.",
+    "sources": [],
+    "question": "What is the status of the $5,000 to $25,000 thousand revolving credit facility commitment and when does it expire?"
+   },
+   {
+    "part": "questions",
+    "text": "Lifeway Foods reported a decrease in net income from 2023 to 2024 despite an increase in sales volume.",
+    "sources": [],
+    "question": "What specific factors caused the decrease in profitability given the favorable sales growth trend?"
+   },
+   {
+    "part": "questions",
+    "text": "The 2025 report notes Lifeway Foods has no off-balance sheet financing arrangements, whereas the 2024 report did not explicitly state this.",
+    "sources": [],
+    "question": "Does the absence of off-balance sheet arrangements in the 2025 report confirm a complete lack of such arrangements compared to prior periods?"
+   },
+   {
+    "part": "questions",
+    "text": "Lifeway Foods announced a Shareholder Rights Agreement with an exercise price of $130.00 per Right, which is significantly higher than recent acquisition proposals.",
+    "sources": [],
+    "question": "How does the high exercise price of the Shareholder Rights Agreement affect potential acquirers and the likelihood of future takeover attempts?"
+   }
+  ]
+ },
+ "other": {
+  "spent": {
+   "calls": 4,
+   "read": 4833,
+   "written": 771,
+   "seconds": 129
+  },
+  "rows": [
+   {
+    "part": "changes",
+    "text": "Lifeway Foods faces risks from extended producer responsibility laws increasing state fees and potential fines.",
+    "sources": [
+     "2025/1A/52"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Lifeway Foods faces risks from regulatory challenges alleging failed ESG efforts causing reputational harm.",
+    "sources": [
+     "2025/1A/53"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Lifeway Foods faces risks from a wide global array of laws covering safety, privacy, labor, and more.",
+    "sources": [
+     "2025/1A/44"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Lifeway Foods faces risks from unpredictable law changes requiring system updates or increasing business costs.",
+    "sources": [
+     "2025/1A/45"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "changes",
+    "text": "Lifeway Foods faces risks from global electricity demand growth and water stress affecting utility contracts.",
+    "sources": [
+     "2025/1A/4"
+    ],
+    "kind": "changed"
+   },
+   {
+    "part": "risks",
+    "text": "Lifeway Foods may fail to secure quality merchandise from suppliers on time, harming sales and profit margins.",
+    "sources": [
+     "2025/1A/36"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Lifeway Foods might misread consumer preferences, leading to excess inventory or stockouts that reduce operating income.",
+    "sources": [
+     "2025/1A/13"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Lifeway Foods could suffer from failed growth strategies or supply chain disruptions that damage financial condition.",
+    "sources": [
+     "2025/1A/8",
+     "2025/1A/11"
+    ]
+   },
+   {
+    "part": "risks",
+    "text": "Lifeway Foods faces risks of product illness or injury lawsuits that harm reputation and require costly remediation.",
+    "sources": [
+     "2025/1A/25"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Lifeway Foods opened 27 new warehouses in 2025, including three relocations.",
+    "sources": [
+     "2025/7/15"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Net sales increased 8% to $269,912 in 2025 compared to the prior year.",
+    "sources": [
+     "2025/7/15"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Membership fee revenue grew 10% to $5,323 due to new sign-ups and increases.",
+    "sources": [
+     "2025/7/15"
+    ]
+   },
+   {
+    "part": "growth",
+    "text": "Net income rose 10% to $8,099 while gross margin percentage increased 20 basis points.",
+    "sources": [
+     "2025/7/15"
+    ]
+   },
+   {
+    "part": "questions",
+    "text": "Lifeway Foods states it cannot predict with certainty the outcomes of its legal proceedings and audits.",
+    "sources": [
+     "2025/1A/57"
+    ],
+    "question": "What are the specific financial impacts of these unresolved legal cases?"
+   },
+   {
+    "part": "questions",
+    "text": "Lifeway Foods warns that failing to meet ESG goals could result in reputational harm or fines.",
+    "sources": [
+     "2025/1A/53"
+    ],
+    "question": "How will changing public interest affect Lifeway Foods' ability to achieve its environmental targets?"
+   },
+   {
+    "part": "questions",
+    "text": "Lifeway Foods admits that estimates for self-insurance liabilities involve subjective judgments by management.",
+    "sources": [
+     "2025/1A/48"
+    ],
+    "question": "What assumptions did management use to calculate the current self-insurance liability amount?"
+   },
+   {
+    "part": "questions",
+    "text": "Lifeway Foods notes that its growth strategy effectiveness is less predictable than opening new locations.",
+    "sources": [
+     "2025/1A/8"
+    ],
+    "question": "What specific rates of return does Lifeway Foods expect from its supply chain investments?"
+   }
+  ]
+ }
+}
