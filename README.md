@@ -29,6 +29,8 @@ flowchart LR
 
 ## Results
 
+**The model is small, on purpose.** The sentences were written by `qwen3.5:4b`, a small open model that runs without a graphics card. The check then raised the share of sentences that their own source supports from 88% to 96%. I expect a stronger model to write fewer sentences that need stopping, but that was not measured.
+
 Ten companies, one brief each, written by `qwen3.5:4b`, a small open model on a machine without a graphics card. The
 brackets are 95% intervals. For “the reports say it” the heading counts too: a sentence under “New” fails if the report
 before had the same risk. Lines of setup (a) that only ask a question are not counted.
